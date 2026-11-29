@@ -12,37 +12,55 @@
     "news_sources": {
         "econ": [
             {
+                "title": "美国 ITC 认定三星侵犯日企 Maxell 相机专利，Galaxy S25 系列在美或遭进口禁令",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-11-28",
+                "url": "https://www.ithome.com/1/033/836.htm"
+            },
+            {
+                "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-11-28",
+                "url": "http://www.geekpark.net/news/374621"
+            },
+            {
+                "title": "英伟达禁售服务器在华叫价340万美元(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-11-27",
+                "url": "https://www.secretchina.com/news/gb/2026/11/28/1108080.html"
+            },
+            {
+                "title": "IT早报 1128：DeepSeek 灰度测试“消耗额度”；有线电视与 IPTV 广告禁令生效；比亚迪海洋网旗舰 MPV 海鲸亮相；市监总局集中约谈 15 家电动自行车企业...",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-11-27",
+                "url": "https://www.ithome.com/1/033/784.htm"
+            },
+            {
                 "title": "IBM 咨询部门停止多数 H-1B 签证及绿卡担保，美国员工三周内决定去留",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-11-27",
                 "url": "https://www.ithome.com/1/033/774.htm"
-            },
-            {
-                "title": "禁止中国车进入美国(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-11-27",
-                "url": "https://www.secretchina.com/news/gb/2026/11/28/1108071.html"
-            },
-            {
-                "title": "向松祚：中国为何陷入今日困局？答案是四个字(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-11-27",
-                "url": "https://www.secretchina.com/news/gb/2026/11/28/1108024.html"
-            },
-            {
-                "title": "英伟达最新Blackwell服务器现身上海数据中心 与Megaspeed有关",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-11-27",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1588260.htm"
-            },
-            {
-                "title": "中国距离EUV光刻机还有多远 ASML CEO富凯：还要追赶10至15年",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-11-27",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1588254.htm"
             }
         ],
         "mil": [
+            {
+                "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-11-28",
+                "url": "http://www.geekpark.net/news/374621"
+            },
+            {
+                "title": "美空军云系统遭黑客入侵，大量战术、人事及后勤相关敏感数据或面临安全威胁",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-11-27",
+                "url": "https://www.ithome.com/1/033/785.htm"
+            },
+            {
+                "title": "IT早报 1128：DeepSeek 灰度测试“消耗额度”；有线电视与 IPTV 广告禁令生效；比亚迪海洋网旗舰 MPV 海鲸亮相；市监总局集中约谈 15 家电动自行车企业...",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-11-27",
+                "url": "https://www.ithome.com/1/033/784.htm"
+            },
             {
                 "title": "美空军核心云计算平台遭黑客入侵 敏感数据恐外泄(图)",
                 "source": "NewsAPI / Secretchina.com",
@@ -56,129 +74,111 @@
                 "url": "https://www.secretchina.com/news/gb/2026/11/28/1108073.html"
             },
             {
-                "title": "黑客攻破美国空军旗舰云计算平台Cloud One",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-11-27",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1588232.htm"
-            },
-            {
-                "title": "【喷嚏图卦音频版·吐槽精选09】金融市场的记忆有时很短，一根阳线就能把昨天的沉默改成今天的欢声笑语。",
-                "source": "NewsAPI / Dapenti.com",
-                "date": "2026-11-27",
-                "url": "https://www.dapenti.com/blog/more.asp?name=xilei&id=196997"
-            },
-            {
-                "title": "台湾地方选举前夕 解放军30架次军机在台海周边活动",
-                "source": "NewsAPI / DW (English)",
-                "date": "2026-11-27",
-                "url": "https://www.dw.com/zh/%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E9%80%89%E4%B8%BE%E5%89%8D%E5%A4%95-%E8%A7%A3%E6%94%BE%E5%86%9B30%E6%9E%B6%E6%AC%A1%E5%86%9B%E6%9C%BA%E5%9C%A8%E5%8F%B0%E6%B5%B7%E5%91%A8%E8%BE%B9%E6%B4%BB%E5%8A%A8/a-80072713"
-            },
-            {
-                "title": "驻格林纳达大使杨舒出席“虚拟中国游”活动 - 中华人民共和国外交部",
+                "title": "中缅两国外长向2026年中缅边民大联欢——纪念中缅边民联欢大会70周年活动致贺信 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-11-26",
-                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVEdHbWJCT053TjMwbEJKUDdaNFZrNmhYME5xcEkzNXZSODN0ME10UVNEQnVZU1drQldYblUybloxTHpCbWU1b3hmSmR6NHBhenhacEtZbDA1UE4wU1BWSjk3Y2ZJMklRd3h1S3lfdHNuRE9GeHJVSGd1NmpEQUVBZzk5d2Q?oc=5"
+                "date": "2026-11-29",
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qZnFhbXFsRUk2WktHQmNZOGFWNjJxQU9nTXZ2ek9NXy1VMGpjdWR0MnMteWdhN0hNcnNTRFhQRlZyNzBVWjRNa3R5QjA1OC1VTDJFNXloMkxsdEJLVklJVDNYcGVXNDZkM3BKTF9R?oc=5"
             },
             {
-                "title": "李强将与全球主要国际经济组织负责人举行“1+10”对话会 - 中华人民共和国外交部",
+                "title": "外交部驻澳门公署特派员卞立新对外宣介党的二十届五中全会精神及APEC第三十三次领导人非正式会议成果 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-11-27",
-                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONU9UbGdYWGlKQWJqSVA0S19RU0JJc0N6M0JzVXF1QmhDSG9iekt0VDdYbEIySjUyYkk0Qk5vVWFMaFpIbm9rcXJjNUN5X1lFR1dDRlRYWnhmX2FlcGNzZXk5ak1uVl9VeTNYQXdpYzJuR1dCU2JNRWE4WDJYN0JtQUEwUHJkekUyTVE?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY0RfRUZXNzFxWlNudEhoZXhQVkRoRDVnVWpKYmZnSXlVbVRLOG52Zkl2U3dWNThIaVd2ZVhGVFBHMWhkNmljaGRMVllDSDZGUVJPX2Y4eWhJS2FoeXU4NXRQTEpoek9JMVFoa0NiYzVkZDhyeF9pT2ZCOHowZmRTajVDdk8?oc=5"
             },
             {
-                "title": "驻哥打基纳巴卢总领事朱兴龙在领区媒体发表署名文章《携手共建亚太共同体 共创区域繁荣新未来》 - 中华人民共和国外交部",
+                "title": "驻马赛总领事何有麟赴格拉斯市全球天然香精香料领军企业推动双边产业合作 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-11-27",
-                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzRNN05QeFd6aFBVUm5qUlhHeGhFRFR2emY5STNwblR6alg2bFBON1hHamJ0NlBHdEdvMTBJM015N05FaXB0bUtvRWpkZE5ZMk14d3ZsLVZlMThiN21mTzVHMjFWQU5zd2NvZEVIR0hlblo1NFNzM2JEWlBNc2ZBb3czR21oNGdlTHc?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWNWVzZVNDljM19FSDlMSWJEdEFpa0Z4aW9ZYXo3d2psMUNTWFZwMjRqNDViNFdpZVZvY1oyZ2gtdWVIRUw0aFh5REp6eHBoTUlZREg2OHM0X2x1VlBhY2xEVnA4RUNrb0JSZ0NzeGozWW9sQ1lWVjR6Q1E0V1RpeWFjaVc?oc=5"
+            },
+            {
+                "title": "城舰携手续新篇，江苏省丰县与海军徐州舰签订双拥共建协议 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-11-28",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xZy01b3JhVlVJSVlKaU43X2NLbnh0cElKUWdCQkpST3o1Qnc3SkxHS0ZDQWRXeU1kbWVHaUl0cW5MU1dZallwbi1HNnhJeEpKNHc?oc=5"
+            },
+            {
+                "title": "高原高血压重在早识别，别让“适应适应”耽误了治疗 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-11-28",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RTXhMLUpxYTVMREpFZGFhMzNZZjI2TkJQUEJ3b3RpOUZxRlgyYl9rOWsyaTQyUm9EWmVSWEZvX09MSTJZUFJzb1c4Z29KQS03TUE?oc=5"
             },
             {
                 "title": "十一部门公布《分布式数字身份互通互认应用规定》 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-11-27",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hZmdFVS1vY215WHlOWnhSeWdsY19qLUZYTUtLMnQ0bUUxODA5cnhpbHpJX0t3THpya2lyN2NiLU4xSFBtT0tpVW1GQTBMMm9uamc?oc=5"
-            },
-            {
-                "title": "陈文清访问奥地利 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-11-27",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45QVZSd2N1VTBTTkVsRk9mdThoY1dVaFpCb0VYSDBDLVM2dnJtT2l4T3ZqdW5ZTzB2T2cwbEV4N2Z0MndEd0s4a1NCTHVaamhDUVE?oc=5"
-            },
-            {
-                "title": "大河平野 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-11-27",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqbnA5c3M1andpUUFYRlBXZXJCOEF6RFhVenRSV1A4N2JFa3hrVmpDSXJpcWtfVUpqbmVLb1hVQW5ZQjhvNmJMbklnb1ZiUXdRNkE?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "OpenAI 转守为攻：反诉苹果窃密，喊话“不公平竞争”",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-11-27",
-                "url": "https://www.ithome.com/1/033/780.htm"
+                "title": "以善意之名夺走孩子-notebooklm",
+                "source": "NewsAPI / Dapenti.com",
+                "date": "2026-11-28",
+                "url": "https://www.dapenti.com/blog/more.asp?name=xilei&id=196999"
             },
             {
-                "title": "马斯克 SpaceX 拓展卫星直连手机业务，有意收购美国 Anterix 900 MHz 频谱",
+                "title": "Denuvo 追查破解者 voices38 身份未果：Discord 无数据、Reddit 拒绝提供资料，Valve 提交 7 个 Steam 账号但未能确认归属",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-11-27",
-                "url": "https://www.ithome.com/1/033/776.htm"
+                "date": "2026-11-28",
+                "url": "https://www.ithome.com/1/033/796.htm"
             },
             {
-                "title": "IBM 咨询部门停止多数 H-1B 签证及绿卡担保，美国员工三周内决定去留",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-11-27",
-                "url": "https://www.ithome.com/1/033/774.htm"
+                "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-11-28",
+                "url": "http://www.geekpark.net/news/374621"
             },
             {
-                "title": "接班机制缺失的政治成本(图)",
+                "title": "英伟达禁售服务器在华叫价340万美元(图)",
                 "source": "NewsAPI / Secretchina.com",
                 "date": "2026-11-27",
-                "url": "https://www.secretchina.com/news/gb/2026/11/28/1108070.html"
+                "url": "https://www.secretchina.com/news/gb/2026/11/28/1108080.html"
             },
             {
-                "title": "台湾“九合一”选举为何牵动北京？",
-                "source": "NewsAPI / Voachinese.com",
+                "title": "IT早报 1128：DeepSeek 灰度测试“消耗额度”；有线电视与 IPTV 广告禁令生效；比亚迪海洋网旗舰 MPV 海鲸亮相；市监总局集中约谈 15 家电动自行车企业...",
+                "source": "NewsAPI / Ithome.com",
                 "date": "2026-11-27",
-                "url": "https://www.voachinese.com/a/why-beijing-is-watching-taiwan-local-elections-and-what-they-could-mean-for-2028-20261127/8228684.html"
+                "url": "https://www.ithome.com/1/033/784.htm"
             },
             {
-                "title": "驻格林纳达大使杨舒出席“虚拟中国游”活动 - 中华人民共和国外交部",
+                "title": "中缅两国外长向2026年中缅边民大联欢——纪念中缅边民联欢大会70周年活动致贺信 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-11-26",
-                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVEdHbWJCT053TjMwbEJKUDdaNFZrNmhYME5xcEkzNXZSODN0ME10UVNEQnVZU1drQldYblUybloxTHpCbWU1b3hmSmR6NHBhenhacEtZbDA1UE4wU1BWSjk3Y2ZJMklRd3h1S3lfdHNuRE9GeHJVSGd1NmpEQUVBZzk5d2Q?oc=5"
+                "date": "2026-11-29",
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qZnFhbXFsRUk2WktHQmNZOGFWNjJxQU9nTXZ2ek9NXy1VMGpjdWR0MnMteWdhN0hNcnNTRFhQRlZyNzBVWjRNa3R5QjA1OC1VTDJFNXloMkxsdEJLVklJVDNYcGVXNDZkM3BKTF9R?oc=5"
             },
             {
-                "title": "李强将与全球主要国际经济组织负责人举行“1+10”对话会 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-11-27",
-                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONU9UbGdYWGlKQWJqSVA0S19RU0JJc0N6M0JzVXF1QmhDSG9iekt0VDdYbEIySjUyYkk0Qk5vVWFMaFpIbm9rcXJjNUN5X1lFR1dDRlRYWnhmX2FlcGNzZXk5ak1uVl9VeTNYQXdpYzJuR1dCU2JNRWE4WDJYN0JtQUEwUHJkekUyTVE?oc=5"
-            },
-            {
-                "title": "驻哥打基纳巴卢总领事朱兴龙在领区媒体发表署名文章《携手共建亚太共同体 共创区域繁荣新未来》 - 中华人民共和国外交部",
+                "title": "外交部驻澳门公署特派员卞立新对外宣介党的二十届五中全会精神及APEC第三十三次领导人非正式会议成果 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-11-27",
-                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzRNN05QeFd6aFBVUm5qUlhHeGhFRFR2emY5STNwblR6alg2bFBON1hHamJ0NlBHdEdvMTBJM015N05FaXB0bUtvRWpkZE5ZMk14d3ZsLVZlMThiN21mTzVHMjFWQU5zd2NvZEVIR0hlblo1NFNzM2JEWlBNc2ZBb3czR21oNGdlTHc?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY0RfRUZXNzFxWlNudEhoZXhQVkRoRDVnVWpKYmZnSXlVbVRLOG52Zkl2U3dWNThIaVd2ZVhGVFBHMWhkNmljaGRMVllDSDZGUVJPX2Y4eWhJS2FoeXU4NXRQTEpoek9JMVFoa0NiYzVkZDhyeF9pT2ZCOHowZmRTajVDdk8?oc=5"
+            },
+            {
+                "title": "驻马赛总领事何有麟赴格拉斯市全球天然香精香料领军企业推动双边产业合作 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-11-27",
+                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWNWVzZVNDljM19FSDlMSWJEdEFpa0Z4aW9ZYXo3d2psMUNTWFZwMjRqNDViNFdpZVZvY1oyZ2gtdWVIRUw0aFh5REp6eHBoTUlZREg2OHM0X2x1VlBhY2xEVnA4RUNrb0JSZ0NzeGozWW9sQ1lWVjR6Q1E0V1RpeWFjaVc?oc=5"
+            },
+            {
+                "title": "城舰携手续新篇，江苏省丰县与海军徐州舰签订双拥共建协议 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-11-28",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xZy01b3JhVlVJSVlKaU43X2NLbnh0cElKUWdCQkpST3o1Qnc3SkxHS0ZDQWRXeU1kbWVHaUl0cW5MU1dZallwbi1HNnhJeEpKNHc?oc=5"
+            },
+            {
+                "title": "高原高血压重在早识别，别让“适应适应”耽误了治疗 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-11-28",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RTXhMLUpxYTVMREpFZGFhMzNZZjI2TkJQUEJ3b3RpOUZxRlgyYl9rOWsyaTQyUm9EWmVSWEZvX09MSTJZUFJzb1c4Z29KQS03TUE?oc=5"
             },
             {
                 "title": "十一部门公布《分布式数字身份互通互认应用规定》 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-11-27",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hZmdFVS1vY215WHlOWnhSeWdsY19qLUZYTUtLMnQ0bUUxODA5cnhpbHpJX0t3THpya2lyN2NiLU4xSFBtT0tpVW1GQTBMMm9uamc?oc=5"
-            },
-            {
-                "title": "陈文清访问奥地利 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-11-27",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45QVZSd2N1VTBTTkVsRk9mdThoY1dVaFpCb0VYSDBDLVM2dnJtT2l4T3ZqdW5ZTzB2T2cwbEV4N2Z0MndEd0s4a1NCTHVaamhDUVE?oc=5"
-            },
-            {
-                "title": "大河平野 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-11-27",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqbnA5c3M1andpUUFYRlBXZXJCOEF6RFhVenRSV1A4N2JFa3hrVmpDSXJpcWtfVUpqbmVLb1hVQW5ZQjhvNmJMbklnb1ZiUXdRNkE?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-11-28T23:19:02.477243+00:00"
+    "last_updated": "2026-11-29T05:29:30.349779+00:00"
 }
