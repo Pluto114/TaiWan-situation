@@ -12,37 +12,55 @@
     "news_sources": {
         "econ": [
             {
-                "title": "无人机界的“重卡” 鹮影60在陕“落地”",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-11-28",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1588332.htm"
-            },
-            {
-                "title": "【喷嚏图卦20261128】你已被移出相亲相爱一家人群聊",
-                "source": "NewsAPI / Dapenti.com",
-                "date": "2026-11-28",
-                "url": "https://www.dapenti.com/blog/more.asp?name=xilei&id=197003"
-            },
-            {
-                "title": "美国空军核心云平台Cloud One遭黑客入侵 内部人士警告“事态极其严重”",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-11-28",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1588274.htm"
-            },
-            {
-                "title": "韩总统李在明：将打造亚洲最大的AI基础设施",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-11-28",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1588270.htm"
-            },
-            {
-                "title": "长安 NEVO X 概念车官宣 12 月 1 日全球首秀，2026 泰国国际车展正式亮相",
+                "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-11-28",
-                "url": "https://www.ithome.com/1/033/850.htm"
+                "url": "https://www.ithome.com/1/034/034.htm"
+            },
+            {
+                "title": "机构预测DRAM价格或于2027年下半年企稳 2028年回落",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-11-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1588366.htm"
+            },
+            {
+                "title": "美国AI数据中心建设热潮加剧全美建筑劳动力紧张局面",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-11-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1588364.htm"
+            },
+            {
+                "title": "陈吉宁落马与习近平的用人困局",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-11-28",
+                "url": "https://www.secretchina.com/news/gb/2026/11/29/1108116.html"
+            },
+            {
+                "title": "B-21“突袭者”首次投掷常规武器 迈入武器测试新阶段",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-11-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1588358.htm"
             }
         ],
         "mil": [
+            {
+                "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-11-28",
+                "url": "https://www.ithome.com/1/034/036.htm"
+            },
+            {
+                "title": "B-21“突袭者”首次投掷常规武器 迈入武器测试新阶段",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-11-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1588358.htm"
+            },
+            {
+                "title": "烽火世界杯首日打完，三支中国队出线形势怎么样了",
+                "source": "NewsAPI / Smzdm.com",
+                "date": "2026-11-28",
+                "url": "https://post.smzdm.com/p/awwmglqg/"
+            },
             {
                 "title": "2100万AI聊天记录被拍卖：42州检察长叫停",
                 "source": "NewsAPI / Smzdm.com",
@@ -56,24 +74,6 @@
                 "url": "https://www.ithome.com/1/034/020.htm"
             },
             {
-                "title": "【喷嚏图卦20261128】你已被移出相亲相爱一家人群聊",
-                "source": "NewsAPI / Dapenti.com",
-                "date": "2026-11-28",
-                "url": "https://www.dapenti.com/blog/more.asp?name=xilei&id=197003"
-            },
-            {
-                "title": "全新实景视图特斯拉 FSD v15 不再独有，小米汽车世界模型 2.0 实时渲染能力公开",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-11-28",
-                "url": "https://www.ithome.com/1/033/919.htm"
-            },
-            {
-                "title": "美国AI代理购物迎来“黑五”大考 约半数大型零售商限制进入",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-11-28",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1588300.htm"
-            },
-            {
                 "title": "中缅两国外长向2026年中缅边民大联欢——纪念中缅边民联欢大会70周年活动致贺信 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-11-29",
@@ -98,48 +98,48 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xZy01b3JhVlVJSVlKaU43X2NLbnh0cElKUWdCQkpST3o1Qnc3SkxHS0ZDQWRXeU1kbWVHaUl0cW5MU1dZallwbi1HNnhJeEpKNHc?oc=5"
             },
             {
-                "title": "高原高血压重在早识别，别让“适应适应”耽误了治疗 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-11-28",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RTXhMLUpxYTVMREpFZGFhMzNZZjI2TkJQUEJ3b3RpOUZxRlgyYl9rOWsyaTQyUm9EWmVSWEZvX09MSTJZUFJzb1c4Z29KQS03TUE?oc=5"
-            },
-            {
                 "title": "初心，融入奉献——走近“七一勋章”获得者（下） - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-11-29",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FUUzBHcVFqMUV5dE9zTl9tang1R2lKb2dCbDZYbHdOOWNma2JZTERRZFVzbFh0WUhnNHZURHE3dmxhOE1INzJmeTNYM045elE?oc=5"
+            },
+            {
+                "title": "海军某支队：“海上铁骑”踏浪前行 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-11-28",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIUnFCTGtfMjhhNTJQQmZrYzc1VFk0Qmdfalk2djdPSllEYTYtY3Rjc0hhc3lOZi04ZXllT01zanZtR3NyYlBnSXgtYjA4TnFBVmc?oc=5"
             }
         ],
         "pol": [
             {
+                "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-11-28",
+                "url": "https://www.ithome.com/1/034/036.htm"
+            },
+            {
+                "title": "美国AI数据中心建设热潮加剧全美建筑劳动力紧张局面",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-11-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1588364.htm"
+            },
+            {
                 "title": "朦胧的天！中国入仙境？诡异气氛拉爆棚！(视频)",
                 "source": "NewsAPI / Secretchina.com",
                 "date": "2026-11-28",
-                "url": "https://www.secretchina.com/news/gb/2026/11/28/1108101.html"
+                "url": "https://www.secretchina.com/news/gb/2026/11/29/1108101.html"
             },
             {
-                "title": "绕开俄罗斯？“中间走廊”既是新通道 也带来新依赖",
-                "source": "NewsAPI / DW (English)",
+                "title": "B-21“突袭者”首次投掷常规武器 迈入武器测试新阶段",
+                "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-11-28",
-                "url": "https://www.dw.com/zh/%E7%BB%95%E5%BC%80%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%AD%E9%97%B4%E8%B5%B0%E5%BB%8A%E6%97%A2%E6%98%AF%E6%96%B0%E9%80%9A%E9%81%93-%E4%B9%9F%E5%B8%A6%E6%9D%A5%E6%96%B0%E4%BE%9D%E8%B5%96/a-80084265"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1588358.htm"
             },
             {
-                "title": "美国多个学区禁用谷歌 AI 功能，并考虑彻底弃用谷歌产品",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-11-28",
-                "url": "https://www.ithome.com/1/033/977.htm"
-            },
-            {
-                "title": "【喷嚏图卦20261128】你已被移出相亲相爱一家人群聊",
+                "title": "智力不再稀缺-notebooklm",
                 "source": "NewsAPI / Dapenti.com",
                 "date": "2026-11-28",
-                "url": "https://www.dapenti.com/blog/more.asp?name=xilei&id=197003"
-            },
-            {
-                "title": "全新实景视图特斯拉 FSD v15 不再独有，小米汽车世界模型 2.0 实时渲染能力公开",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-11-28",
-                "url": "https://www.ithome.com/1/033/919.htm"
+                "url": "https://www.dapenti.com/blog/more.asp?name=xilei&id=197006"
             },
             {
                 "title": "中缅两国外长向2026年中缅边民大联欢——纪念中缅边民联欢大会70周年活动致贺信 - 中华人民共和国外交部",
@@ -166,19 +166,19 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xZy01b3JhVlVJSVlKaU43X2NLbnh0cElKUWdCQkpST3o1Qnc3SkxHS0ZDQWRXeU1kbWVHaUl0cW5MU1dZallwbi1HNnhJeEpKNHc?oc=5"
             },
             {
-                "title": "高原高血压重在早识别，别让“适应适应”耽误了治疗 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-11-28",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RTXhMLUpxYTVMREpFZGFhMzNZZjI2TkJQUEJ3b3RpOUZxRlgyYl9rOWsyaTQyUm9EWmVSWEZvX09MSTJZUFJzb1c4Z29KQS03TUE?oc=5"
-            },
-            {
                 "title": "初心，融入奉献——走近“七一勋章”获得者（下） - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-11-29",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2FUUzBHcVFqMUV5dE9zTl9tang1R2lKb2dCbDZYbHdOOWNma2JZTERRZFVzbFh0WUhnNHZURHE3dmxhOE1INzJmeTNYM045elE?oc=5"
+            },
+            {
+                "title": "海军某支队：“海上铁骑”踏浪前行 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-11-28",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIUnFCTGtfMjhhNTJQQmZrYzc1VFk0Qmdfalk2djdPSllEYTYtY3Rjc0hhc3lOZi04ZXllT01zanZtR3NyYlBnSXgtYjA4TnFBVmc?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-11-29T14:59:41.062779+00:00"
+    "last_updated": "2026-11-29T23:40:13.451213+00:00"
 }
