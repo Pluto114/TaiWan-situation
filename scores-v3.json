@@ -12,37 +12,43 @@
     "news_sources": {
         "econ": [
             {
-                "title": "德语媒体：习近平让高层人人自危",
-                "source": "NewsAPI / DW (English)",
+                "title": "和平统一或对台动武，前美在台协会主席：九合一选举结果给习近平选择空间",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-04",
-                "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%A9%E9%AB%98%E5%B1%82%E4%BA%BA%E4%BA%BA%E8%87%AA%E5%8D%B1/a-80143868"
+                "url": "https://www.voachinese.com/a/former-ait-chair-said-mixed-results-from-taiwan-s-local-elections-gave-xi-jinping-room-to-choose-on-how-to-deal-with-the-island-20261204/8231320.html"
             },
             {
-                "title": "印度钢铁巨头 JSW 下场造车，结果首款车型 Combat 从平台到零件全来自中国",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-04",
-                "url": "https://www.ithome.com/1/037/291.htm"
-            },
-            {
-                "title": "华为 5G-A 局域无源物联基站具备预商用能力，迈出规模部署关键一步",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-04",
-                "url": "https://www.ithome.com/1/037/287.htm"
-            },
-            {
-                "title": "SK海力士放弃在纽约州北部建设450亿美元NAND工厂的计划",
+                "title": "台积电亚利桑那再投千亿美元 特朗普与库克、苏姿丰同台见证",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-04",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589358.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589388.htm"
             },
             {
-                "title": "黄仁勋在国会山遭两党严厉质问 中国舆论寄予同情",
+                "title": "亚马逊下一代AI芯片将采用三星与SK海力士HBM内存",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-04",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589350.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589386.htm"
+            },
+            {
+                "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-04",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589380.htm"
+            },
+            {
+                "title": "台积电再砸1000亿美元扩建美国芯片厂 或联手马斯克(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-04",
+                "url": "https://www.secretchina.com/news/gb/2026/12/05/1108410.html"
             }
         ],
         "mil": [
+            {
+                "title": "IT早报 1205：个人折价出售闲置物品无需缴纳个税；特斯拉 FSD 入华在即；黄仁勋首次承认与英伟达高管有婚外情；一汽大众宝来被曝停产停售...",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-04",
+                "url": "https://www.ithome.com/1/037/333.htm"
+            },
             {
                 "title": "美国多家银行被曝隐私泄露：有人尚未走完开户流程，个人信息就已被发给 Reddit 和 X 广告平台",
                 "source": "NewsAPI / Ithome.com",
@@ -68,10 +74,10 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1589312.htm"
             },
             {
-                "title": "马斯克：特斯拉辅助驾驶会比人类驾驶安全100倍 长期来看人形机器人会占特斯拉收入80%",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-04",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589308.htm"
+                "title": "中华人民共和国和保加利亚共和国关于民事司法协助的协定 - 中华人民共和国-条约数据库",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-05",
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45YXJlTnlYdnloanBHUDVyOHZZcFdPcDVaeWo1a0hsWmtleVgxdmNZcS05SFppMEdhQmNyWmtxYUhUV1VxdGhYekJOZGZSQlhKTkRGMmhHTmVqTGZHcWtrVG1HU0pMd1g2dXJGT01n?oc=5"
             },
             {
                 "title": "中华人民共和国和匈牙利人民共和国科学技术合作协定 - 中华人民共和国-条约数据库",
@@ -84,12 +90,6 @@
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-04",
                 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqRjJ3MnJtdkhqTWh3ZGVINkFEdU5oVDJtSGdwS1JITDNvUGFCYWNhX1JHaFNKc2p6ZWwwVGZKQ1Fnbkg5YmgxWGNHY2FlX0dkdXdZeUFla2s5WDNEZHBYdnNMT0ZxVU1QRDlJcGxR?oc=5"
-            },
-            {
-                "title": "中华人民共和国政府和阿拉伯联合酋长国政府关于促进和保护投资协定 - 中华人民共和国-条约数据库",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-04",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4THBFbV9OU0FvQ2VMeG5pVVZFUGpQd201ekRuQlppQTV5YmVndFpYMXRpUFJoS3ktTktmbHRmVi1hRHdpQUx5d2s1aE5YLUdseFF3TWJPdjVCNE5vZ2UzMmFpYjl2OExxbDBKRU9n?oc=5"
             },
             {
                 "title": "欧盟防务“体检表”暴露多重隐忧 - 军网",
@@ -112,34 +112,40 @@
         ],
         "pol": [
             {
-                "title": "德语媒体：习近平让高层人人自危",
-                "source": "NewsAPI / DW (English)",
-                "date": "2026-12-04",
-                "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%AE%A9%E9%AB%98%E5%B1%82%E4%BA%BA%E4%BA%BA%E8%87%AA%E5%8D%B1/a-80143868"
-            },
-            {
-                "title": "德外长访华前夕，德驻台代表强调德台关系不受中国左右",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-04",
-                "url": "https://www.voachinese.com/a/german-foreign-minister-to-visit-china-next-week-as-berlin-s-taipei-envoy-says-ties-with-taiwan-won-t-be-dictated-by-beijing-20261204/8231132.html"
-            },
-            {
-                "title": "黄仁勋在国会山遭两党严厉质问 中国舆论寄予同情",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-04",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589350.htm"
-            },
-            {
-                "title": "美国芯片出口新规再收紧 亚洲AI数据中心融资遭银行更严格审查",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-04",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589348.htm"
-            },
-            {
-                "title": "美国多家银行被曝隐私泄露：有人尚未走完开户流程，个人信息就已被发给 Reddit 和 X 广告平台",
+                "title": "IT早报 1205：个人折价出售闲置物品无需缴纳个税；特斯拉 FSD 入华在即；黄仁勋首次承认与英伟达高管有婚外情；一汽大众宝来被曝停产停售...",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-04",
-                "url": "https://www.ithome.com/1/037/268.htm"
+                "url": "https://www.ithome.com/1/037/333.htm"
+            },
+            {
+                "title": "台积电亚利桑那再投千亿美元 特朗普与库克、苏姿丰同台见证",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-04",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589388.htm"
+            },
+            {
+                "title": "比特币跌破5万美元 因人工智能引发对加密技术担忧",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-04",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589382.htm"
+            },
+            {
+                "title": "美股新手第一步：别急着追热门股！这6只股票和ETF值得先了解",
+                "source": "NewsAPI / Cnodejs.org",
+                "date": "2026-12-04",
+                "url": "https://cnodejs.org/topic/49396"
+            },
+            {
+                "title": "OpenAI推出ChatGPT“税务体检”功能 免费助美国用户提前规划报税季",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-04",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589374.htm"
+            },
+            {
+                "title": "中华人民共和国和保加利亚共和国关于民事司法协助的协定 - 中华人民共和国-条约数据库",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-05",
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45YXJlTnlYdnloanBHUDVyOHZZcFdPcDVaeWo1a0hsWmtleVgxdmNZcS05SFppMEdhQmNyWmtxYUhUV1VxdGhYekJOZGZSQlhKTkRGMmhHTmVqTGZHcWtrVG1HU0pMd1g2dXJGT01n?oc=5"
             },
             {
                 "title": "中华人民共和国和匈牙利人民共和国科学技术合作协定 - 中华人民共和国-条约数据库",
@@ -152,12 +158,6 @@
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-04",
                 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqRjJ3MnJtdkhqTWh3ZGVINkFEdU5oVDJtSGdwS1JITDNvUGFCYWNhX1JHaFNKc2p6ZWwwVGZKQ1Fnbkg5YmgxWGNHY2FlX0dkdXdZeUFla2s5WDNEZHBYdnNMT0ZxVU1QRDlJcGxR?oc=5"
-            },
-            {
-                "title": "中华人民共和国政府和阿拉伯联合酋长国政府关于促进和保护投资协定 - 中华人民共和国-条约数据库",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-04",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4THBFbV9OU0FvQ2VMeG5pVVZFUGpQd201ekRuQlppQTV5YmVndFpYMXRpUFJoS3ktTktmbHRmVi1hRHdpQUx5d2s1aE5YLUdseFF3TWJPdjVCNE5vZ2UzMmFpYjl2OExxbDBKRU9n?oc=5"
             },
             {
                 "title": "欧盟防务“体检表”暴露多重隐忧 - 军网",
@@ -180,5 +180,5 @@
         ],
         "local": []
     },
-    "last_updated": "2026-12-05T15:10:39.299267+00:00"
+    "last_updated": "2026-12-05T23:48:06.387515+00:00"
 }
