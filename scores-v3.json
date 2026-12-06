@@ -12,6 +12,24 @@
     "news_sources": {
         "econ": [
             {
+                "title": "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-05",
+                "url": "https://www.ithome.com/1/037/572.htm"
+            },
+            {
+                "title": "美光证实已不再生产移动NAND存储器",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-05",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589492.htm"
+            },
+            {
+                "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-05",
+                "url": "https://www.ithome.com/1/037/558.htm"
+            },
+            {
                 "title": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-05",
@@ -22,27 +40,21 @@
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-05",
                 "url": "https://www.cnbeta.com.tw/articles/tech/1589474.htm"
-            },
-            {
-                "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
-                "source": "NewsAPI / Geekpark.net",
-                "date": "2026-12-05",
-                "url": "http://www.geekpark.net/news/374938"
-            },
-            {
-                "title": "中国商飞 C909 将首次执飞澳大利亚定期客运航线，印尼翎亚航空 2027 年 3 月开通巴厘岛航线",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-05",
-                "url": "https://www.ithome.com/1/037/549.htm"
-            },
-            {
-                "title": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-05",
-                "url": "https://www.ithome.com/1/037/548.htm"
             }
         ],
         "mil": [
+            {
+                "title": "国产大众汽车首次出口至北美市场，凌渡 GTS 车型正式登陆墨西哥",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-05",
+                "url": "https://www.ithome.com/1/037/564.htm"
+            },
+            {
+                "title": "英国情报官员：乌克兰战事爆发后已有60万俄军阵亡",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-05",
+                "url": "https://www.voachinese.com/a/mi6-chief-accuses-russia-of-sabotage-assassinations-and-cyber-attacks-while-its-forces-suffer-600-000-deaths-20261205/8231541.html"
+            },
             {
                 "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
                 "source": "NewsAPI / Geekpark.net",
@@ -62,18 +74,6 @@
                 "url": "https://www.ithome.com/1/037/542.htm"
             },
             {
-                "title": "用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布",
-                "source": "NewsAPI / Geekpark.net",
-                "date": "2026-12-05",
-                "url": "http://www.geekpark.net/news/374936"
-            },
-            {
-                "title": "美军F-16在霍尔木兹海峡附近坠毁 伊朗称将其击落 美方仍在调查",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-05",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589418.htm"
-            },
-            {
                 "title": "中华人民共和国政府和蒙古国政府关于保护和利用边界水协定 - 中华人民共和国-条约数据库",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-06",
@@ -98,48 +98,48 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xQ1JkeHlHWEdNREdham9PbExtdER1ODJySWVDaUNoS0NnQ0hRWV81S21NOFFBT1NjZnBaYTM0OGl3QzZLa3pOci1kaFB4T0JZN1E?oc=5"
             },
             {
-                "title": "饱尝一路风雪，都是为了奔向家的方向 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-04",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yQU1yX1FnZTg5dGZEaTVkVGdBNkI1YnJQeVhpNm5zUWtXODZJVXV0ZW1sOWxEd2Z1cGhHVnJfX2ZiZ1owZ2E1eWVhVGtqbGtnelE?oc=5"
-            },
-            {
                 "title": "蓝厅观察丨日本“认知投毒”新套路危害巨大 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-05",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ucHlWZzFEWWllSjhvWC1wNE1NeUJTdnVLOUlyVjFWcHVBbXJEdGg0VEhtS1Z3UGJmbW5IRUhLbDhWdjdEMzF6ZVV3NGdmZGt3enc?oc=5"
+            },
+            {
+                "title": "重访老区看新貌丨贵州赤水：美丽乡村绽新颜 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-06",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PVE5CTV9sV29yWUU5OFFzdUQzR0tnN1dLbUVYRlpZMzBQYkVYSFJmN2g4cUVNRlRTZDAzT1lObUwzUUVRZWJ6OHZNdzBGenpoQkE?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "AI正在改变劳动力市场 即使它并未消灭工作岗位",
+                "title": "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-05",
+                "url": "https://www.ithome.com/1/037/572.htm"
+            },
+            {
+                "title": "无人成功入侵比特币 但其市价因担忧密码学已暴跌65%",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-05",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589474.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589488.htm"
             },
             {
-                "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
-                "source": "NewsAPI / Geekpark.net",
+                "title": "《原声带》罗胜春｜爱的代价：从岁月静好到颠覆者",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-05",
-                "url": "http://www.geekpark.net/news/374938"
+                "url": "https://www.voachinese.com/a/roll-the-tape-luo-shengchun-20261205/8231439.html"
             },
             {
-                "title": "中国商飞 C909 将首次执飞澳大利亚定期客运航线，印尼翎亚航空 2027 年 3 月开通巴厘岛航线",
-                "source": "NewsAPI / Ithome.com",
+                "title": "黄仁勋的260次不知道",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-05",
-                "url": "https://www.ithome.com/1/037/549.htm"
+                "url": "https://www.secretchina.com/news/gb/2026/12/06/1108448.html"
             },
             {
-                "title": "Take-Two 扩大《GTA 6》维权行动：九天内封禁近 1.39 万个 GitHub 仓库，连 Xbox 兼容层也不放过",
-                "source": "NewsAPI / Ithome.com",
+                "title": "川普政府发出警告：在中国投资 风险正在急剧上升(图)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-05",
-                "url": "https://www.ithome.com/1/037/543.htm"
-            },
-            {
-                "title": "德国外长访华前喊话：用对俄影响力结束战争",
-                "source": "NewsAPI / DW (English)",
-                "date": "2026-12-05",
-                "url": "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E8%AE%BF%E5%8D%8E%E5%89%8D%E5%96%8A%E8%AF%9D%E7%94%A8%E5%AF%B9%E4%BF%84%E5%BD%B1%E5%93%8D%E5%8A%9B%E7%BB%93%E6%9D%9F%E6%88%98%E4%BA%89/a-80148797"
+                "url": "https://www.secretchina.com/news/gb/2026/12/06/1108447.html"
             },
             {
                 "title": "中华人民共和国政府和蒙古国政府关于保护和利用边界水协定 - 中华人民共和国-条约数据库",
@@ -166,19 +166,19 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xQ1JkeHlHWEdNREdham9PbExtdER1ODJySWVDaUNoS0NnQ0hRWV81S21NOFFBT1NjZnBaYTM0OGl3QzZLa3pOci1kaFB4T0JZN1E?oc=5"
             },
             {
-                "title": "饱尝一路风雪，都是为了奔向家的方向 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-04",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yQU1yX1FnZTg5dGZEaTVkVGdBNkI1YnJQeVhpNm5zUWtXODZJVXV0ZW1sOWxEd2Z1cGhHVnJfX2ZiZ1owZ2E1eWVhVGtqbGtnelE?oc=5"
-            },
-            {
                 "title": "蓝厅观察丨日本“认知投毒”新套路危害巨大 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-05",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ucHlWZzFEWWllSjhvWC1wNE1NeUJTdnVLOUlyVjFWcHVBbXJEdGg0VEhtS1Z3UGJmbW5IRUhLbDhWdjdEMzF6ZVV3NGdmZGt3enc?oc=5"
+            },
+            {
+                "title": "重访老区看新貌丨贵州赤水：美丽乡村绽新颜 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-06",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PVE5CTV9sV29yWUU5OFFzdUQzR0tnN1dLbUVYRlpZMzBQYkVYSFJmN2g4cUVNRlRTZDAzT1lObUwzUUVRZWJ6OHZNdzBGenpoQkE?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-06T15:11:05.380146+00:00"
+    "last_updated": "2026-12-06T23:53:13.835489+00:00"
 }
