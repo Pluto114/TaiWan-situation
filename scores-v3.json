@@ -12,66 +12,72 @@
     "news_sources": {
         "econ": [
             {
-                "title": "英伟达 CEO 黄仁勋披露公司交易决策机制：每年评估 50 至 100 家公司",
+                "title": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-05",
-                "url": "https://www.ithome.com/1/037/369.htm"
+                "url": "https://www.ithome.com/1/037/554.htm"
             },
             {
-                "title": "韩企最大海外收购即将诞生？曝三星拟 150 亿美元收购美散热巨头 Modexus",
+                "title": "AI正在改变劳动力市场 即使它并未消灭工作岗位",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-05",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589474.htm"
+            },
+            {
+                "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-05",
+                "url": "http://www.geekpark.net/news/374938"
+            },
+            {
+                "title": "中国商飞 C909 将首次执飞澳大利亚定期客运航线，印尼翎亚航空 2027 年 3 月开通巴厘岛航线",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-05",
-                "url": "https://www.ithome.com/1/037/367.htm"
+                "url": "https://www.ithome.com/1/037/549.htm"
             },
             {
-                "title": "美众议院公布黄仁勋闭门问询记录　追查先进芯片是否被转运至中国",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-05",
-                "url": "https://www.voachinese.com/a/house-panels-release-transcript-of-nvidia-ceo-questioning-on-chip-diversion-to-china-20261204/8231443.html"
-            },
-            {
-                "title": "让中国对美国技术栈“上瘾”？黄仁勋的游说主张遭到越来越多的驳斥",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-05",
-                "url": "https://www.voachinese.com/a/getting-china-hooked-on-u-s-ai-chips-not-everyone-agrees-with-jensen-huang-20261204/8231333.html"
-            },
-            {
-                "title": "美国得州退休教师巧用苹果 AirTag 追踪，协助警方破获捐赠物资盗窃案",
+                "title": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-05",
-                "url": "https://www.ithome.com/1/037/352.htm"
+                "url": "https://www.ithome.com/1/037/548.htm"
             }
         ],
         "mil": [
             {
-                "title": "IT早报 1205：个人折价出售闲置物品无需缴纳个税；特斯拉 FSD 入华在即；黄仁勋首次承认与英伟达高管有婚外情；一汽大众宝来被曝停产停售...",
+                "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-05",
+                "url": "http://www.geekpark.net/news/374938"
+            },
+            {
+                "title": "“六边形战士”新一代预警雷达 YLC-34 亮相中国航展",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-04",
-                "url": "https://www.ithome.com/1/037/333.htm"
+                "date": "2026-12-05",
+                "url": "https://www.ithome.com/1/037/544.htm"
             },
             {
-                "title": "美国多家银行被曝隐私泄露：有人尚未走完开户流程，个人信息就已被发给 Reddit 和 X 广告平台",
+                "title": "法拉利全新 Hypercar 定名 499 P2：明年 2 月 8 日正式亮相征战 WEC 2027",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-04",
-                "url": "https://www.ithome.com/1/037/268.htm"
+                "date": "2026-12-05",
+                "url": "https://www.ithome.com/1/037/542.htm"
             },
             {
-                "title": "人形机器兵和机器狼怎么配合？看懂这次协同演示",
-                "source": "NewsAPI / Smzdm.com",
-                "date": "2026-12-04",
-                "url": "https://post.smzdm.com/p/am9o787v/"
+                "title": "用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-05",
+                "url": "http://www.geekpark.net/news/374936"
             },
             {
-                "title": "美国前NASA员工偷走月球车车轮放在二手平台叫卖",
+                "title": "美军F-16在霍尔木兹海峡附近坠毁 伊朗称将其击落 美方仍在调查",
                 "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-04",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589318.htm"
+                "date": "2026-12-05",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589418.htm"
             },
             {
-                "title": "Anthropic甩出重磅报告 用了Claude半年，有人觉得自己变傻了？",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-04",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589312.htm"
+                "title": "中华人民共和国政府和蒙古国政府关于保护和利用边界水协定 - 中华人民共和国-条约数据库",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-06",
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VTUVaWk5OTFRqb1VzNmFqUDFWNjhnTWY4YTJxTGdWYlFpQUJ1NWFvTDVCSmduTTB1TWUxS3N3cU9udDMxT0JMbFpZdENCeG8xdm14TVktcmlEelJVZmdtN3B6ang2OUpZdWNXNUVn?oc=5"
             },
             {
                 "title": "中华人民共和国和保加利亚共和国关于民事司法协助的协定 - 中华人民共和国-条约数据库",
@@ -86,22 +92,16 @@
                 "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
-                "title": "中华人民共和国和匈牙利人民共和国科学技术合作协定 - 中华人民共和国-条约数据库",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-04",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GcDB6TTl0cVRaSE1WVjI5OUhfZS0tQVZBaXNtYlRsdWkwV0JLNndueThDeXNDdDZjUjhtM1NIYjdoelR2eG40ZTRyMU5malZVWGUwcXkxUXFoaUZGVWRRME5JaFM0QTV3akR6R3ln?oc=5"
+                "title": "我国为重复使用火箭设立标准体系 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-06",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xQ1JkeHlHWEdNREdham9PbExtdER1ODJySWVDaUNoS0NnQ0hRWV81S21NOFFBT1NjZnBaYTM0OGl3QzZLa3pOci1kaFB4T0JZN1E?oc=5"
             },
             {
                 "title": "饱尝一路风雪，都是为了奔向家的方向 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-04",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yQU1yX1FnZTg5dGZEaTVkVGdBNkI1YnJQeVhpNm5zUWtXODZJVXV0ZW1sOWxEd2Z1cGhHVnJfX2ZiZ1owZ2E1eWVhVGtqbGtnelE?oc=5"
-            },
-            {
-                "title": "17项重点任务 推进基础教育高质量发展有新部署 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-04",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fWjdGcHNOOGprNTJKZG0wLXlGVGFacGgyTllIVVlQMjFGZTNiS2hMOWliRVBXb2ZYTE1rcUNDYkpDTUxTTzE0Z1lHQkN5SldxR0E?oc=5"
             },
             {
                 "title": "蓝厅观察丨日本“认知投毒”新套路危害巨大 - 军网",
@@ -112,34 +112,40 @@
         ],
         "pol": [
             {
-                "title": "《GTA 6》开发档案入藏法国国家图书馆",
+                "title": "AI正在改变劳动力市场 即使它并未消灭工作岗位",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-05",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589474.htm"
+            },
+            {
+                "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-05",
+                "url": "http://www.geekpark.net/news/374938"
+            },
+            {
+                "title": "中国商飞 C909 将首次执飞澳大利亚定期客运航线，印尼翎亚航空 2027 年 3 月开通巴厘岛航线",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-05",
-                "url": "https://www.ithome.com/1/037/380.htm"
+                "url": "https://www.ithome.com/1/037/549.htm"
             },
             {
-                "title": "不靠“战狼外交”中国古人如何和强国打交道？(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-05",
-                "url": "https://www.secretchina.com/news/gb/2026/12/05/1108408.html"
-            },
-            {
-                "title": "英伟达 CEO 黄仁勋披露公司交易决策机制：每年评估 50 至 100 家公司",
+                "title": "Take-Two 扩大《GTA 6》维权行动：九天内封禁近 1.39 万个 GitHub 仓库，连 Xbox 兼容层也不放过",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-05",
-                "url": "https://www.ithome.com/1/037/369.htm"
+                "url": "https://www.ithome.com/1/037/543.htm"
             },
             {
-                "title": "韩企最大海外收购即将诞生？曝三星拟 150 亿美元收购美散热巨头 Modexus",
-                "source": "NewsAPI / Ithome.com",
+                "title": "德国外长访华前喊话：用对俄影响力结束战争",
+                "source": "NewsAPI / DW (English)",
                 "date": "2026-12-05",
-                "url": "https://www.ithome.com/1/037/367.htm"
+                "url": "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E8%AE%BF%E5%8D%8E%E5%89%8D%E5%96%8A%E8%AF%9D%E7%94%A8%E5%AF%B9%E4%BF%84%E5%BD%B1%E5%93%8D%E5%8A%9B%E7%BB%93%E6%9D%9F%E6%88%98%E4%BA%89/a-80148797"
             },
             {
-                "title": "19岁日本女生惨死 中共不道歉反挑衅 《环球时报》惹众怒(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-05",
-                "url": "https://www.secretchina.com/news/gb/2026/12/05/1108413.html"
+                "title": "中华人民共和国政府和蒙古国政府关于保护和利用边界水协定 - 中华人民共和国-条约数据库",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-06",
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VTUVaWk5OTFRqb1VzNmFqUDFWNjhnTWY4YTJxTGdWYlFpQUJ1NWFvTDVCSmduTTB1TWUxS3N3cU9udDMxT0JMbFpZdENCeG8xdm14TVktcmlEelJVZmdtN3B6ang2OUpZdWNXNUVn?oc=5"
             },
             {
                 "title": "中华人民共和国和保加利亚共和国关于民事司法协助的协定 - 中华人民共和国-条约数据库",
@@ -154,22 +160,16 @@
                 "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
-                "title": "中华人民共和国和匈牙利人民共和国科学技术合作协定 - 中华人民共和国-条约数据库",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-04",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GcDB6TTl0cVRaSE1WVjI5OUhfZS0tQVZBaXNtYlRsdWkwV0JLNndueThDeXNDdDZjUjhtM1NIYjdoelR2eG40ZTRyMU5malZVWGUwcXkxUXFoaUZGVWRRME5JaFM0QTV3akR6R3ln?oc=5"
+                "title": "我国为重复使用火箭设立标准体系 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-06",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xQ1JkeHlHWEdNREdham9PbExtdER1ODJySWVDaUNoS0NnQ0hRWV81S21NOFFBT1NjZnBaYTM0OGl3QzZLa3pOci1kaFB4T0JZN1E?oc=5"
             },
             {
                 "title": "饱尝一路风雪，都是为了奔向家的方向 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-04",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yQU1yX1FnZTg5dGZEaTVkVGdBNkI1YnJQeVhpNm5zUWtXODZJVXV0ZW1sOWxEd2Z1cGhHVnJfX2ZiZ1owZ2E1eWVhVGtqbGtnelE?oc=5"
-            },
-            {
-                "title": "17项重点任务 推进基础教育高质量发展有新部署 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-04",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fWjdGcHNOOGprNTJKZG0wLXlGVGFacGgyTllIVVlQMjFGZTNiS2hMOWliRVBXb2ZYTE1rcUNDYkpDTUxTTzE0Z1lHQkN5SldxR0E?oc=5"
             },
             {
                 "title": "蓝厅观察丨日本“认知投毒”新套路危害巨大 - 军网",
@@ -180,5 +180,5 @@
         ],
         "local": []
     },
-    "last_updated": "2026-12-06T05:42:11.131539+00:00"
+    "last_updated": "2026-12-06T15:11:05.380146+00:00"
 }
