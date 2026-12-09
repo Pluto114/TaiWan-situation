@@ -12,66 +12,66 @@
     "news_sources": {
         "econ": [
             {
-                "title": "纽约华人厨师梁杰财遭袭身亡 吴彦祖批市府及主流媒体回应迟缓",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-07",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589750.htm"
-            },
-            {
-                "title": "奔驰员工同意无偿增加工时 换取德国工厂得以维持运营",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-07",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589746.htm"
-            },
-            {
-                "title": "德智库：2027中欧博弈加剧 但不想打全面贸易战(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-07",
-                "url": "https://www.secretchina.com/news/gb/2026/12/07/1108396.html"
-            },
-            {
-                "title": "国产大模型，出了一口恶气",
+                "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
                 "source": "NewsAPI / Geekpark.net",
-                "date": "2026-12-07",
-                "url": "http://www.geekpark.net/news/375027"
+                "date": "2026-12-08",
+                "url": "http://www.geekpark.net/news/375031"
             },
             {
-                "title": "5499 → 4019 元：苹果 iPad mini 8 国补再降，京东多重优惠再降价",
+                "title": "尼日利亚宣布埃博拉疫情结束……刚果（金）疫情仍持续蔓延- 阿视亚经济 - 아시아경제",
+                "source": "NewsAPI / Asiae.co.kr",
+                "date": "2026-12-08",
+                "url": "https://www.asiae.co.kr/cn/article/2026120806420602303"
+            },
+            {
+                "title": "英国16岁以下未成年人将自5月26日起被禁止使用社交媒体账号",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-08",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589802.htm"
+            },
+            {
+                "title": "Solidigm已取消其在纽约投资450亿美元的NAND工厂项目",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-08",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589800.htm"
+            },
+            {
+                "title": "OpenAI 申请驳回校园枪击案诉讼，称没有义务向警方预警",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-07",
-                "url": "https://www.ithome.com/1/038/290.htm"
+                "url": "https://www.ithome.com/1/038/326.htm"
             }
         ],
         "mil": [
             {
-                "title": "有城市首店，有品牌首店，还有独特的选址，这 4 家新亮相的咖啡店值得留意",
-                "source": "NewsAPI / Toodaylab.com",
-                "date": "2026-12-07",
-                "url": "https://www.toodaylab.com/84320"
+                "title": "东风标致 4008 燃动版上市，官方指导价 9.97 万元",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-08",
+                "url": "https://www.ithome.com/1/038/392.htm"
             },
             {
-                "title": "珠海航展吸引新买家 专家：难超军火出口大国",
-                "source": "NewsAPI / DW (English)",
-                "date": "2026-12-07",
-                "url": "https://www.dw.com/zh/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E5%90%B8%E5%BC%95%E6%96%B0%E4%B9%B0%E5%AE%B6-%E4%B8%93%E5%AE%B6%E9%9A%BE%E8%B6%85%E5%86%9B%E7%81%AB%E5%87%BA%E5%8F%A3%E5%A4%A7%E5%9B%BD/a-80161103"
+                "title": "美国国务院支付系统“SHIFTS”遭黑客攻击，或影响情报机构海外活动",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-08",
+                "url": "https://www.ithome.com/1/038/347.htm"
             },
             {
-                "title": "国产大模型，出了一口恶气",
-                "source": "NewsAPI / Geekpark.net",
-                "date": "2026-12-07",
-                "url": "http://www.geekpark.net/news/375027"
-            },
-            {
-                "title": "伊朗权力生变 美中情局称革命卫队掌权(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-07",
-                "url": "https://www.secretchina.com/news/gb/2026/12/07/1108511.html"
-            },
-            {
-                "title": "至少1.08亿美元英伟达硬件流入俄罗斯 部分芯片被发现用于无人机和导弹",
+                "title": "Solidigm已取消其在纽约投资450亿美元的NAND工厂项目",
                 "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-08",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1589800.htm"
+            },
+            {
+                "title": "斩获全球顶会最佳论文：英伟达携 150+ 项 AI 成果惊艳亮相，医疗、气候、机器人全面开花",
+                "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-07",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589724.htm"
+                "url": "https://www.ithome.com/1/038/313.htm"
+            },
+            {
+                "title": "《VOA今日焦点》音频",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-07",
+                "url": "https://www.voachinese.com/a/8227288.html"
             },
             {
                 "title": "2026年12月7日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -118,34 +118,34 @@
         ],
         "pol": [
             {
-                "title": "纽约华人厨师梁杰财遭袭身亡 吴彦祖批市府及主流媒体回应迟缓",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-07",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589750.htm"
+                "title": "全球仅此一台：路虎纯电揽胜 SV Aura 亮相，灵感来自莫桑比克珍贵红宝石",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-08",
+                "url": "https://www.ithome.com/1/038/353.htm"
             },
             {
-                "title": "奔驰员工同意无偿增加工时 换取德国工厂得以维持运营",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-07",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589746.htm"
+                "title": "美国国务院支付系统“SHIFTS”遭黑客攻击，或影响情报机构海外活动",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-08",
+                "url": "https://www.ithome.com/1/038/347.htm"
             },
             {
-                "title": "德智库：2027中欧博弈加剧 但不想打全面贸易战(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-07",
-                "url": "https://www.secretchina.com/news/gb/2026/12/07/1108396.html"
+                "title": "污染与碰撞风险并存，反对方寻求推翻 SpaceX 百万数据卫星获批决定",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-08",
+                "url": "https://www.ithome.com/1/038/342.htm"
             },
             {
-                "title": "三星据称再度大幅上调DRAM价格 第四季度价格较第三季度再涨约20%",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-07",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589738.htm"
-            },
-            {
-                "title": "国产大模型，出了一口恶气",
+                "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
                 "source": "NewsAPI / Geekpark.net",
-                "date": "2026-12-07",
-                "url": "http://www.geekpark.net/news/375027"
+                "date": "2026-12-08",
+                "url": "http://www.geekpark.net/news/375031"
+            },
+            {
+                "title": "NASA 罗曼太空望远镜首批科学图像公布：宇宙真的美得超乎想象",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-08",
+                "url": "https://www.ithome.com/1/038/334.htm"
             },
             {
                 "title": "2026年12月7日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -192,5 +192,5 @@
         ],
         "local": []
     },
-    "last_updated": "2026-12-08T17:36:53.968030+00:00"
+    "last_updated": "2026-12-09T03:10:32.332325+00:00"
 }
