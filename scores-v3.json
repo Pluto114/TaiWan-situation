@@ -12,66 +12,66 @@
     "news_sources": {
         "econ": [
             {
-                "title": "涉違反美國出口管制 中國商人遭起訴",
-                "source": "NewsAPI / DW (English)",
-                "date": "2026-12-09",
-                "url": "https://www.dw.com/zh/%E6%B6%89%E8%BF%9D%E5%8F%8D%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E9%81%AD%E8%B5%B7%E8%AF%89/a-80177382"
-            },
-            {
-                "title": "深化台日供应链 专家吁签经贸协议、建立常设协调机制(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-09",
-                "url": "https://www.secretchina.com/news/gb/2026/12/09/1108611.html"
-            },
-            {
-                "title": "颗粒污染成混合键合最大难题 韩国Bestbon CEO称等离子切割并非量产可行方案",
+                "title": "三星电视将首次采用“中国芯”？中国厂商已进入供应链",
                 "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-09",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590056.htm"
+                "date": "2026-12-10",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590204.htm"
             },
             {
-                "title": "理想汽车谢炎回应自研芯片受限传闻：马赫 M100 目前正常生产和出货，马赫 M200 也已获 CCATS 认证",
+                "title": "RISC-V 已占全球处理器市场 25% 的份额，标准社区在沪发布",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-09",
-                "url": "https://www.ithome.com/1/039/373.htm"
+                "date": "2026-12-10",
+                "url": "https://www.ithome.com/1/039/909.htm"
             },
             {
-                "title": "龙芯 3C6000 通过国家商密二级密码模块认证：内部独立集成 SE 安全密码模块，原生支持 SM2/3/4 等国密算法",
+                "title": "中兴通讯：All in RISC-V 是芯片主战略，云端 AI 是必须拿下的战场",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-09",
-                "url": "https://www.ithome.com/1/039/331.htm"
+                "date": "2026-12-10",
+                "url": "https://www.ithome.com/1/039/905.htm"
+            },
+            {
+                "title": "继 3060 之后：曝英伟达 RTX 3070 Ti 显卡进入复产测试阶段，仅限中国大陆销售",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-10",
+                "url": "https://www.ithome.com/1/039/899.htm"
+            },
+            {
+                "title": "张忠谋最新访谈，重申全球化已死",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-10",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590186.htm"
             }
         ],
         "mil": [
             {
-                "title": "《中国企业家》2026 年“25 位影响力企业家”揭晓：雷军、刘强东、梁文锋、于东来入选",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-09",
-                "url": "https://www.ithome.com/1/039/318.htm"
-            },
-            {
-                "title": "三星推出 Galaxy S26 Defence Edition 手机：专为欧洲武装部队设计",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-09",
-                "url": "https://www.ithome.com/1/039/317.htm"
-            },
-            {
-                "title": "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
-                "source": "NewsAPI / Ifanr.com",
-                "date": "2026-12-09",
-                "url": "https://www.ifanr.com/1699901"
-            },
-            {
-                "title": "美国七成民众支持武力保台 美议员：台湾必须做好抵抗准备(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-09",
-                "url": "https://www.secretchina.com/news/gb/2026/12/09/1108567.html"
-            },
-            {
-                "title": "微软总裁称AI实验室私下承认：可能无法控制未来6到12个月内推出的模型",
+                "title": "苹果公布2026年美国iPhone应用下载榜：ChatGPT蝉联第一",
                 "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-09",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1589980.htm"
+                "date": "2026-12-10",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590196.htm"
+            },
+            {
+                "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-10",
+                "url": "http://www.geekpark.net/news/375204"
+            },
+            {
+                "title": "张忠谋最新访谈，重申全球化已死",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-10",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590186.htm"
+            },
+            {
+                "title": "中国企业尝试赴美租用英伟达算力以绕开出口管制",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-10",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590170.htm"
+            },
+            {
+                "title": "藏族首位战斗机女飞行员格桑白珍亮相航展，驾歼-11BS做机动展示",
+                "source": "NewsAPI / Smzdm.com",
+                "date": "2026-12-10",
+                "url": "https://post.smzdm.com/p/a26q0kr2/"
             },
             {
                 "title": "2026年12月9日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -80,10 +80,10 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnODF4WjFMQ2JMaFQ4cFpad2VYTlVCWUxzdFFGU29xS1g2eWdqVDFhVVVtb1ZOTXg5T05wVEp1c1VTWTVEMEJwbUNyQlgyUUl1amIycTJrT2NiQkxJaEZMa2l2dVliVzZ2aHh2X1ZOQWUyLUFUb2c?oc=5"
             },
             {
-                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "title": "2026年12月10日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2024-05-16",
-                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
+                "date": "2026-12-10",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yLTJneVl1ZlV2QUx6dDJuRWxOM2UzeHcwN3E4TFk0WkljeEUxVnFFbGN3ckZxOFAwMC1iMXBnWDhnSmI1a2VvNDhqUnFNc2N6aHV5LXpqZVJSNHRjM29tV2JMUy1JSldsZmpjNnFRdlNmbGtqc1E?oc=5"
             },
             {
                 "title": "中华人民共和国与亚洲开发银行贷款协定（普通业务：化肥行业贷款项目） - 中华人民共和国-条约数据库",
@@ -98,48 +98,48 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xd3JCNk0yR2VYRFZWYlh6NDJmSDVBcW5WVl9JenB6bTdaSG5HejlmZV8yS2t0ZC1UUVNYWUVSZmg1TFNLNTEwUXR5MzJZRk0wOUE?oc=5"
             },
             {
+                "title": "加强全周期纪律教育 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-10",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCMHNZSGhuYUFmQVI3MTMwMzhmQ1liOUxPX1lSV2dCSl9abVhneDVoeV9hTmE3djcyNlpSUHJ3NjR5ZUxVTVExRm9zSUZ2ODg0YUE?oc=5"
+            },
+            {
                 "title": "山东模拟画像专家、军人后代林宇辉为254位烈士复原容貌 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-09",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TOEFEQ3dQa3U4RzdLaE9vb0tHdTh1czR4TU9SUTZpcXhDd29mVDlTd0NIVm4xQjkwdFdGbF9Mak55alBKX1VRY0lieW91R0F4WkE?oc=5"
-            },
-            {
-                "title": "学习贯彻党的二十届五中全会精神|实事求是就是\"最大的党性\" - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-08",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcU1hYXhmMHFGTUdSNTJKdnpoQ0ZuTER2aEdfZlFwWlhkcVN6STQ3NWpXQkJqX3RBbTQzWVI2WXp6V0FKN0p3a25PUWtLTlktdEE?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "从销售员到首位德国选择党州长：西格蒙德何许人也？",
-                "source": "NewsAPI / DW (English)",
-                "date": "2026-12-09",
-                "url": "https://www.dw.com/zh/%E4%BB%8E%E9%94%80%E5%94%AE%E5%91%98%E5%88%B0%E9%A6%96%E4%BD%8D%E5%BE%B7%E5%9B%BD%E9%80%89%E6%8B%A9%E5%85%9A%E5%B7%9E%E9%95%BF%E8%A5%BF%E6%A0%BC%E8%92%99%E5%BE%B7%E4%BD%95%E8%AE%B8%E4%BA%BA%E4%B9%9F/a-80178784"
-            },
-            {
-                "title": "欧盟拟立法限制 AI 读取员工脑数据，防范“职场脑力监控”",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-09",
-                "url": "https://www.ithome.com/1/039/486.htm"
-            },
-            {
-                "title": "大众汽车推“冲刺奖金”：2027 年 2 月底前自愿离职的员工最多可额外获 5 万欧元补偿",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-09",
-                "url": "https://www.ithome.com/1/039/454.htm"
-            },
-            {
-                "title": "理想汽车谢炎回应自研芯片受限传闻：马赫 M100 目前正常生产和出货，马赫 M200 也已获 CCATS 认证",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-09",
-                "url": "https://www.ithome.com/1/039/373.htm"
-            },
-            {
-                "title": "最高能省50亿欧元 中国技术让大众高层吵起来了",
+                "title": "美国众议院通过禁总统和国会议员购买股票的法案",
                 "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-09",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590042.htm"
+                "date": "2026-12-10",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590202.htm"
+            },
+            {
+                "title": "苹果公布2026年美国iPhone应用下载榜：ChatGPT蝉联第一",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-10",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590196.htm"
+            },
+            {
+                "title": "AI攻击激增，安全巨头CEO警告：又一场“千年虫”式大考将至",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-10",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590192.htm"
+            },
+            {
+                "title": "给银河做 CT：我国科学家破解“拉德克利夫波”起源，成果登上《自然》封面",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-10",
+                "url": "https://www.ithome.com/1/039/889.htm"
+            },
+            {
+                "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-10",
+                "url": "http://www.geekpark.net/news/375204"
             },
             {
                 "title": "2026年12月9日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -148,10 +148,10 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnODF4WjFMQ2JMaFQ4cFpad2VYTlVCWUxzdFFGU29xS1g2eWdqVDFhVVVtb1ZOTXg5T05wVEp1c1VTWTVEMEJwbUNyQlgyUUl1amIycTJrT2NiQkxJaEZMa2l2dVliVzZ2aHh2X1ZOQWUyLUFUb2c?oc=5"
             },
             {
-                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "title": "2026年12月10日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2024-05-16",
-                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
+                "date": "2026-12-10",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yLTJneVl1ZlV2QUx6dDJuRWxOM2UzeHcwN3E4TFk0WkljeEUxVnFFbGN3ckZxOFAwMC1iMXBnWDhnSmI1a2VvNDhqUnFNc2N6aHV5LXpqZVJSNHRjM29tV2JMUy1JSldsZmpjNnFRdlNmbGtqc1E?oc=5"
             },
             {
                 "title": "中华人民共和国与亚洲开发银行贷款协定（普通业务：化肥行业贷款项目） - 中华人民共和国-条约数据库",
@@ -166,19 +166,19 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xd3JCNk0yR2VYRFZWYlh6NDJmSDVBcW5WVl9JenB6bTdaSG5HejlmZV8yS2t0ZC1UUVNYWUVSZmg1TFNLNTEwUXR5MzJZRk0wOUE?oc=5"
             },
             {
+                "title": "加强全周期纪律教育 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-10",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCMHNZSGhuYUFmQVI3MTMwMzhmQ1liOUxPX1lSV2dCSl9abVhneDVoeV9hTmE3djcyNlpSUHJ3NjR5ZUxVTVExRm9zSUZ2ODg0YUE?oc=5"
+            },
+            {
                 "title": "山东模拟画像专家、军人后代林宇辉为254位烈士复原容貌 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-09",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TOEFEQ3dQa3U4RzdLaE9vb0tHdTh1czR4TU9SUTZpcXhDd29mVDlTd0NIVm4xQjkwdFdGbF9Mak55alBKX1VRY0lieW91R0F4WkE?oc=5"
-            },
-            {
-                "title": "学习贯彻党的二十届五中全会精神|实事求是就是\"最大的党性\" - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-08",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcU1hYXhmMHFGTUdSNTJKdnpoQ0ZuTER2aEdfZlFwWlhkcVN6STQ3NWpXQkJqX3RBbTQzWVI2WXp6V0FKN0p3a25PUWtLTlktdEE?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-10T12:51:40.131215+00:00"
+    "last_updated": "2026-12-11T08:50:40.829679+00:00"
 }
