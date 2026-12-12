@@ -12,72 +12,66 @@
     "news_sources": {
         "econ": [
             {
-                "title": "《双人成行 2》游戏官宣 2028 年发售，改为父女冒险",
+                "title": "英伟达CEO黄仁勋就安全疏漏致歉，承诺遏制超级智能芯片违规流向中国",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-11",
+                "url": "https://www.voachinese.com/a/nvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211/8234046.html"
+            },
+            {
+                "title": "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-11",
-                "url": "https://www.ithome.com/1/040/330.htm"
+                "url": "https://www.ithome.com/1/040/783.htm"
             },
             {
-                "title": "卢比奥促查英伟达芯片流入中国 称已尽责(图)",
-                "source": "NewsAPI / Secretchina.com",
+                "title": "国际油价12月11日大跌：布油跌破85美元，创8月以来新低",
+                "source": "NewsAPI / Smzdm.com",
                 "date": "2026-12-11",
-                "url": "https://www.secretchina.com/news/gb/2026/12/11/1108660.html"
+                "url": "https://post.smzdm.com/p/a95k67ee/"
             },
             {
-                "title": "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起",
-                "source": "NewsAPI / Geekpark.net",
+                "title": "德语媒体：入世25周年——中国的崛起与西方的衰落",
+                "source": "NewsAPI / DW (English)",
                 "date": "2026-12-11",
-                "url": "http://www.geekpark.net/news/375238"
+                "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%85%A5%E4%B8%9625%E5%91%A8%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%B4%9B%E8%B5%B7%E4%B8%8E%E8%A5%BF%E6%96%B9%E7%9A%84%E8%A1%B0%E8%90%BD/a-80202962"
             },
             {
-                "title": "帕克预言2027大震荡 川普将再次遇险？(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-10",
-                "url": "https://www.secretchina.com/news/gb/2026/12/11/1108676.html"
-            },
-            {
-                "title": "黄仁勋：NVIDIA将保留AI云系统所有权以遏制芯片走私",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590310.htm"
+                "title": "入世25年中国变身世贸规则制定者 过剩产能、低价倾销冲击全球",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-11",
+                "url": "https://www.voachinese.com/a/reviewing-the-25th-anniversary-of-china-joining-wto-20261211/8233904.html"
             }
         ],
         "mil": [
             {
+                "title": "美空军限制平台一访问权限　军用软件库发现中国企业代码(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-11",
+                "url": "https://www.secretchina.com/news/gb/2026/12/11/1108710.html"
+            },
+            {
+                "title": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-11",
+                "url": "https://www.ithome.com/1/040/757.htm"
+            },
+            {
+                "title": "杨慧：AI 的下一次提速，可能来自量子计算",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-11",
+                "url": "http://www.geekpark.net/news/375287"
+            },
+            {
+                "title": "Google资深工程师任职14年后公开辞职 批评公司放弃AI武器禁令并危险地加速研发",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-11",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590336.htm"
+            },
+            {
                 "title": "Meta公布脑科学新研究：让AI重建人脑感知的影像和声音",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-10",
                 "url": "https://www.cnbeta.com.tw/articles/tech/1590302.htm"
-            },
-            {
-                "title": "美国空军限制旗舰软件交付平台 因发现源自中国的代码",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590284.htm"
-            },
-            {
-                "title": "美国之音中文广播 (2026年12月10日)",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-10",
-                "url": "https://www.voachinese.com/a/8228542.html"
-            },
-            {
-                "title": "中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-10",
-                "url": "https://www.voachinese.com/a/centcom-says-us-naval-blockade-cut-off-35-billion-in-iranian-oil-revenue-20261210/8233470.html"
-            },
-            {
-                "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-10",
-                "url": "https://www.ithome.com/1/040/150.htm"
-            },
-            {
-                "title": "2026年12月10日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-10",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yLTJneVl1ZlV2QUx6dDJuRWxOM2UzeHcwN3E4TFk0WkljeEUxVnFFbGN3ckZxOFAwMC1iMXBnWDhnSmI1a2VvNDhqUnFNc2N6aHV5LXpqZVJSNHRjM29tV2JMUy1JSldsZmpjNnFRdlNmbGtqc1E?oc=5"
             },
             {
                 "title": "2026年12月11日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -92,60 +86,66 @@
                 "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
+                "title": "外交部政务服务平台 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2022-01-17",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBubHFHYXF4LW1GRlFfRy1RSXJManVRbW0tNS1aZzRFY1RtZHVGcWlrcmVTQndVNW5hVkN0bzh1eU85VmdVY05tcw?oc=5"
+            },
+            {
                 "title": "加强全周期纪律教育 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-10",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCMHNZSGhuYUFmQVI3MTMwMzhmQ1liOUxPX1lSV2dCSl9abVhneDVoeV9hTmE3djcyNlpSUHJ3NjR5ZUxVTVExRm9zSUZ2ODg0YUE?oc=5"
             },
             {
-                "title": "坚定信心凝聚共识推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 - 军网",
+                "title": "联播+｜定调2027：新部署里的民生主线 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-10",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16dUJPUkRMdmJFWGRXY0pEUThrZWZheTczb05CUGd0Y0Q4UWNiLU5nV2ZndzZGbW1nSzNrTGFoYlJhb0NnZWVmaG5RLU5VckRYRGc?oc=5"
+                "date": "2026-12-12",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhekUzOE1mbGtlcnJmRDdTcFBxZmNLdWdSWm8zUWRCMU45U0hMbnE0VmpqWlJWRExyUW5sZVlRVFh4dVhLSjVNcGs3UnpEQkxYMXc?oc=5"
             },
             {
-                "title": "不断开创以中国式现代化全面推进强国建设、民族复兴伟业新局面 - 军网",
+                "title": "第一观察｜从习近平主席G20时间读懂全球发展中的中国担当 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-10",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ybnRJRjg1czdGZnVQN3AtZGtWS0ZMX0w1UFJjXy0tRGE0RlIwU3JkdTVMTFBFNm5FWV9rRVA0ek96OHVNeEx1aVpYVmdtNUY1T2c?oc=5"
+                "date": "2026-12-12",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QdmFLbTlxSHA4VG5qUzhFeVd1RUpTc19UYnFocHRVTnNMRVA4MTlQQzBOZTh0dF85NFJkSnB2VzZneVpkbzIxenZUYWtWa3VCN0E?oc=5"
+            },
+            {
+                "title": "海事法规 - 上海海事局",
+                "source": "官方信源 / 海事局",
+                "date": "2019-06-07",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TTGFOSEpQS2hSOFgtSlQ0TERoeWNoZzlxaF94VjAtbDRYakJwT1FONzdVQUhuT1hfU3BYYlVFUFlqZGl0Zk5xT1RGVTA?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "梁杰财遇害后 “屋顶上的韩国人”喊出 纽泽西见！(图)",
-                "source": "NewsAPI / Secretchina.com",
+                "title": "“结束一党专政，中国值得民主” 国际人权日示威者在伦敦中国使馆前抗议",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-11",
-                "url": "https://www.secretchina.com/news/gb/2026/12/11/1108679.html"
+                "url": "https://www.voachinese.com/a/uk-china-embassy-human-rights-day-rally-20261211/8233879.html"
             },
             {
-                "title": "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起",
+                "title": "日本政府资助AI机器人陪伴独居老人 情感依赖引发争议",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-11",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590416.htm"
+            },
+            {
+                "title": "爆款沉淀一年半后，小米眼镜想帮 AI 看清你",
                 "source": "NewsAPI / Geekpark.net",
                 "date": "2026-12-11",
-                "url": "http://www.geekpark.net/news/375238"
+                "url": "http://www.geekpark.net/news/375290"
             },
             {
-                "title": "帕克预言2027大震荡 川普将再次遇险？(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-10",
-                "url": "https://www.secretchina.com/news/gb/2026/12/11/1108676.html"
+                "title": "福特公布全新中型皮卡 Frontline：计划 2027 年亮相，材料成本比 Ranger 低两成",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-11",
+                "url": "https://www.ithome.com/1/040/780.htm"
             },
             {
-                "title": "黄仁勋：NVIDIA将保留AI云系统所有权以遏制芯片走私",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590310.htm"
-            },
-            {
-                "title": "Meta公布脑科学新研究：让AI重建人脑感知的影像和声音",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590302.htm"
-            },
-            {
-                "title": "2026年12月10日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-10",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yLTJneVl1ZlV2QUx6dDJuRWxOM2UzeHcwN3E4TFk0WkljeEUxVnFFbGN3ckZxOFAwMC1iMXBnWDhnSmI1a2VvNDhqUnFNc2N6aHV5LXpqZVJSNHRjM29tV2JMUy1JSldsZmpjNnFRdlNmbGtqc1E?oc=5"
+                "title": "德语媒体：入世25周年——中国的崛起与西方的衰落",
+                "source": "NewsAPI / DW (English)",
+                "date": "2026-12-11",
+                "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%85%A5%E4%B8%9625%E5%91%A8%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%B4%9B%E8%B5%B7%E4%B8%8E%E8%A5%BF%E6%96%B9%E7%9A%84%E8%A1%B0%E8%90%BD/a-80202962"
             },
             {
                 "title": "2026年12月11日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -160,25 +160,37 @@
                 "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
+                "title": "外交部政务服务平台 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2022-01-17",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBubHFHYXF4LW1GRlFfRy1RSXJManVRbW0tNS1aZzRFY1RtZHVGcWlrcmVTQndVNW5hVkN0bzh1eU85VmdVY05tcw?oc=5"
+            },
+            {
                 "title": "加强全周期纪律教育 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-10",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCMHNZSGhuYUFmQVI3MTMwMzhmQ1liOUxPX1lSV2dCSl9abVhneDVoeV9hTmE3djcyNlpSUHJ3NjR5ZUxVTVExRm9zSUZ2ODg0YUE?oc=5"
             },
             {
-                "title": "坚定信心凝聚共识推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 - 军网",
+                "title": "联播+｜定调2027：新部署里的民生主线 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-10",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16dUJPUkRMdmJFWGRXY0pEUThrZWZheTczb05CUGd0Y0Q4UWNiLU5nV2ZndzZGbW1nSzNrTGFoYlJhb0NnZWVmaG5RLU5VckRYRGc?oc=5"
+                "date": "2026-12-12",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhekUzOE1mbGtlcnJmRDdTcFBxZmNLdWdSWm8zUWRCMU45U0hMbnE0VmpqWlJWRExyUW5sZVlRVFh4dVhLSjVNcGs3UnpEQkxYMXc?oc=5"
             },
             {
-                "title": "不断开创以中国式现代化全面推进强国建设、民族复兴伟业新局面 - 军网",
+                "title": "第一观察｜从习近平主席G20时间读懂全球发展中的中国担当 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-10",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ybnRJRjg1czdGZnVQN3AtZGtWS0ZMX0w1UFJjXy0tRGE0RlIwU3JkdTVMTFBFNm5FWV9rRVA0ek96OHVNeEx1aVpYVmdtNUY1T2c?oc=5"
+                "date": "2026-12-12",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QdmFLbTlxSHA4VG5qUzhFeVd1RUpTc19UYnFocHRVTnNMRVA4MTlQQzBOZTh0dF85NFJkSnB2VzZneVpkbzIxenZUYWtWa3VCN0E?oc=5"
+            },
+            {
+                "title": "海事法规 - 上海海事局",
+                "source": "官方信源 / 海事局",
+                "date": "2019-06-07",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TTGFOSEpQS2hSOFgtSlQ0TERoeWNoZzlxaF94VjAtbDRYakJwT1FONzdVQUhuT1hfU3BYYlVFUFlqZGl0Zk5xT1RGVTA?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-12T05:01:29.709491+00:00"
+    "last_updated": "2026-12-12T21:30:38.422187+00:00"
 }
