@@ -12,72 +12,66 @@
     "news_sources": {
         "econ": [
             {
-                "title": "三星电视将首次采用“中国芯”？中国厂商已进入供应链",
+                "title": "《双人成行 2》游戏官宣 2028 年发售，改为父女冒险",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-11",
+                "url": "https://www.ithome.com/1/040/330.htm"
+            },
+            {
+                "title": "卢比奥促查英伟达芯片流入中国 称已尽责(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-11",
+                "url": "https://www.secretchina.com/news/gb/2026/12/11/1108660.html"
+            },
+            {
+                "title": "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-11",
+                "url": "http://www.geekpark.net/news/375238"
+            },
+            {
+                "title": "帕克预言2027大震荡 川普将再次遇险？(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-10",
+                "url": "https://www.secretchina.com/news/gb/2026/12/11/1108676.html"
+            },
+            {
+                "title": "黄仁勋：NVIDIA将保留AI云系统所有权以遏制芯片走私",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590204.htm"
-            },
-            {
-                "title": "RISC-V 已占全球处理器市场 25% 的份额，标准社区在沪发布",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-10",
-                "url": "https://www.ithome.com/1/039/909.htm"
-            },
-            {
-                "title": "中兴通讯：All in RISC-V 是芯片主战略，云端 AI 是必须拿下的战场",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-10",
-                "url": "https://www.ithome.com/1/039/905.htm"
-            },
-            {
-                "title": "继 3060 之后：曝英伟达 RTX 3070 Ti 显卡进入复产测试阶段，仅限中国大陆销售",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-10",
-                "url": "https://www.ithome.com/1/039/899.htm"
-            },
-            {
-                "title": "张忠谋最新访谈，重申全球化已死",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590186.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590310.htm"
             }
         ],
         "mil": [
             {
-                "title": "苹果公布2026年美国iPhone应用下载榜：ChatGPT蝉联第一",
+                "title": "Meta公布脑科学新研究：让AI重建人脑感知的影像和声音",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590196.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590302.htm"
             },
             {
-                "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
-                "source": "NewsAPI / Geekpark.net",
-                "date": "2026-12-10",
-                "url": "http://www.geekpark.net/news/375204"
-            },
-            {
-                "title": "张忠谋最新访谈，重申全球化已死",
+                "title": "美国空军限制旗舰软件交付平台 因发现源自中国的代码",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590186.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590284.htm"
             },
             {
-                "title": "中国企业尝试赴美租用英伟达算力以绕开出口管制",
-                "source": "NewsAPI / Cnbeta.com.tw",
+                "title": "美国之音中文广播 (2026年12月10日)",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590170.htm"
+                "url": "https://www.voachinese.com/a/8228542.html"
             },
             {
-                "title": "藏族首位战斗机女飞行员格桑白珍亮相航展，驾歼-11BS做机动展示",
-                "source": "NewsAPI / Smzdm.com",
+                "title": "中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-10",
-                "url": "https://post.smzdm.com/p/a26q0kr2/"
+                "url": "https://www.voachinese.com/a/centcom-says-us-naval-blockade-cut-off-35-billion-in-iranian-oil-revenue-20261210/8233470.html"
             },
             {
-                "title": "2026年12月9日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-09",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnODF4WjFMQ2JMaFQ4cFpad2VYTlVCWUxzdFFGU29xS1g2eWdqVDFhVVVtb1ZOTXg5T05wVEp1c1VTWTVEMEJwbUNyQlgyUUl1amIycTJrT2NiQkxJaEZMa2l2dVliVzZ2aHh2X1ZOQWUyLUFUb2c?oc=5"
+                "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-10",
+                "url": "https://www.ithome.com/1/040/150.htm"
             },
             {
                 "title": "2026年12月10日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -86,16 +80,16 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yLTJneVl1ZlV2QUx6dDJuRWxOM2UzeHcwN3E4TFk0WkljeEUxVnFFbGN3ckZxOFAwMC1iMXBnWDhnSmI1a2VvNDhqUnFNc2N6aHV5LXpqZVJSNHRjM29tV2JMUy1JSldsZmpjNnFRdlNmbGtqc1E?oc=5"
             },
             {
-                "title": "中华人民共和国与亚洲开发银行贷款协定（普通业务：化肥行业贷款项目） - 中华人民共和国-条约数据库",
+                "title": "2026年12月11日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-09",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEQTVjdTgxRmhVcU5vR3hvaEpFeElzWl9acm5kVUdFN0Y2amZsRUlyWTAxTnJDWmk1QngyN0haUFVzNnI0Vm5tRXJBZDB2UVNoc2ZBWEVNTkxsb1daQzRBTjNFdHFhajd0YVZpZ3h3?oc=5"
+                "date": "2026-12-11",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wVDNGeUdsRXNyQlVhNDN4NDZLdDdYUkRmSl9YMTROaV9FR3VQYWF1ZlpFbmtUM1A3NEhPY2lBLTQ5SkRFSVFRLV9ydm5FVjZnZVM2U0JtaDJmR3ozaEVyRE5HTEVWcG5UOGVVYWpWeEwyU3BtVnc?oc=5"
             },
             {
-                "title": "打卡湖北舰！搭乘“超级电梯” 从机库上升到飞行甲板 一个字酷～ - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-10",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xd3JCNk0yR2VYRFZWYlh6NDJmSDVBcW5WVl9JenB6bTdaSG5HejlmZV8yS2t0ZC1UUVNYWUVSZmg1TFNLNTEwUXR5MzJZRk0wOUE?oc=5"
+                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2024-05-16",
+                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
                 "title": "加强全周期纪律教育 - 军网",
@@ -104,48 +98,48 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCMHNZSGhuYUFmQVI3MTMwMzhmQ1liOUxPX1lSV2dCSl9abVhneDVoeV9hTmE3djcyNlpSUHJ3NjR5ZUxVTVExRm9zSUZ2ODg0YUE?oc=5"
             },
             {
-                "title": "山东模拟画像专家、军人后代林宇辉为254位烈士复原容貌 - 军网",
+                "title": "坚定信心凝聚共识推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-09",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TOEFEQ3dQa3U4RzdLaE9vb0tHdTh1czR4TU9SUTZpcXhDd29mVDlTd0NIVm4xQjkwdFdGbF9Mak55alBKX1VRY0lieW91R0F4WkE?oc=5"
+                "date": "2026-12-10",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16dUJPUkRMdmJFWGRXY0pEUThrZWZheTczb05CUGd0Y0Q4UWNiLU5nV2ZndzZGbW1nSzNrTGFoYlJhb0NnZWVmaG5RLU5VckRYRGc?oc=5"
+            },
+            {
+                "title": "不断开创以中国式现代化全面推进强国建设、民族复兴伟业新局面 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-10",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ybnRJRjg1czdGZnVQN3AtZGtWS0ZMX0w1UFJjXy0tRGE0RlIwU3JkdTVMTFBFNm5FWV9rRVA0ek96OHVNeEx1aVpYVmdtNUY1T2c?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "美国众议院通过禁总统和国会议员购买股票的法案",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590202.htm"
+                "title": "梁杰财遇害后 “屋顶上的韩国人”喊出 纽泽西见！(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-11",
+                "url": "https://www.secretchina.com/news/gb/2026/12/11/1108679.html"
             },
             {
-                "title": "苹果公布2026年美国iPhone应用下载榜：ChatGPT蝉联第一",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590196.htm"
-            },
-            {
-                "title": "AI攻击激增，安全巨头CEO警告：又一场“千年虫”式大考将至",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-10",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590192.htm"
-            },
-            {
-                "title": "给银河做 CT：我国科学家破解“拉德克利夫波”起源，成果登上《自然》封面",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-10",
-                "url": "https://www.ithome.com/1/039/889.htm"
-            },
-            {
-                "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
+                "title": "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起",
                 "source": "NewsAPI / Geekpark.net",
-                "date": "2026-12-10",
-                "url": "http://www.geekpark.net/news/375204"
+                "date": "2026-12-11",
+                "url": "http://www.geekpark.net/news/375238"
             },
             {
-                "title": "2026年12月9日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-09",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnODF4WjFMQ2JMaFQ4cFpad2VYTlVCWUxzdFFGU29xS1g2eWdqVDFhVVVtb1ZOTXg5T05wVEp1c1VTWTVEMEJwbUNyQlgyUUl1amIycTJrT2NiQkxJaEZMa2l2dVliVzZ2aHh2X1ZOQWUyLUFUb2c?oc=5"
+                "title": "帕克预言2027大震荡 川普将再次遇险？(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-10",
+                "url": "https://www.secretchina.com/news/gb/2026/12/11/1108676.html"
+            },
+            {
+                "title": "黄仁勋：NVIDIA将保留AI云系统所有权以遏制芯片走私",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-10",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590310.htm"
+            },
+            {
+                "title": "Meta公布脑科学新研究：让AI重建人脑感知的影像和声音",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-10",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590302.htm"
             },
             {
                 "title": "2026年12月10日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -154,16 +148,16 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yLTJneVl1ZlV2QUx6dDJuRWxOM2UzeHcwN3E4TFk0WkljeEUxVnFFbGN3ckZxOFAwMC1iMXBnWDhnSmI1a2VvNDhqUnFNc2N6aHV5LXpqZVJSNHRjM29tV2JMUy1JSldsZmpjNnFRdlNmbGtqc1E?oc=5"
             },
             {
-                "title": "中华人民共和国与亚洲开发银行贷款协定（普通业务：化肥行业贷款项目） - 中华人民共和国-条约数据库",
+                "title": "2026年12月11日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-09",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEQTVjdTgxRmhVcU5vR3hvaEpFeElzWl9acm5kVUdFN0Y2amZsRUlyWTAxTnJDWmk1QngyN0haUFVzNnI0Vm5tRXJBZDB2UVNoc2ZBWEVNTkxsb1daQzRBTjNFdHFhajd0YVZpZ3h3?oc=5"
+                "date": "2026-12-11",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wVDNGeUdsRXNyQlVhNDN4NDZLdDdYUkRmSl9YMTROaV9FR3VQYWF1ZlpFbmtUM1A3NEhPY2lBLTQ5SkRFSVFRLV9ydm5FVjZnZVM2U0JtaDJmR3ozaEVyRE5HTEVWcG5UOGVVYWpWeEwyU3BtVnc?oc=5"
             },
             {
-                "title": "打卡湖北舰！搭乘“超级电梯” 从机库上升到飞行甲板 一个字酷～ - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-10",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xd3JCNk0yR2VYRFZWYlh6NDJmSDVBcW5WVl9JenB6bTdaSG5HejlmZV8yS2t0ZC1UUVNYWUVSZmg1TFNLNTEwUXR5MzJZRk0wOUE?oc=5"
+                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2024-05-16",
+                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
                 "title": "加强全周期纪律教育 - 军网",
@@ -172,13 +166,19 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCMHNZSGhuYUFmQVI3MTMwMzhmQ1liOUxPX1lSV2dCSl9abVhneDVoeV9hTmE3djcyNlpSUHJ3NjR5ZUxVTVExRm9zSUZ2ODg0YUE?oc=5"
             },
             {
-                "title": "山东模拟画像专家、军人后代林宇辉为254位烈士复原容貌 - 军网",
+                "title": "坚定信心凝聚共识推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-09",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TOEFEQ3dQa3U4RzdLaE9vb0tHdTh1czR4TU9SUTZpcXhDd29mVDlTd0NIVm4xQjkwdFdGbF9Mak55alBKX1VRY0lieW91R0F4WkE?oc=5"
+                "date": "2026-12-10",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16dUJPUkRMdmJFWGRXY0pEUThrZWZheTczb05CUGd0Y0Q4UWNiLU5nV2ZndzZGbW1nSzNrTGFoYlJhb0NnZWVmaG5RLU5VckRYRGc?oc=5"
+            },
+            {
+                "title": "不断开创以中国式现代化全面推进强国建设、民族复兴伟业新局面 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-10",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ybnRJRjg1czdGZnVQN3AtZGtWS0ZMX0w1UFJjXy0tRGE0RlIwU3JkdTVMTFBFNm5FWV9rRVA0ek96OHVNeEx1aVpYVmdtNUY1T2c?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-11T08:50:40.829679+00:00"
+    "last_updated": "2026-12-12T05:01:29.709491+00:00"
 }
