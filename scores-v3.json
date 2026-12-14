@@ -12,37 +12,49 @@
     "news_sources": {
         "econ": [
             {
-                "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
+                "title": "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-12",
-                "url": "https://www.ithome.com/1/041/027.htm"
+                "date": "2026-12-13",
+                "url": "https://www.ithome.com/1/041/108.htm"
             },
             {
-                "title": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型",
+                "title": "本土岗位外流，美国娱乐软件协会呼吁国会为电子游戏提供税收抵免",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-12",
-                "url": "https://www.ithome.com/1/041/022.htm"
+                "date": "2026-12-13",
+                "url": "https://www.ithome.com/1/041/096.htm"
             },
             {
-                "title": "前高管公开批评微软在开放权重AI问题上故技重施",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-12",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590514.htm"
-            },
-            {
-                "title": "马来西亚总理安瓦尔：不接受美国限制在马投资企业跟中国做生意",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-12",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590498.htm"
-            },
-            {
-                "title": "聚焦游戏赛道：realme 真我推出全新品牌口号“Own Your Game”",
+                "title": "马斯克驳斥特斯拉与 SpaceX 合并谈判溢价传闻：假新闻",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-12",
-                "url": "https://www.ithome.com/1/040/966.htm"
+                "date": "2026-12-13",
+                "url": "https://www.ithome.com/1/041/093.htm"
+            },
+            {
+                "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-13",
+                "url": "https://www.ithome.com/1/041/091.htm"
+            },
+            {
+                "title": "英国父亲为孩子打造复古游戏主机 Skiva，用 3D 打印的 NFC 黑胶唱片实现自动存 / 读档",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-13",
+                "url": "https://www.ithome.com/1/041/081.htm"
             }
         ],
         "mil": [
+            {
+                "title": "华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-13",
+                "url": "http://www.geekpark.net/news/375295"
+            },
+            {
+                "title": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班...",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-12",
+                "url": "https://www.ithome.com/1/041/067.htm"
+            },
             {
                 "title": "民航局就充电宝乘机新规征求意见：禁止托运、机上禁用",
                 "source": "NewsAPI / Cnbeta.com.tw",
@@ -62,16 +74,16 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1590458.htm"
             },
             {
-                "title": "表盘里塞了艘航母？飞亚达2680元新表，买的是文创还是机械",
-                "source": "NewsAPI / Smzdm.com",
-                "date": "2026-12-12",
-                "url": "https://post.smzdm.com/p/awwmdeem/"
+                "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-13",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QW1lUTFhc3MzcmNrdzRqak4wdGhYQTJvNVZhTzA2U2NOaG83b1ZkdFZnWU1RODFkc3kzeTZqRkMwT0tNRFBua1A4Z09KLWR0eVpGZVpYQThhelQ2V0NrRUEyVjA5Z0lqaUE4?oc=5"
             },
             {
-                "title": "中国民航局拟要求旅客携带充电宝符合新国标",
-                "source": "NewsAPI / Ithome.com",
+                "title": "中华人民共和国政府和新西兰政府关于中国和新西兰在奥克兰和上海互设总领事馆的换文 - 中华人民共和国-条约数据库",
+                "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-12",
-                "url": "https://www.ithome.com/1/040/830.htm"
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5WDAtMWM1RE9FNHpvbE1DdTBoUkdiZ2xrZG1LaEVtYWk4SXh2MTFNOEJiYjQtSmxONElOVWZ5Ri1pWmVPbGpkSEQ5ckRGc1ZDOU91dWI3X0lDY0ZUWHlyWnlqY0hSNjIzaTNMOEFB?oc=5"
             },
             {
                 "title": "中华人民共和国政府和乍得共和国政府关于中国派遣医疗队赴乍得工作的议定书 - 中华人民共和国-条约数据库",
@@ -80,66 +92,66 @@
                 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uVnIzYzUyYks2Z1Y4RUpiUWZ1QXJOR2g5UFB0MlNQb1NONjFGcWl4MzFRVVI1WUo5M0pqaDJnaElrNUtEd0ZiVmR3ZE9iQVlDRW9NYWFSMXgwQUFfRkwzTVZndTZIaG5SaVdTN3Jn?oc=5"
             },
             {
-                "title": "中华人民共和国 - 中华人民共和国-条约数据库",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-12",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaTU2dDdybnJTWExBZlFwNmRtMTZGS1hCX1BNSmRzYWU1SzJGeU8tRHFjTEhWZkNQdUxFTlQ0Vk5JeXdscDZSQl9FSFhhWlg1al9mbXRUNHB1QVpHc2pGMFkyNFNNMlR0bk1pa2Z3?oc=5"
-            },
-            {
-                "title": "中华人民共和国 - 中华人民共和国-条约数据库",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-12",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BeDhWM25BYTlENEk3RGQxXzVGdHBZZWJrTlp1NXdnSHZPYndZWWFSUnkxcVhFYWx5Z3NkUkdGd2lCakFiT2lmY3pwbHVkTUUyTDBZLVRjZjIzenZ1Nl9RMUpyR2EyRW11WHhMbDZB?oc=5"
-            },
-            {
                 "title": "切莫临阵“抱佛脚”，工作需要扎实打基础、稳步抓落实 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-12",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xUUktRFhfUnhZbzVVd0ZGMHV3NDBucjRSS0NhSnFPbl8yZGdXUks4aDZaN3dwV1E4RGlhN2dhd3AwTFJCMWVHZDVoUTZkeWkwMkE?oc=5"
             },
             {
+                "title": "红色足迹丨红军走过的小道 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-14",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmSXktYWRpR3l5OGx5REN0Rk9UM0thaHBTWENIX3poOGRJWVFRcWx0ZVYtUXFEZFUtNDlhQnNUWlVUcXdlRHoyM3JUNWVWNTFrQ1E?oc=5"
+            },
+            {
                 "title": "联播+｜定调2027：新部署里的民生主线 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-12",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhekUzOE1mbGtlcnJmRDdTcFBxZmNLdWdSWm8zUWRCMU45U0hMbnE0VmpqWlJWRExyUW5sZVlRVFh4dVhLSjVNcGs3UnpEQkxYMXc?oc=5"
-            },
-            {
-                "title": "第一观察｜从习近平主席G20时间读懂全球发展中的中国担当 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-12",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QdmFLbTlxSHA4VG5qUzhFeVd1RUpTc19UYnFocHRVTnNMRVA4MTlQQzBOZTh0dF85NFJkSnB2VzZneVpkbzIxenZUYWtWa3VCN0E?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
+                "title": "本土岗位外流，美国娱乐软件协会呼吁国会为电子游戏提供税收抵免",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-12",
-                "url": "https://www.ithome.com/1/041/027.htm"
+                "date": "2026-12-13",
+                "url": "https://www.ithome.com/1/041/096.htm"
             },
             {
-                "title": "工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破",
+                "title": "马斯克驳斥特斯拉与 SpaceX 合并谈判溢价传闻：假新闻",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-12",
-                "url": "https://www.ithome.com/1/041/023.htm"
+                "date": "2026-12-13",
+                "url": "https://www.ithome.com/1/041/093.htm"
             },
             {
-                "title": "前高管公开批评微软在开放权重AI问题上故技重施",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-12",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590514.htm"
+                "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-13",
+                "url": "https://www.ithome.com/1/041/091.htm"
             },
             {
-                "title": "马斯克炮轰盖茨花钱买正面报道 数据显示累计达5.38亿美元",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-12",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590504.htm"
+                "title": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-13",
+                "url": "https://www.ithome.com/1/041/085.htm"
             },
             {
-                "title": "马来西亚总理安瓦尔：不接受美国限制在马投资企业跟中国做生意",
-                "source": "NewsAPI / Cnbeta.com.tw",
+                "title": "华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-13",
+                "url": "http://www.geekpark.net/news/375295"
+            },
+            {
+                "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-13",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QW1lUTFhc3MzcmNrdzRqak4wdGhYQTJvNVZhTzA2U2NOaG83b1ZkdFZnWU1RODFkc3kzeTZqRkMwT0tNRFBua1A4Z09KLWR0eVpGZVpYQThhelQ2V0NrRUEyVjA5Z0lqaUE4?oc=5"
+            },
+            {
+                "title": "中华人民共和国政府和新西兰政府关于中国和新西兰在奥克兰和上海互设总领事馆的换文 - 中华人民共和国-条约数据库",
+                "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-12",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590498.htm"
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5WDAtMWM1RE9FNHpvbE1DdTBoUkdiZ2xrZG1LaEVtYWk4SXh2MTFNOEJiYjQtSmxONElOVWZ5Ri1pWmVPbGpkSEQ5ckRGc1ZDOU91dWI3X0lDY0ZUWHlyWnlqY0hSNjIzaTNMOEFB?oc=5"
             },
             {
                 "title": "中华人民共和国政府和乍得共和国政府关于中国派遣医疗队赴乍得工作的议定书 - 中华人民共和国-条约数据库",
@@ -148,37 +160,25 @@
                 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uVnIzYzUyYks2Z1Y4RUpiUWZ1QXJOR2g5UFB0MlNQb1NONjFGcWl4MzFRVVI1WUo5M0pqaDJnaElrNUtEd0ZiVmR3ZE9iQVlDRW9NYWFSMXgwQUFfRkwzTVZndTZIaG5SaVdTN3Jn?oc=5"
             },
             {
-                "title": "中华人民共和国 - 中华人民共和国-条约数据库",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-12",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaTU2dDdybnJTWExBZlFwNmRtMTZGS1hCX1BNSmRzYWU1SzJGeU8tRHFjTEhWZkNQdUxFTlQ0Vk5JeXdscDZSQl9FSFhhWlg1al9mbXRUNHB1QVpHc2pGMFkyNFNNMlR0bk1pa2Z3?oc=5"
-            },
-            {
-                "title": "中华人民共和国 - 中华人民共和国-条约数据库",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-12",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BeDhWM25BYTlENEk3RGQxXzVGdHBZZWJrTlp1NXdnSHZPYndZWWFSUnkxcVhFYWx5Z3NkUkdGd2lCakFiT2lmY3pwbHVkTUUyTDBZLVRjZjIzenZ1Nl9RMUpyR2EyRW11WHhMbDZB?oc=5"
-            },
-            {
                 "title": "切莫临阵“抱佛脚”，工作需要扎实打基础、稳步抓落实 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-12",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xUUktRFhfUnhZbzVVd0ZGMHV3NDBucjRSS0NhSnFPbl8yZGdXUks4aDZaN3dwV1E4RGlhN2dhd3AwTFJCMWVHZDVoUTZkeWkwMkE?oc=5"
             },
             {
+                "title": "红色足迹丨红军走过的小道 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-14",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmSXktYWRpR3l5OGx5REN0Rk9UM0thaHBTWENIX3poOGRJWVFRcWx0ZVYtUXFEZFUtNDlhQnNUWlVUcXdlRHoyM3JUNWVWNTFrQ1E?oc=5"
+            },
+            {
                 "title": "联播+｜定调2027：新部署里的民生主线 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-12",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhekUzOE1mbGtlcnJmRDdTcFBxZmNLdWdSWm8zUWRCMU45U0hMbnE0VmpqWlJWRExyUW5sZVlRVFh4dVhLSjVNcGs3UnpEQkxYMXc?oc=5"
-            },
-            {
-                "title": "第一观察｜从习近平主席G20时间读懂全球发展中的中国担当 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-12",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QdmFLbTlxSHA4VG5qUzhFeVd1RUpTc19UYnFocHRVTnNMRVA4MTlQQzBOZTh0dF85NFJkSnB2VzZneVpkbzIxenZUYWtWa3VCN0E?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-13T11:33:08.356675+00:00"
+    "last_updated": "2026-12-14T03:10:04.154002+00:00"
 }
