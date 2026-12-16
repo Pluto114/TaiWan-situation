@@ -12,37 +12,43 @@
     "news_sources": {
         "econ": [
             {
-                "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
+                "title": "IT早报 1216：DeepSeek 用华为加速卡算子效率升至 3.57 倍；曝小米 SU7 加长版 SU9 现身北京通州；曝红果短剧试水付费免广告...",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/513.htm"
+                "url": "https://www.ithome.com/1/042/534.htm"
             },
             {
-                "title": "Google将Gemini Live高级智能体功能向免费用户开放",
+                "title": "既售卖芯片又提供资金，曝英伟达为甲骨文 AI 基建提供 157 亿美元融资",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-15",
+                "url": "https://www.ithome.com/1/042/533.htm"
+            },
+            {
+                "title": "20国集团峰会领导人发表《多拉尔宣言》",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-15",
+                "url": "https://www.voachinese.com/a/doral-declaration-issued-at-g20-summit-20261215/8235426.html"
+            },
+            {
+                "title": "OpenAI CEO奥特曼赴国会：讨论为AI设“共同限制和安全标准”",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-15",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590916.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590964.htm"
             },
             {
-                "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
-                "source": "NewsAPI / Ithome.com",
+                "title": "美拟彻底瘫痪中国芯片制造 盟国不满(图)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/492.htm"
-            },
-            {
-                "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/490.htm"
-            },
-            {
-                "title": "德语媒体：G20峰会 欧洲人只能充当配角",
-                "source": "NewsAPI / DW (English)",
-                "date": "2026-12-15",
-                "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93g20%E5%B3%B0%E4%BC%9A-%E6%AC%A7%E6%B4%B2%E4%BA%BA%E5%8F%AA%E8%83%BD%E5%85%85%E5%BD%93%E9%85%8D%E8%A7%92/a-80231286"
+                "url": "https://www.secretchina.com/news/gb/2026/12/16/1108877.html"
             }
         ],
         "mil": [
+            {
+                "title": "九国联手助乌打造新反导系统 俄乌启动战争以来最大规模换俘(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-15",
+                "url": "https://www.secretchina.com/news/gb/2026/12/16/1108883.html"
+            },
             {
                 "title": "国家超算互联网发布国内首个面向第五代科研范式的人机共研平台 SCNet 科学智能体",
                 "source": "NewsAPI / Ithome.com",
@@ -68,28 +74,22 @@
                 "url": "https://www.secretchina.com/news/gb/2026/12/15/1108819.html"
             },
             {
-                "title": "陈吉宁部署反腐8天后被查 中共反腐工作引发外界关注(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-15",
-                "url": "https://www.secretchina.com/news/gb/2026/12/15/1108833.html"
-            },
-            {
                 "title": "2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JYVlkc3YtTFRnOGNVakpndkttZm1IaEFqeEVPSFo3bW5LU3hjWXB0Rk05MGRDc0V1R0Fra3h6VWRSRzkybEpydDk1MmVkNnVZczM0VjJCVy1YTDdxeGVqZUctRUxFN1NON29MdUkxWEk4V2NXZVE?oc=5"
             },
             {
-                "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-14",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kZkNZWEd2S05oMHpiM0MxOHlRcVNTeUtaZ1FEYUhUT0NaMGdqdDVzOXBWQlkxZHI4cEJRdHJvd2pGOTM2bmtZeHduWXNrVl9PUFljckJpQldMMUpNNjJUeUpLeG5zTzN1Zzl3?oc=5"
-            },
-            {
                 "title": "习近平会见英国首相伯纳姆 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-15",
                 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxbi00V09PVGpMZmRWR3lDcGg2QWxxMjY3V2tMLUo4ck1EeGdpZl9sSjVNRGM1TjhRLVJXOEhBM1c4MGVZZGlGdzRaNXZUc3BOQ2RDay1ieTZmTGplTWo5MTJWeHZ0RUNwMVFR?oc=5"
+            },
+            {
+                "title": "习近平出席美国总统特朗普举行的晚宴 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WanlncnJRY1REUjNFS0xqMGQ3ZVBucXBLT0FiSXl2eVgzRTFhRnRzR1c3QndGelB4Y05RWjFsY1k5UnptVFF1ckxLdXVJSUcxcG9uakkxSkFjeXRfNzI5WU9mc1hqcUIwaFJz?oc=5"
             },
             {
                 "title": "信息支援部队某部探索“一人一案” 精准育才模式 - 军网",
@@ -112,73 +112,37 @@
         ],
         "pol": [
             {
-                "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
+                "title": "IT早报 1216：DeepSeek 用华为加速卡算子效率升至 3.57 倍；曝小米 SU7 加长版 SU9 现身北京通州；曝红果短剧试水付费免广告...",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/513.htm"
+                "url": "https://www.ithome.com/1/042/534.htm"
             },
             {
-                "title": "梅赛德斯-AMG GLC 53 纯电 SUV 发布：671 马力，续航超 600 公里",
+                "title": "既售卖芯片又提供资金，曝英伟达为甲骨文 AI 基建提供 157 亿美元融资",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/497.htm"
+                "url": "https://www.ithome.com/1/042/533.htm"
             },
             {
-                "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+                "title": "肯尼迪机场滑行道两架客机发生碰撞",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-15",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590944.htm"
+            },
+            {
+                "title": "美国之音中文广播 (2026年12月15日) 俄罗斯与乌克兰将交换3404名战俘，为战争以来规模最大的一次交换；美国对委内瑞拉宣布释放政治犯表示欢迎",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-15",
+                "url": "https://www.voachinese.com/a/8230237.html"
+            },
+            {
+                "title": "谷歌 macOS 版 Gemini 应用向用户免费开放电脑操作功能",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/492.htm"
-            },
-            {
-                "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/490.htm"
-            },
-            {
-                "title": "德语媒体：G20峰会 欧洲人只能充当配角",
-                "source": "NewsAPI / DW (English)",
-                "date": "2026-12-15",
-                "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93g20%E5%B3%B0%E4%BC%9A-%E6%AC%A7%E6%B4%B2%E4%BA%BA%E5%8F%AA%E8%83%BD%E5%85%85%E5%BD%93%E9%85%8D%E8%A7%92/a-80231286"
-            },
-            {
-                "title": "2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JYVlkc3YtTFRnOGNVakpndkttZm1IaEFqeEVPSFo3bW5LU3hjWXB0Rk05MGRDc0V1R0Fra3h6VWRSRzkybEpydDk1MmVkNnVZczM0VjJCVy1YTDdxeGVqZUctRUxFN1NON29MdUkxWEk4V2NXZVE?oc=5"
-            },
-            {
-                "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-14",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kZkNZWEd2S05oMHpiM0MxOHlRcVNTeUtaZ1FEYUhUT0NaMGdqdDVzOXBWQlkxZHI4cEJRdHJvd2pGOTM2bmtZeHduWXNrVl9PUFljckJpQldMMUpNNjJUeUpLeG5zTzN1Zzl3?oc=5"
-            },
-            {
-                "title": "习近平会见英国首相伯纳姆 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-15",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxbi00V09PVGpMZmRWR3lDcGg2QWxxMjY3V2tMLUo4ck1EeGdpZl9sSjVNRGM1TjhRLVJXOEhBM1c4MGVZZGlGdzRaNXZUc3BOQ2RDay1ieTZmTGplTWo5MTJWeHZ0RUNwMVFR?oc=5"
-            },
-            {
-                "title": "信息支援部队某部探索“一人一案” 精准育才模式 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BcWplR1RYT3VJaFVfNUxER05CQkxpalVCaTlzY3Jsd2xXU1pZNUYyRlFtQm5iTTdhRzUtM2JrenRBQnNrZjBBNGVTVGxreXBpRFE?oc=5"
-            },
-            {
-                "title": "时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43UmFGdFFUWEhncS1xU1B6N0Y1N3BaRUlpUEQ4Q0xXZ1QwU1ljUGowaTExZnYwZGtYdXFjRHpIcVQwSEtDTU8yZHM1eXlIVE05bmc?oc=5"
-            },
-            {
-                "title": "习近平会见巴西总统卢拉 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-15",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQQVk3U1ZHWG1ZZEI5QUY5cUxJOFZWMjg3QzFncGtSeDBaSmlTbzVhM2MxY3E0RHo5cXF2a0t3dWw5cnhuQ21vNk9PT2lUYndVYVE?oc=5"
+                "url": "https://www.ithome.com/1/042/527.htm"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-16T16:39:43.864923+00:00"
+    "last_updated": "2026-12-16T23:44:11.264941+00:00"
 }
