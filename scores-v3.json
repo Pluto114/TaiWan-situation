@@ -12,37 +12,61 @@
     "news_sources": {
         "econ": [
             {
-                "title": "二十一大前求稳 中国经济难题待解(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-15",
-                "url": "https://www.secretchina.com/news/gb/2026/12/15/1108834.html"
-            },
-            {
-                "title": "甲骨文试图驳斥“AI 悲观论”：2027 至 2030 财年投资资金已全部落实",
+                "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/041/857.htm"
+                "url": "https://www.ithome.com/1/042/513.htm"
             },
             {
-                "title": "SpaceX 星舰第 16 次试飞定档 12 月 20 日，将尝试同时回收助推器和飞船",
+                "title": "Google将Gemini Live高级智能体功能向免费用户开放",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-15",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590916.htm"
+            },
+            {
+                "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/041/847.htm"
+                "url": "https://www.ithome.com/1/042/492.htm"
             },
             {
-                "title": "甲骨文云业务营收增长超预期，缓解投资者担忧并推动美股期货上涨",
+                "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/041/842.htm"
+                "url": "https://www.ithome.com/1/042/490.htm"
             },
             {
-                "title": "IT早报 1215：苹果 Apple 智能现已面向中国用户正式推出；法拉第未来官宣退出整车制造业务；微信官宣支持“方言语音转文字”；恒大汽车正式从港股退市...",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-14",
-                "url": "https://www.ithome.com/1/041/832.htm"
+                "title": "德语媒体：G20峰会 欧洲人只能充当配角",
+                "source": "NewsAPI / DW (English)",
+                "date": "2026-12-15",
+                "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93g20%E5%B3%B0%E4%BC%9A-%E6%AC%A7%E6%B4%B2%E4%BA%BA%E5%8F%AA%E8%83%BD%E5%85%85%E5%BD%93%E9%85%8D%E8%A7%92/a-80231286"
             }
         ],
         "mil": [
+            {
+                "title": "国家超算互联网发布国内首个面向第五代科研范式的人机共研平台 SCNet 科学智能体",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-15",
+                "url": "https://www.ithome.com/1/042/454.htm"
+            },
+            {
+                "title": "比亚迪在英国提起诉讼 要求法院裁定路虎卫士设计权无效",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-15",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590900.htm"
+            },
+            {
+                "title": "因应中共威胁 美退役上将：台湾可借镜乌克兰4大策略(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-15",
+                "url": "https://www.secretchina.com/news/gb/2026/12/15/1108848.html"
+            },
+            {
+                "title": "谁把“日军罪证”做成一门灰色产业生意 专坑“爱国少年”(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-15",
+                "url": "https://www.secretchina.com/news/gb/2026/12/15/1108819.html"
+            },
             {
                 "title": "陈吉宁部署反腐8天后被查 中共反腐工作引发外界关注(图)",
                 "source": "NewsAPI / Secretchina.com",
@@ -50,28 +74,10 @@
                 "url": "https://www.secretchina.com/news/gb/2026/12/15/1108833.html"
             },
             {
-                "title": "SpaceX 星舰第 16 次试飞定档 12 月 20 日，将尝试同时回收助推器和飞船",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/041/847.htm"
-            },
-            {
-                "title": "IT早报 1215：苹果 Apple 智能现已面向中国用户正式推出；法拉第未来官宣退出整车制造业务；微信官宣支持“方言语音转文字”；恒大汽车正式从港股退市...",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-14",
-                "url": "https://www.ithome.com/1/041/832.htm"
-            },
-            {
-                "title": "中国2027年攻台“戴维森窗口”迫近，美国会要求情报界设预警策略小组",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-14",
-                "url": "https://www.voachinese.com/a/lawmakers-urge-us-ic-to-setup-strategy-task-force-identifying-indicators-and-warnings-of-chinese-invasion-of-taiwan-20261214/8234990.html"
-            },
-            {
-                "title": "美国之音中文广播 (2026年12月14日) 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系；美国官员告诉VOA：所有飞越科威特的伊朗无人机都被拦截",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-14",
-                "url": "https://www.voachinese.com/a/8229790.html"
+                "title": "2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JYVlkc3YtTFRnOGNVakpndkttZm1IaEFqeEVPSFo3bW5LU3hjWXB0Rk05MGRDc0V1R0Fra3h6VWRSRzkybEpydDk1MmVkNnVZczM0VjJCVy1YTDdxeGVqZUctRUxFN1NON29MdUkxWEk4V2NXZVE?oc=5"
             },
             {
                 "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） - 中华人民共和国外交部",
@@ -86,22 +92,16 @@
                 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxbi00V09PVGpMZmRWR3lDcGg2QWxxMjY3V2tMLUo4ck1EeGdpZl9sSjVNRGM1TjhRLVJXOEhBM1c4MGVZZGlGdzRaNXZUc3BOQ2RDay1ieTZmTGplTWo5MTJWeHZ0RUNwMVFR?oc=5"
             },
             {
-                "title": "习近平会见法国总统马克龙 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-15",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92TVB5X3c5a09xTWV3R2Vzb2dlRHh2R0ZPLXlmd0pGNGpaYUNWQTVDeFUxd1gxZkwwOEhwMFRGNlJ0bGpRTWtXc1VCbHl5alJzbjM2b3JlS3FUSEhTeTFaY2p4aXBUczNQVjZF?oc=5"
-            },
-            {
                 "title": "信息支援部队某部探索“一人一案” 精准育才模式 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BcWplR1RYT3VJaFVfNUxER05CQkxpalVCaTlzY3Jsd2xXU1pZNUYyRlFtQm5iTTdhRzUtM2JrenRBQnNrZjBBNGVTVGxreXBpRFE?oc=5"
             },
             {
-                "title": "中国向联合国近东救济工程处捐款 - 军网",
+                "title": "时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-14",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGSG9PTk8yb09HUEY0QUthaFhsSGlHbUIxYWxYaHM5alRzeTdoVWJmdUh3WWxiaHVDVGRUZkdydlRJcEk5ckJYU1duZXpicWRpVWc?oc=5"
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43UmFGdFFUWEhncS1xU1B6N0Y1N3BaRUlpUEQ4Q0xXZ1QwU1ljUGowaTExZnYwZGtYdXFjRHpIcVQwSEtDTU8yZHM1eXlIVE05bmc?oc=5"
             },
             {
                 "title": "习近平会见巴西总统卢拉 - 军网",
@@ -112,34 +112,40 @@
         ],
         "pol": [
             {
-                "title": "原声带：王丹｜20岁进秦城 我们一路看中国断崖式倒退",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-15",
-                "url": "https://www.voachinese.com/a/8235167.html"
-            },
-            {
-                "title": "二十一大前求稳 中国经济难题待解(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-15",
-                "url": "https://www.secretchina.com/news/gb/2026/12/15/1108834.html"
-            },
-            {
-                "title": "甲骨文试图驳斥“AI 悲观论”：2027 至 2030 财年投资资金已全部落实",
+                "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/041/857.htm"
+                "url": "https://www.ithome.com/1/042/513.htm"
             },
             {
-                "title": "IT早报 1215：苹果 Apple 智能现已面向中国用户正式推出；法拉第未来官宣退出整车制造业务；微信官宣支持“方言语音转文字”；恒大汽车正式从港股退市...",
+                "title": "梅赛德斯-AMG GLC 53 纯电 SUV 发布：671 马力，续航超 600 公里",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-14",
-                "url": "https://www.ithome.com/1/041/832.htm"
+                "date": "2026-12-15",
+                "url": "https://www.ithome.com/1/042/497.htm"
             },
             {
-                "title": "美国最高法院拒绝受理苹果上诉，Apple Watch 血氧专利纠纷落幕",
+                "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-14",
-                "url": "https://www.ithome.com/1/041/831.htm"
+                "date": "2026-12-15",
+                "url": "https://www.ithome.com/1/042/492.htm"
+            },
+            {
+                "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-15",
+                "url": "https://www.ithome.com/1/042/490.htm"
+            },
+            {
+                "title": "德语媒体：G20峰会 欧洲人只能充当配角",
+                "source": "NewsAPI / DW (English)",
+                "date": "2026-12-15",
+                "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93g20%E5%B3%B0%E4%BC%9A-%E6%AC%A7%E6%B4%B2%E4%BA%BA%E5%8F%AA%E8%83%BD%E5%85%85%E5%BD%93%E9%85%8D%E8%A7%92/a-80231286"
+            },
+            {
+                "title": "2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JYVlkc3YtTFRnOGNVakpndkttZm1IaEFqeEVPSFo3bW5LU3hjWXB0Rk05MGRDc0V1R0Fra3h6VWRSRzkybEpydDk1MmVkNnVZczM0VjJCVy1YTDdxeGVqZUctRUxFN1NON29MdUkxWEk4V2NXZVE?oc=5"
             },
             {
                 "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） - 中华人民共和国外交部",
@@ -154,22 +160,16 @@
                 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxbi00V09PVGpMZmRWR3lDcGg2QWxxMjY3V2tMLUo4ck1EeGdpZl9sSjVNRGM1TjhRLVJXOEhBM1c4MGVZZGlGdzRaNXZUc3BOQ2RDay1ieTZmTGplTWo5MTJWeHZ0RUNwMVFR?oc=5"
             },
             {
-                "title": "习近平会见法国总统马克龙 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-15",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92TVB5X3c5a09xTWV3R2Vzb2dlRHh2R0ZPLXlmd0pGNGpaYUNWQTVDeFUxd1gxZkwwOEhwMFRGNlJ0bGpRTWtXc1VCbHl5alJzbjM2b3JlS3FUSEhTeTFaY2p4aXBUczNQVjZF?oc=5"
-            },
-            {
                 "title": "信息支援部队某部探索“一人一案” 精准育才模式 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BcWplR1RYT3VJaFVfNUxER05CQkxpalVCaTlzY3Jsd2xXU1pZNUYyRlFtQm5iTTdhRzUtM2JrenRBQnNrZjBBNGVTVGxreXBpRFE?oc=5"
             },
             {
-                "title": "中国向联合国近东救济工程处捐款 - 军网",
+                "title": "时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-14",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGSG9PTk8yb09HUEY0QUthaFhsSGlHbUIxYWxYaHM5alRzeTdoVWJmdUh3WWxiaHVDVGRUZkdydlRJcEk5ckJYU1duZXpicWRpVWc?oc=5"
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43UmFGdFFUWEhncS1xU1B6N0Y1N3BaRUlpUEQ4Q0xXZ1QwU1ljUGowaTExZnYwZGtYdXFjRHpIcVQwSEtDTU8yZHM1eXlIVE05bmc?oc=5"
             },
             {
                 "title": "习近平会见巴西总统卢拉 - 军网",
@@ -180,5 +180,5 @@
         ],
         "local": []
     },
-    "last_updated": "2026-12-16T01:52:26.784969+00:00"
+    "last_updated": "2026-12-16T16:39:43.864923+00:00"
 }
