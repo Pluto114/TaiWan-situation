@@ -12,37 +12,61 @@
     "news_sources": {
         "econ": [
             {
-                "title": "G20川習會延續貿易戰休兵 川普：幾乎沒談台灣",
-                "source": "NewsAPI / DW (English)",
+                "title": "川普与习近平在迈阿密举行今年第四次会晤(图)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-16",
-                "url": "https://www.dw.com/zh/g20%E7%89%B9%E4%B9%A0%E4%BC%9A%E5%BB%B6%E7%BB%AD%E8%B4%B8%E6%98%93%E6%88%98%E4%BC%91%E5%85%B5-%E7%89%B9%E6%9C%97%E6%99%AE%E5%87%A0%E4%B9%8E%E6%B2%A1%E8%B0%88%E5%8F%B0%E6%B9%BE/a-80239357"
+                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108920.html"
             },
             {
-                "title": "2亿美元英伟达芯片被盗：加州警方已追回 调查仍在进行中",
-                "source": "NewsAPI / Cnbeta.com.tw",
+                "title": "“川习一再白会” 美中十大结构性矛盾难解(图)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591082.htm"
+                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108916.html"
             },
             {
-                "title": "特朗普提出的“超级智能”表述写入G20宣言 未提及乌克兰战争、气候变化",
-                "source": "NewsAPI / Cnbeta.com.tw",
+                "title": "美国制造再加码 苹果砸85亿美元 五角大楼助建新厂(图)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591078.htm"
+                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108914.html"
             },
             {
-                "title": "欧洲议会抨击美国《MATCH法案》存在“双重标准”与“胁迫”",
+                "title": "Google就校园版AI模式强制启用问题与联邦贸易委员会达成和解 将支付10亿美元罚款",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591074.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591110.htm"
             },
             {
-                "title": "黄仁勋将亮相CES 2027 复职后拟重返全球科技展会舞台",
-                "source": "NewsAPI / Cnbeta.com.tw",
+                "title": "中共“51区”求购禁售芯片 美国会扩大调查范围(图)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591064.htm"
+                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108912.html"
             }
         ],
         "mil": [
+            {
+                "title": "中共“51区”求购禁售芯片 美国会扩大调查范围(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-16",
+                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108912.html"
+            },
+            {
+                "title": "舒达发布“AI 睡眠世界模型”，并带来了首款搭载这一模型的智能床垫",
+                "source": "NewsAPI / Toodaylab.com",
+                "date": "2026-12-16",
+                "url": "https://www.toodaylab.com/84333"
+            },
+            {
+                "title": "民主党法案：完成乌克兰星链相关调查前 暂停SpaceX联邦政府资金",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-16",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591092.htm"
+            },
+            {
+                "title": "俄乌两天交换逾两千战俘 美特使到场见证(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-16",
+                "url": "https://www.secretchina.com/news/gb/2026/12/16/1108909.html"
+            },
             {
                 "title": "民航局回应“充电宝新国标”问题 旧标3C暂不影响",
                 "source": "NewsAPI / Cnbeta.com.tw",
@@ -50,40 +74,10 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1591080.htm"
             },
             {
-                "title": "欧洲议会抨击美国《MATCH法案》存在“双重标准”与“胁迫”",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591074.htm"
-            },
-            {
-                "title": "充电宝没卖就可能过时 商家犯愁：库存里的3C充电宝还有很多",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591062.htm"
-            },
-            {
-                "title": "马斯克把三星墙脚挖塌了",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591048.htm"
-            },
-            {
-                "title": "天然气资源丰富却面临电力短缺 伊朗陷入冬季危机",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591044.htm"
-            },
-            {
                 "title": "2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JYVlkc3YtTFRnOGNVakpndkttZm1IaEFqeEVPSFo3bW5LU3hjWXB0Rk05MGRDc0V1R0Fra3h6VWRSRzkybEpydDk1MmVkNnVZczM0VjJCVy1YTDdxeGVqZUctRUxFN1NON29MdUkxWEk4V2NXZVE?oc=5"
-            },
-            {
-                "title": "习近平出席美国总统特朗普举行的晚宴 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WanlncnJRY1REUjNFS0xqMGQ3ZVBucXBLT0FiSXl2eVgzRTFhRnRzR1c3QndGelB4Y05RWjFsY1k5UnptVFF1ckxLdXVJSUcxcG9uakkxSkFjeXRfNzI5WU9mc1hqcUIwaFJz?oc=5"
             },
             {
                 "title": "习近平会见巴西总统卢拉 - 中华人民共和国外交部",
@@ -92,54 +86,60 @@
                 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LOVhxZkhhQjh4akVrbEI3NlZlX2tFcDZTcXY0VkQ2RWpVUWxGekpWMXBJcGR6bF9yOVViajl4MGhpZU1FaG1iYnNyU3BwUmw0U3RhQVV3UWhVMUN2d2hDV2R2VE9GVFV2amZR?oc=5"
             },
             {
+                "title": "习近平出席美国总统特朗普举行的晚宴 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WanlncnJRY1REUjNFS0xqMGQ3ZVBucXBLT0FiSXl2eVgzRTFhRnRzR1c3QndGelB4Y05RWjFsY1k5UnptVFF1ckxLdXVJSUcxcG9uakkxSkFjeXRfNzI5WU9mc1hqcUIwaFJz?oc=5"
+            },
+            {
                 "title": "信息支援部队某部探索“一人一案” 精准育才模式 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BcWplR1RYT3VJaFVfNUxER05CQkxpalVCaTlzY3Jsd2xXU1pZNUYyRlFtQm5iTTdhRzUtM2JrenRBQnNrZjBBNGVTVGxreXBpRFE?oc=5"
             },
             {
+                "title": "时评丨元首高频互访 中美重新定义大国相处之道 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-17",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VM0RTR1NHX25EeWZhbEJCZVE5Y1VRRWxiUENUZXAtQzRzekRiVEI3YTJuRmdmcjBzTE5QdHFQVVhZdHNEbmFfaXc4Y3M3OXVzQlE?oc=5"
+            },
+            {
                 "title": "时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43UmFGdFFUWEhncS1xU1B6N0Y1N3BaRUlpUEQ4Q0xXZ1QwU1ljUGowaTExZnYwZGtYdXFjRHpIcVQwSEtDTU8yZHM1eXlIVE05bmc?oc=5"
-            },
-            {
-                "title": "习近平会见巴西总统卢拉 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-15",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQQVk3U1ZHWG1ZZEI5QUY5cUxJOFZWMjg3QzFncGtSeDBaSmlTbzVhM2MxY3E0RHo5cXF2a0t3dWw5cnhuQ21vNk9PT2lUYndVYVE?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
-                "source": "NewsAPI / Ithome.com",
+                "title": "美参众两院通过《法轮功与活摘器官受害者保护法》(图)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-16",
-                "url": "https://www.ithome.com/1/043/119.htm"
+                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108926.html"
             },
             {
-                "title": "特朗普提出的“超级智能”表述写入G20宣言 未提及乌克兰战争、气候变化",
+                "title": "加国网络安全评估警告：中俄正为冲突预作网络部署(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-16",
+                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108913.html"
+            },
+            {
+                "title": "川普与习近平在迈阿密举行今年第四次会晤(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-16",
+                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108920.html"
+            },
+            {
+                "title": "舒达发布“AI 睡眠世界模型”，并带来了首款搭载这一模型的智能床垫",
+                "source": "NewsAPI / Toodaylab.com",
+                "date": "2026-12-16",
+                "url": "https://www.toodaylab.com/84333"
+            },
+            {
+                "title": "以太坊价格暴跌 Tether发行的USDT升至加密货币市值第二位",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591078.htm"
-            },
-            {
-                "title": "特斯拉确认：佛州 Model Y 致命车祸前 30 秒曾启用辅助驾驶功能",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-16",
-                "url": "https://www.ithome.com/1/043/083.htm"
-            },
-            {
-                "title": "今年AI已经够快了？Anthropic联合创始人：明年的体感或是十倍",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591070.htm"
-            },
-            {
-                "title": "能猜密码、复原碎纸，OpenAI新模型开始挑战人类的隐私防线",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-16",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591056.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591098.htm"
             },
             {
                 "title": "2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -148,16 +148,16 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JYVlkc3YtTFRnOGNVakpndkttZm1IaEFqeEVPSFo3bW5LU3hjWXB0Rk05MGRDc0V1R0Fra3h6VWRSRzkybEpydDk1MmVkNnVZczM0VjJCVy1YTDdxeGVqZUctRUxFN1NON29MdUkxWEk4V2NXZVE?oc=5"
             },
             {
-                "title": "习近平出席美国总统特朗普举行的晚宴 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WanlncnJRY1REUjNFS0xqMGQ3ZVBucXBLT0FiSXl2eVgzRTFhRnRzR1c3QndGelB4Y05RWjFsY1k5UnptVFF1ckxLdXVJSUcxcG9uakkxSkFjeXRfNzI5WU9mc1hqcUIwaFJz?oc=5"
-            },
-            {
                 "title": "习近平会见巴西总统卢拉 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-15",
                 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LOVhxZkhhQjh4akVrbEI3NlZlX2tFcDZTcXY0VkQ2RWpVUWxGekpWMXBJcGR6bF9yOVViajl4MGhpZU1FaG1iYnNyU3BwUmw0U3RhQVV3UWhVMUN2d2hDV2R2VE9GVFV2amZR?oc=5"
+            },
+            {
+                "title": "习近平出席美国总统特朗普举行的晚宴 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WanlncnJRY1REUjNFS0xqMGQ3ZVBucXBLT0FiSXl2eVgzRTFhRnRzR1c3QndGelB4Y05RWjFsY1k5UnptVFF1ckxLdXVJSUcxcG9uakkxSkFjeXRfNzI5WU9mc1hqcUIwaFJz?oc=5"
             },
             {
                 "title": "信息支援部队某部探索“一人一案” 精准育才模式 - 军网",
@@ -166,19 +166,19 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BcWplR1RYT3VJaFVfNUxER05CQkxpalVCaTlzY3Jsd2xXU1pZNUYyRlFtQm5iTTdhRzUtM2JrenRBQnNrZjBBNGVTVGxreXBpRFE?oc=5"
             },
             {
+                "title": "时评丨元首高频互访 中美重新定义大国相处之道 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-17",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VM0RTR1NHX25EeWZhbEJCZVE5Y1VRRWxiUENUZXAtQzRzekRiVEI3YTJuRmdmcjBzTE5QdHFQVVhZdHNEbmFfaXc4Y3M3OXVzQlE?oc=5"
+            },
+            {
                 "title": "时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43UmFGdFFUWEhncS1xU1B6N0Y1N3BaRUlpUEQ4Q0xXZ1QwU1ljUGowaTExZnYwZGtYdXFjRHpIcVQwSEtDTU8yZHM1eXlIVE05bmc?oc=5"
-            },
-            {
-                "title": "习近平会见巴西总统卢拉 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-15",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQQVk3U1ZHWG1ZZEI5QUY5cUxJOFZWMjg3QzFncGtSeDBaSmlTbzVhM2MxY3E0RHo5cXF2a0t3dWw5cnhuQ21vNk9PT2lUYndVYVE?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-17T12:18:51.085275+00:00"
+    "last_updated": "2026-12-17T21:45:43.159341+00:00"
 }
