@@ -12,37 +12,55 @@
     "news_sources": {
         "econ": [
             {
-                "title": "IT早报 1216：DeepSeek 用华为加速卡算子效率升至 3.57 倍；曝小米 SU7 加长版 SU9 现身北京通州；曝红果短剧试水付费免广告...",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/534.htm"
-            },
-            {
-                "title": "既售卖芯片又提供资金，曝英伟达为甲骨文 AI 基建提供 157 亿美元融资",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/533.htm"
-            },
-            {
-                "title": "20国集团峰会领导人发表《多拉尔宣言》",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-15",
-                "url": "https://www.voachinese.com/a/doral-declaration-issued-at-g20-summit-20261215/8235426.html"
-            },
-            {
-                "title": "OpenAI CEO奥特曼赴国会：讨论为AI设“共同限制和安全标准”",
+                "title": "台积电敲定得州226亿美元芯片厂选址",
                 "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-15",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590964.htm"
+                "date": "2026-12-16",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591018.htm"
             },
             {
-                "title": "美拟彻底瘫痪中国芯片制造 盟国不满(图)",
+                "title": "中国还有多少社会信用(图)",
                 "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-15",
-                "url": "https://www.secretchina.com/news/gb/2026/12/16/1108877.html"
+                "date": "2026-12-16",
+                "url": "https://www.secretchina.com/news/gb/2026/12/16/1108889.html"
+            },
+            {
+                "title": "马斯克：无人驾驶出租车普及后，买车将不再是必需",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-16",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590994.htm"
+            },
+            {
+                "title": "只要搜索不要AI 美国芝加哥、波士顿两大学区屏蔽谷歌AI回答",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-16",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590990.htm"
+            },
+            {
+                "title": "国家统计局：11 月新能源乘用车零售渗透率首破 70%",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-16",
+                "url": "https://www.ithome.com/1/042/612.htm"
             }
         ],
         "mil": [
+            {
+                "title": "川习会牵动对台军售 学者评析动向(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-16",
+                "url": "https://www.secretchina.com/news/gb/2026/12/16/1108866.html"
+            },
+            {
+                "title": "教皇警告AI战争风险：部分科技公司实力已超过许多国家政府",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-16",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1590974.htm"
+            },
+            {
+                "title": "美国得克萨斯州州长官宣台积电 226 亿美元晶圆厂落地该州 Brazos 县",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-16",
+                "url": "https://www.ithome.com/1/042/554.htm"
+            },
             {
                 "title": "九国联手助乌打造新反导系统 俄乌启动战争以来最大规模换俘(图)",
                 "source": "NewsAPI / Secretchina.com",
@@ -56,40 +74,22 @@
                 "url": "https://www.ithome.com/1/042/454.htm"
             },
             {
-                "title": "比亚迪在英国提起诉讼 要求法院裁定路虎卫士设计权无效",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-15",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590900.htm"
-            },
-            {
-                "title": "因应中共威胁 美退役上将：台湾可借镜乌克兰4大策略(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-15",
-                "url": "https://www.secretchina.com/news/gb/2026/12/15/1108848.html"
-            },
-            {
-                "title": "谁把“日军罪证”做成一门灰色产业生意 专坑“爱国少年”(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-15",
-                "url": "https://www.secretchina.com/news/gb/2026/12/15/1108819.html"
-            },
-            {
                 "title": "2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JYVlkc3YtTFRnOGNVakpndkttZm1IaEFqeEVPSFo3bW5LU3hjWXB0Rk05MGRDc0V1R0Fra3h6VWRSRzkybEpydDk1MmVkNnVZczM0VjJCVy1YTDdxeGVqZUctRUxFN1NON29MdUkxWEk4V2NXZVE?oc=5"
             },
             {
-                "title": "习近平会见英国首相伯纳姆 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-15",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxbi00V09PVGpMZmRWR3lDcGg2QWxxMjY3V2tMLUo4ck1EeGdpZl9sSjVNRGM1TjhRLVJXOEhBM1c4MGVZZGlGdzRaNXZUc3BOQ2RDay1ieTZmTGplTWo5MTJWeHZ0RUNwMVFR?oc=5"
-            },
-            {
                 "title": "习近平出席美国总统特朗普举行的晚宴 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WanlncnJRY1REUjNFS0xqMGQ3ZVBucXBLT0FiSXl2eVgzRTFhRnRzR1c3QndGelB4Y05RWjFsY1k5UnptVFF1ckxLdXVJSUcxcG9uakkxSkFjeXRfNzI5WU9mc1hqcUIwaFJz?oc=5"
+            },
+            {
+                "title": "习近平会见巴西总统卢拉 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-15",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LOVhxZkhhQjh4akVrbEI3NlZlX2tFcDZTcXY0VkQ2RWpVUWxGekpWMXBJcGR6bF9yOVViajl4MGhpZU1FaG1iYnNyU3BwUmw0U3RhQVV3UWhVMUN2d2hDV2R2VE9GVFV2amZR?oc=5"
             },
             {
                 "title": "信息支援部队某部探索“一人一案” 精准育才模式 - 军网",
@@ -112,37 +112,73 @@
         ],
         "pol": [
             {
-                "title": "IT早报 1216：DeepSeek 用华为加速卡算子效率升至 3.57 倍；曝小米 SU7 加长版 SU9 现身北京通州；曝红果短剧试水付费免广告...",
+                "title": "2027 款宝马 i3 Touring 电动旅行车量产设计图曝光",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/534.htm"
+                "date": "2026-12-16",
+                "url": "https://www.ithome.com/1/042/655.htm"
             },
             {
-                "title": "既售卖芯片又提供资金，曝英伟达为甲骨文 AI 基建提供 157 亿美元融资",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/533.htm"
-            },
-            {
-                "title": "肯尼迪机场滑行道两架客机发生碰撞",
+                "title": "台积电敲定得州226亿美元芯片厂选址",
                 "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-15",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1590944.htm"
+                "date": "2026-12-16",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591018.htm"
             },
             {
-                "title": "美国之音中文广播 (2026年12月15日) 俄罗斯与乌克兰将交换3404名战俘，为战争以来规模最大的一次交换；美国对委内瑞拉宣布释放政治犯表示欢迎",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-15",
-                "url": "https://www.voachinese.com/a/8230237.html"
+                "title": "特斯拉撞皮卡致12岁男孩死亡 官方确认事发前已启用辅助驾驶",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-16",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591006.htm"
             },
             {
-                "title": "谷歌 macOS 版 Gemini 应用向用户免费开放电脑操作功能",
+                "title": "瑞士厂商 Micro 打造新形态微型代步车：外观复古，还能变身敞篷、皮卡",
                 "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-16",
+                "url": "https://www.ithome.com/1/042/621.htm"
+            },
+            {
+                "title": "豆包App图标更新 网友调侃：豆包已整容",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-16",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591004.htm"
+            },
+            {
+                "title": "2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JYVlkc3YtTFRnOGNVakpndkttZm1IaEFqeEVPSFo3bW5LU3hjWXB0Rk05MGRDc0V1R0Fra3h6VWRSRzkybEpydDk1MmVkNnVZczM0VjJCVy1YTDdxeGVqZUctRUxFN1NON29MdUkxWEk4V2NXZVE?oc=5"
+            },
+            {
+                "title": "习近平出席美国总统特朗普举行的晚宴 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WanlncnJRY1REUjNFS0xqMGQ3ZVBucXBLT0FiSXl2eVgzRTFhRnRzR1c3QndGelB4Y05RWjFsY1k5UnptVFF1ckxLdXVJSUcxcG9uakkxSkFjeXRfNzI5WU9mc1hqcUIwaFJz?oc=5"
+            },
+            {
+                "title": "习近平会见巴西总统卢拉 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-15",
-                "url": "https://www.ithome.com/1/042/527.htm"
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LOVhxZkhhQjh4akVrbEI3NlZlX2tFcDZTcXY0VkQ2RWpVUWxGekpWMXBJcGR6bF9yOVViajl4MGhpZU1FaG1iYnNyU3BwUmw0U3RhQVV3UWhVMUN2d2hDV2R2VE9GVFV2amZR?oc=5"
+            },
+            {
+                "title": "信息支援部队某部探索“一人一案” 精准育才模式 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BcWplR1RYT3VJaFVfNUxER05CQkxpalVCaTlzY3Jsd2xXU1pZNUYyRlFtQm5iTTdhRzUtM2JrenRBQnNrZjBBNGVTVGxreXBpRFE?oc=5"
+            },
+            {
+                "title": "时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-16",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43UmFGdFFUWEhncS1xU1B6N0Y1N3BaRUlpUEQ4Q0xXZ1QwU1ljUGowaTExZnYwZGtYdXFjRHpIcVQwSEtDTU8yZHM1eXlIVE05bmc?oc=5"
+            },
+            {
+                "title": "习近平会见巴西总统卢拉 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-15",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQQVk3U1ZHWG1ZZEI5QUY5cUxJOFZWMjg3QzFncGtSeDBaSmlTbzVhM2MxY3E0RHo5cXF2a0t3dWw5cnhuQ21vNk9PT2lUYndVYVE?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-16T23:44:11.264941+00:00"
+    "last_updated": "2026-12-17T04:34:19.054273+00:00"
 }
