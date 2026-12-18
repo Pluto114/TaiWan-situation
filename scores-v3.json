@@ -12,37 +12,49 @@
     "news_sources": {
         "econ": [
             {
-                "title": "一加 Turbo 7 Pro 手机发布：第五代骁龙 8 处理器、185Hz 游戏高刷，国补价 3199 元起",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/720.htm"
-            },
-            {
-                "title": "中国碳排放或迎十年来首次下降 提前达峰可能性上升",
+                "title": "英特尔14A制程有望2028年量产 陈立武执行力助代工业务稳住阵脚",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591222.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591274.htm"
             },
             {
-                "title": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/583.htm"
-            },
-            {
-                "title": "台湾从零打造“海鲲号”经济学人：相当难得、后续量产挑战高(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-17",
-                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108939.html"
-            },
-            {
-                "title": "卷入黄仁勋风波、资本退潮，英伟达还能当“AI界央行”吗？",
+                "title": "NBA球队将扩充至32支",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591216.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591260.htm"
+            },
+            {
+                "title": "美国商务部长卢特尼克就Megaspeed延迟黑名单作证",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-17",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591258.htm"
+            },
+            {
+                "title": "特习会后，中国称将与美国落实贸易休战延期，美方此前表示相信能达成延期",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-17",
+                "url": "https://www.voachinese.com/a/china-said-will-work-with-us-to-extend-trade-truce-20261217/8237112.html"
+            },
+            {
+                "title": "投资 250 亿美元，美光拟建设在美首个高带宽内存先进封装基地",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-17",
+                "url": "https://www.ithome.com/1/043/770.htm"
             }
         ],
         "mil": [
+            {
+                "title": "英特尔14A制程有望2028年量产 陈立武执行力助代工业务稳住阵脚",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-17",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591274.htm"
+            },
+            {
+                "title": "华盛顿致命空中相撞事故后 国会批准新的航空安全强制要求",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-17",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591262.htm"
+            },
             {
                 "title": "想买中国车的美国人，为何等来至少15年的禁令",
                 "source": "NewsAPI / Cnbeta.com.tw",
@@ -62,34 +74,22 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1591180.htm"
             },
             {
-                "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/207.htm"
-            },
-            {
-                "title": "IT早报 1217：特朗普称美愿对华出口更多芯片；GPT-6.3 Astra 20 分钟还原碎纸；比亚迪第三代秦 PLUS EV 9.69 万起上市...",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-16",
-                "url": "https://www.ithome.com/1/043/195.htm"
-            },
-            {
                 "title": "2026年12月17日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-17",
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qUE1FaEE4RzR5MkgwaXJlVkF3cmt4dzR4alVmTlo2cTFsektBWjVEVVBQdFlWdFhGUS12UEpwcy1ueXhLZWZDMVNsMDA3VEY0dmRuSzYtZzlLMHo1WDkzY2ZDVUZGNDY3cmt0a2lfbzdFcDJPNVE?oc=5"
             },
             {
-                "title": "运筹帷幄谋大势 自信从容显担当 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zNE54R1F4dmZHR0NyaVRqbkJUSXJvNzF2WXg3bndTM2lJQS1OQXllWl9MRm9ySDdJN29GSFkzOUh0ck5Ga0p5bU03alJLQm1ieGZaYzhHRko5cnB0ZnlGU0hhTUNYNEhQdk5n?oc=5"
-            },
-            {
                 "title": "王毅将主持召开中国—中亚外长第七次会晤 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-17",
                 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnd1S21tQ3RlUEgyVDRrTDRGejVFMVFtdnRHNDFPQkJHRjR4RzhSdGE5ZVJjNG1LZG1FX3J3RVZvNFpud1lFQS1IZ1RWSUEtLTJ1c2VrdlUxRjJGZjRhSTBNUUlyUjdPaFNzWVk4YnNOeGN1VEs2NjVXNldpU01oSmE3OWo?oc=5"
+            },
+            {
+                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2024-05-16",
+                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
                 "title": "人民子弟兵持续奋战在抗震救灾一线 - 军网",
@@ -112,34 +112,34 @@
         ],
         "pol": [
             {
-                "title": "四州联合起诉中美AI巨头 指控其拿人命“玩俄罗斯轮盘赌”",
+                "title": "英特尔14A制程有望2028年量产 陈立武执行力助代工业务稳住阵脚",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591232.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591274.htm"
             },
             {
-                "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/642.htm"
-            },
-            {
-                "title": "中国碳排放或迎十年来首次下降 提前达峰可能性上升",
+                "title": "迪拜空中出租车完成首飞 机场到码头45分钟车程缩短至10分钟",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591222.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591272.htm"
             },
             {
-                "title": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
+                "title": "华盛顿致命空中相撞事故后 国会批准新的航空安全强制要求",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-17",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591262.htm"
+            },
+            {
+                "title": "NBA球队将扩充至32支",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-17",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591260.htm"
+            },
+            {
+                "title": "莲花全球首款超混 SUV 超跑车型 For Me Scura 开启交付，限量 66 台",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/583.htm"
-            },
-            {
-                "title": "台湾从零打造“海鲲号”经济学人：相当难得、后续量产挑战高(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-17",
-                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108939.html"
+                "url": "https://www.ithome.com/1/043/775.htm"
             },
             {
                 "title": "2026年12月17日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -148,16 +148,16 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qUE1FaEE4RzR5MkgwaXJlVkF3cmt4dzR4alVmTlo2cTFsektBWjVEVVBQdFlWdFhGUS12UEpwcy1ueXhLZWZDMVNsMDA3VEY0dmRuSzYtZzlLMHo1WDkzY2ZDVUZGNDY3cmt0a2lfbzdFcDJPNVE?oc=5"
             },
             {
-                "title": "运筹帷幄谋大势 自信从容显担当 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zNE54R1F4dmZHR0NyaVRqbkJUSXJvNzF2WXg3bndTM2lJQS1OQXllWl9MRm9ySDdJN29GSFkzOUh0ck5Ga0p5bU03alJLQm1ieGZaYzhHRko5cnB0ZnlGU0hhTUNYNEhQdk5n?oc=5"
-            },
-            {
                 "title": "王毅将主持召开中国—中亚外长第七次会晤 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-17",
                 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnd1S21tQ3RlUEgyVDRrTDRGejVFMVFtdnRHNDFPQkJHRjR4RzhSdGE5ZVJjNG1LZG1FX3J3RVZvNFpud1lFQS1IZ1RWSUEtLTJ1c2VrdlUxRjJGZjRhSTBNUUlyUjdPaFNzWVk4YnNOeGN1VEs2NjVXNldpU01oSmE3OWo?oc=5"
+            },
+            {
+                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2024-05-16",
+                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
                 "title": "人民子弟兵持续奋战在抗震救灾一线 - 军网",
@@ -176,15 +176,9 @@
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-17",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DUy1rbUR1am95VnowYzQzUjdfMzh2OFkxbEhQUGtRTkt4QWw5bTdvQXIwNmtibWpkRFhQWGlKLUlaZlZ2NXp1VWwxZ0twR2YzQWc?oc=5"
-            },
-            {
-                "title": "海事法规 - 上海海事局",
-                "source": "官方信源 / 海事局",
-                "date": "2019-06-07",
-                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TTGFOSEpQS2hSOFgtSlQ0TERoeWNoZzlxaF94VjAtbDRYakJwT1FONzdVQUhuT1hfU3BYYlVFUFlqZGl0Zk5xT1RGVTA?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-18T11:56:47.816421+00:00"
+    "last_updated": "2026-12-18T17:27:36.771451+00:00"
 }
