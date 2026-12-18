@@ -12,6 +12,24 @@
     "news_sources": {
         "econ": [
             {
+                "title": "美光科技 2027 财年第一财季 GAAP 净利润 472.11 亿美元，同比暴涨 800.97%",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-17",
+                "url": "https://www.ithome.com/1/043/791.htm"
+            },
+            {
+                "title": "美国参议员就英伟达芯片涉嫌走私至中国质询商务部长",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-17",
+                "url": "https://www.voachinese.com/a/us-senators-question-commerce-secretary-over-nvidia-chip-smuggling-to-china-20261217/8237245.html"
+            },
+            {
+                "title": "美商务部长：黄乐和康伟将很快被刑事起诉(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-17",
+                "url": "https://www.secretchina.com/news/gb/2026/12/18/1108960.html"
+            },
+            {
                 "title": "英特尔14A制程有望2028年量产 陈立武执行力助代工业务稳住阵脚",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-17",
@@ -22,27 +40,21 @@
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-17",
                 "url": "https://www.cnbeta.com.tw/articles/tech/1591260.htm"
-            },
-            {
-                "title": "美国商务部长卢特尼克就Megaspeed延迟黑名单作证",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591258.htm"
-            },
-            {
-                "title": "特习会后，中国称将与美国落实贸易休战延期，美方此前表示相信能达成延期",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-17",
-                "url": "https://www.voachinese.com/a/china-said-will-work-with-us-to-extend-trade-truce-20261217/8237112.html"
-            },
-            {
-                "title": "投资 250 亿美元，美光拟建设在美首个高带宽内存先进封装基地",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/770.htm"
             }
         ],
         "mil": [
+            {
+                "title": "北约秘书长吕特称支持乌克兰仍是首要任务，特朗普与泽连斯基对俄乌和谈意愿看法不一",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-17",
+                "url": "https://www.voachinese.com/a/nato-s-rutte-says-ukraine-support-remains-top-priority-as-presidents-trump-zelenskyy-disagree-about-intentions-20261217/8237203.html"
+            },
+            {
+                "title": "美国众议院通过《豪猪法案》，加快对台军售审批程序",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-17",
+                "url": "https://www.voachinese.com/a/house-passes-bill-to-expedite-us-arms-sales-to-taiwan-20261218/8237199.html"
+            },
             {
                 "title": "英特尔14A制程有望2028年量产 陈立武执行力助代工业务稳住阵脚",
                 "source": "NewsAPI / Cnbeta.com.tw",
@@ -62,18 +74,6 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1591198.htm"
             },
             {
-                "title": "存储芯片告别普涨 部分型号价格跌回一年前",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591190.htm"
-            },
-            {
-                "title": "美国人或15年买不到中国车 美媒：底特律“躲得了一时，躲不了一世”",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591180.htm"
-            },
-            {
                 "title": "2026年12月17日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-17",
@@ -108,9 +108,27 @@
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-17",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DUy1rbUR1am95VnowYzQzUjdfMzh2OFkxbEhQUGtRTkt4QWw5bTdvQXIwNmtibWpkRFhQWGlKLUlaZlZ2NXp1VWwxZ0twR2YzQWc?oc=5"
+            },
+            {
+                "title": "海事法规 - 上海海事局",
+                "source": "官方信源 / 海事局",
+                "date": "2019-06-07",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TTGFOSEpQS2hSOFgtSlQ0TERoeWNoZzlxaF94VjAtbDRYakJwT1FONzdVQUhuT1hfU3BYYlVFUFlqZGl0Zk5xT1RGVTA?oc=5"
             }
         ],
         "pol": [
+            {
+                "title": "资本主义对决社会主义？马姆达尼政策恐逼走亚马逊(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-17",
+                "url": "https://www.secretchina.com/news/gb/2026/12/18/1108961.html"
+            },
+            {
+                "title": "写给曾经教会我民主的美国(组图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-17",
+                "url": "https://www.secretchina.com/news/gb/2026/12/18/1108959.html"
+            },
             {
                 "title": "英特尔14A制程有望2028年量产 陈立武执行力助代工业务稳住阵脚",
                 "source": "NewsAPI / Cnbeta.com.tw",
@@ -130,18 +148,6 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1591262.htm"
             },
             {
-                "title": "NBA球队将扩充至32支",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591260.htm"
-            },
-            {
-                "title": "莲花全球首款超混 SUV 超跑车型 For Me Scura 开启交付，限量 66 台",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/775.htm"
-            },
-            {
                 "title": "2026年12月17日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-17",
@@ -176,9 +182,15 @@
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-17",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DUy1rbUR1am95VnowYzQzUjdfMzh2OFkxbEhQUGtRTkt4QWw5bTdvQXIwNmtibWpkRFhQWGlKLUlaZlZ2NXp1VWwxZ0twR2YzQWc?oc=5"
+            },
+            {
+                "title": "海事法规 - 上海海事局",
+                "source": "官方信源 / 海事局",
+                "date": "2019-06-07",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TTGFOSEpQS2hSOFgtSlQ0TERoeWNoZzlxaF94VjAtbDRYakJwT1FONzdVQUhuT1hfU3BYYlVFUFlqZGl0Zk5xT1RGVTA?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-18T17:27:36.771451+00:00"
+    "last_updated": "2026-12-18T21:33:33.866614+00:00"
 }
