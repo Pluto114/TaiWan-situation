@@ -12,37 +12,55 @@
     "news_sources": {
         "econ": [
             {
-                "title": "Epic：法院抽样核查证实，苹果隐匿了大量案件相关文件",
+                "title": "一加 Turbo 7 Pro 手机发布：第五代骁龙 8 处理器、185Hz 游戏高刷，国补价 3199 元起",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/327.htm"
+                "url": "https://www.ithome.com/1/043/720.htm"
             },
             {
-                "title": "台积电 226 亿美元得州晶圆厂锁定 2nm 先进制程，AMD、苹果、博通、高通齐祝贺",
-                "source": "NewsAPI / Ithome.com",
+                "title": "中国碳排放或迎十年来首次下降 提前达峰可能性上升",
+                "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/226.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591222.htm"
             },
             {
-                "title": "新增 3 座先进制程逻辑晶圆厂：三星电子追加 960 亿美元得州半导体投资",
+                "title": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/223.htm"
+                "url": "https://www.ithome.com/1/043/583.htm"
             },
             {
-                "title": "消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片",
-                "source": "NewsAPI / Ithome.com",
+                "title": "台湾从零打造“海鲲号”经济学人：相当难得、后续量产挑战高(图)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/211.htm"
+                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108939.html"
             },
             {
-                "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
-                "source": "NewsAPI / Ithome.com",
+                "title": "卷入黄仁勋风波、资本退潮，英伟达还能当“AI界央行”吗？",
+                "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/207.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591216.htm"
             }
         ],
         "mil": [
+            {
+                "title": "想买中国车的美国人，为何等来至少15年的禁令",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-17",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591198.htm"
+            },
+            {
+                "title": "存储芯片告别普涨 部分型号价格跌回一年前",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-17",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591190.htm"
+            },
+            {
+                "title": "美国人或15年买不到中国车 美媒：底特律“躲得了一时，躲不了一世”",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-17",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591180.htm"
+            },
             {
                 "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
                 "source": "NewsAPI / Ithome.com",
@@ -56,40 +74,22 @@
                 "url": "https://www.ithome.com/1/043/195.htm"
             },
             {
-                "title": "美国之音中文广播 (2026年12月16日)-特朗普说，如果德黑兰在伊斯法罕省的地下核设施内重启核活动，美军将对伊朗的镐山发动打击",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-16",
-                "url": "https://www.voachinese.com/a/8230673.html"
-            },
-            {
-                "title": "中共“51区”求购禁售芯片 美国会扩大调查范围(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-16",
-                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108912.html"
-            },
-            {
-                "title": "舒达发布“AI 睡眠世界模型”，并带来了首款搭载这一模型的智能床垫",
-                "source": "NewsAPI / Toodaylab.com",
-                "date": "2026-12-16",
-                "url": "https://www.toodaylab.com/84333"
-            },
-            {
-                "title": "习近平出席美国总统特朗普举行的晚宴 - 中华人民共和国外交部",
+                "title": "2026年12月17日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUZJRm1XdVRLWmhwa282ZThkX1VTRjdZdmxjaGxhQ1BOTlhId2FaT0k2bzl0R1RFY2dJenJIbGNpSDVQTm5saHlmOWdYcko4aU12eFlZQXZORmp6aW5QY3hBMmJTSXpMZzJzcExGMHJqaXpybFJHQjhNTHRkS1p6RWZjcU80Z09KOVhmRlRRMndVeEdtMUtOd2tSSHhqNy1hcjA5by1uWQ?oc=5"
-            },
-            {
-                "title": "2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JYVlkc3YtTFRnOGNVakpndkttZm1IaEFqeEVPSFo3bW5LU3hjWXB0Rk05MGRDc0V1R0Fra3h6VWRSRzkybEpydDk1MmVkNnVZczM0VjJCVy1YTDdxeGVqZUctRUxFN1NON29MdUkxWEk4V2NXZVE?oc=5"
+                "date": "2026-12-17",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qUE1FaEE4RzR5MkgwaXJlVkF3cmt4dzR4alVmTlo2cTFsektBWjVEVVBQdFlWdFhGUS12UEpwcy1ueXhLZWZDMVNsMDA3VEY0dmRuSzYtZzlLMHo1WDkzY2ZDVUZGNDY3cmt0a2lfbzdFcDJPNVE?oc=5"
             },
             {
                 "title": "运筹帷幄谋大势 自信从容显担当 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zNE54R1F4dmZHR0NyaVRqbkJUSXJvNzF2WXg3bndTM2lJQS1OQXllWl9MRm9ySDdJN29GSFkzOUh0ck5Ga0p5bU03alJLQm1ieGZaYzhHRko5cnB0ZnlGU0hhTUNYNEhQdk5n?oc=5"
+            },
+            {
+                "title": "王毅将主持召开中国—中亚外长第七次会晤 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-17",
+                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnd1S21tQ3RlUEgyVDRrTDRGejVFMVFtdnRHNDFPQkJHRjR4RzhSdGE5ZVJjNG1LZG1FX3J3RVZvNFpud1lFQS1IZ1RWSUEtLTJ1c2VrdlUxRjJGZjRhSTBNUUlyUjdPaFNzWVk4YnNOeGN1VEs2NjVXNldpU01oSmE3OWo?oc=5"
             },
             {
                 "title": "人民子弟兵持续奋战在抗震救灾一线 - 军网",
@@ -104,60 +104,60 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VM0RTR1NHX25EeWZhbEJCZVE5Y1VRRWxiUENUZXAtQzRzekRiVEI3YTJuRmdmcjBzTE5QdHFQVVhZdHNEbmFfaXc4Y3M3OXVzQlE?oc=5"
             },
             {
-                "title": "时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方 - 军网",
+                "title": "共青团中央拨付130万元特殊团费支援抗震救灾 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43UmFGdFFUWEhncS1xU1B6N0Y1N3BaRUlpUEQ4Q0xXZ1QwU1ljUGowaTExZnYwZGtYdXFjRHpIcVQwSEtDTU8yZHM1eXlIVE05bmc?oc=5"
+                "date": "2026-12-17",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DUy1rbUR1am95VnowYzQzUjdfMzh2OFkxbEhQUGtRTkt4QWw5bTdvQXIwNmtibWpkRFhQWGlKLUlaZlZ2NXp1VWwxZ0twR2YzQWc?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "Epic：法院抽样核查证实，苹果隐匿了大量案件相关文件",
-                "source": "NewsAPI / Ithome.com",
+                "title": "四州联合起诉中美AI巨头 指控其拿人命“玩俄罗斯轮盘赌”",
+                "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/327.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591232.htm"
             },
             {
-                "title": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型",
+                "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/296.htm"
+                "url": "https://www.ithome.com/1/043/642.htm"
             },
             {
-                "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+                "title": "中国碳排放或迎十年来首次下降 提前达峰可能性上升",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-17",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591222.htm"
+            },
+            {
+                "title": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/240.htm"
+                "url": "https://www.ithome.com/1/043/583.htm"
             },
             {
-                "title": "疑似遭遇执法行动，全球最大的开放数字图书馆搜索引擎安娜档案馆或永久关闭",
-                "source": "NewsAPI / Ithome.com",
+                "title": "台湾从零打造“海鲲号”经济学人：相当难得、后续量产挑战高(图)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/234.htm"
+                "url": "https://www.secretchina.com/news/gb/2026/12/17/1108939.html"
             },
             {
-                "title": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/230.htm"
-            },
-            {
-                "title": "习近平出席美国总统特朗普举行的晚宴 - 中华人民共和国外交部",
+                "title": "2026年12月17日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUZJRm1XdVRLWmhwa282ZThkX1VTRjdZdmxjaGxhQ1BOTlhId2FaT0k2bzl0R1RFY2dJenJIbGNpSDVQTm5saHlmOWdYcko4aU12eFlZQXZORmp6aW5QY3hBMmJTSXpMZzJzcExGMHJqaXpybFJHQjhNTHRkS1p6RWZjcU80Z09KOVhmRlRRMndVeEdtMUtOd2tSSHhqNy1hcjA5by1uWQ?oc=5"
-            },
-            {
-                "title": "2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JYVlkc3YtTFRnOGNVakpndkttZm1IaEFqeEVPSFo3bW5LU3hjWXB0Rk05MGRDc0V1R0Fra3h6VWRSRzkybEpydDk1MmVkNnVZczM0VjJCVy1YTDdxeGVqZUctRUxFN1NON29MdUkxWEk4V2NXZVE?oc=5"
+                "date": "2026-12-17",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qUE1FaEE4RzR5MkgwaXJlVkF3cmt4dzR4alVmTlo2cTFsektBWjVEVVBQdFlWdFhGUS12UEpwcy1ueXhLZWZDMVNsMDA3VEY0dmRuSzYtZzlLMHo1WDkzY2ZDVUZGNDY3cmt0a2lfbzdFcDJPNVE?oc=5"
             },
             {
                 "title": "运筹帷幄谋大势 自信从容显担当 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-16",
                 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zNE54R1F4dmZHR0NyaVRqbkJUSXJvNzF2WXg3bndTM2lJQS1OQXllWl9MRm9ySDdJN29GSFkzOUh0ck5Ga0p5bU03alJLQm1ieGZaYzhHRko5cnB0ZnlGU0hhTUNYNEhQdk5n?oc=5"
+            },
+            {
+                "title": "王毅将主持召开中国—中亚外长第七次会晤 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-17",
+                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnd1S21tQ3RlUEgyVDRrTDRGejVFMVFtdnRHNDFPQkJHRjR4RzhSdGE5ZVJjNG1LZG1FX3J3RVZvNFpud1lFQS1IZ1RWSUEtLTJ1c2VrdlUxRjJGZjRhSTBNUUlyUjdPaFNzWVk4YnNOeGN1VEs2NjVXNldpU01oSmE3OWo?oc=5"
             },
             {
                 "title": "人民子弟兵持续奋战在抗震救灾一线 - 军网",
@@ -172,13 +172,19 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VM0RTR1NHX25EeWZhbEJCZVE5Y1VRRWxiUENUZXAtQzRzekRiVEI3YTJuRmdmcjBzTE5QdHFQVVhZdHNEbmFfaXc4Y3M3OXVzQlE?oc=5"
             },
             {
-                "title": "时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方 - 军网",
+                "title": "共青团中央拨付130万元特殊团费支援抗震救灾 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-16",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43UmFGdFFUWEhncS1xU1B6N0Y1N3BaRUlpUEQ4Q0xXZ1QwU1ljUGowaTExZnYwZGtYdXFjRHpIcVQwSEtDTU8yZHM1eXlIVE05bmc?oc=5"
+                "date": "2026-12-17",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DUy1rbUR1am95VnowYzQzUjdfMzh2OFkxbEhQUGtRTkt4QWw5bTdvQXIwNmtibWpkRFhQWGlKLUlaZlZ2NXp1VWwxZ0twR2YzQWc?oc=5"
+            },
+            {
+                "title": "海事法规 - 上海海事局",
+                "source": "官方信源 / 海事局",
+                "date": "2019-06-07",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TTGFOSEpQS2hSOFgtSlQ0TERoeWNoZzlxaF94VjAtbDRYakJwT1FONzdVQUhuT1hfU3BYYlVFUFlqZGl0Zk5xT1RGVTA?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-18T03:51:24.062651+00:00"
+    "last_updated": "2026-12-18T11:56:47.816421+00:00"
 }
