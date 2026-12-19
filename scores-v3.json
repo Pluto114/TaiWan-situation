@@ -12,37 +12,49 @@
     "news_sources": {
         "econ": [
             {
-                "title": "美光科技 2027 财年第一财季 GAAP 净利润 472.11 亿美元，同比暴涨 800.97%",
+                "title": "地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-18",
+                "url": "https://www.ithome.com/1/043/934.htm"
+            },
+            {
+                "title": "曝谷歌曾试图以激进手段向儿童强推 Gemini，要求员工别做“乖孩子”“老好人”",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-18",
+                "url": "https://www.ithome.com/1/043/810.htm"
+            },
+            {
+                "title": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-17",
-                "url": "https://www.ithome.com/1/043/791.htm"
+                "url": "https://www.ithome.com/1/043/806.htm"
             },
             {
-                "title": "美国参议员就英伟达芯片涉嫌走私至中国质询商务部长",
-                "source": "NewsAPI / Voachinese.com",
+                "title": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
+                "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-17",
-                "url": "https://www.voachinese.com/a/us-senators-question-commerce-secretary-over-nvidia-chip-smuggling-to-china-20261217/8237245.html"
+                "url": "https://www.ithome.com/1/043/805.htm"
             },
             {
-                "title": "美商务部长：黄乐和康伟将很快被刑事起诉(图)",
-                "source": "NewsAPI / Secretchina.com",
+                "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+                "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-17",
-                "url": "https://www.secretchina.com/news/gb/2026/12/18/1108960.html"
-            },
-            {
-                "title": "英特尔14A制程有望2028年量产 陈立武执行力助代工业务稳住阵脚",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591274.htm"
-            },
-            {
-                "title": "NBA球队将扩充至32支",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591260.htm"
+                "url": "https://www.ithome.com/1/043/803.htm"
             }
         ],
         "mil": [
+            {
+                "title": "把血压计戴在手上：荣耀 HONOR Life Watch H3 开售，国补后 1274.15 元",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-18",
+                "url": "https://www.ithome.com/1/043/926.htm"
+            },
+            {
+                "title": "日本相面师预言神准 1941太平洋战争爆发 1945年战败(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-18",
+                "url": "https://www.secretchina.com/news/gb/2026/12/18/1108952.html"
+            },
             {
                 "title": "北约秘书长吕特称支持乌克兰仍是首要任务，特朗普与泽连斯基对俄乌和谈意愿看法不一",
                 "source": "NewsAPI / Voachinese.com",
@@ -62,16 +74,10 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1591274.htm"
             },
             {
-                "title": "华盛顿致命空中相撞事故后 国会批准新的航空安全强制要求",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591262.htm"
-            },
-            {
-                "title": "想买中国车的美国人，为何等来至少15年的禁令",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591198.htm"
+                "title": "2026年12月18日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNWdseEt6bll3VVBLZGlkMzBxbUVKdVhXZ01ielpTQzE4U3FqT3FYVmp1WEd4TDVpZTExU1Z2V3JiVFN5aTN0MC1oS21zbWFTWGVtaGpPaVBRaEVYUUhkZ19qMVlEOWE2NzJuWnBsMVZvR25Mbmc?oc=5"
             },
             {
                 "title": "2026年12月17日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -86,28 +92,22 @@
                 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnd1S21tQ3RlUEgyVDRrTDRGejVFMVFtdnRHNDFPQkJHRjR4RzhSdGE5ZVJjNG1LZG1FX3J3RVZvNFpud1lFQS1IZ1RWSUEtLTJ1c2VrdlUxRjJGZjRhSTBNUUlyUjdPaFNzWVk4YnNOeGN1VEs2NjVXNldpU01oSmE3OWo?oc=5"
             },
             {
-                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2024-05-16",
-                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
-            },
-            {
                 "title": "人民子弟兵持续奋战在抗震救灾一线 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-17",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBucm9Vd0tMU2hacFdsaU9kbkphTkI1VjRzTkk4cERxYTA3a0xuRC10Sy1YZVRUalMxc254MnRiMU1uSWtTWWRGYmpVeXhPUnUycVE?oc=5"
             },
             {
+                "title": "一年一度的军事体育运动会，见证着海军军医大学学员们的成长与进步 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95MFh6R3RINHZ2Zzl1enMzMkU3RmNsWHM4R05UcndSQ2stOEtRYXV3ekdRV1MyNUtWRmQ0MmlSeDUxRjd3azdGdXVaNHFMYm5aX2c?oc=5"
+            },
+            {
                 "title": "时评丨元首高频互访 中美重新定义大国相处之道 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-17",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VM0RTR1NHX25EeWZhbEJCZVE5Y1VRRWxiUENUZXAtQzRzekRiVEI3YTJuRmdmcjBzTE5QdHFQVVhZdHNEbmFfaXc4Y3M3OXVzQlE?oc=5"
-            },
-            {
-                "title": "共青团中央拨付130万元特殊团费支援抗震救灾 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-17",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DUy1rbUR1am95VnowYzQzUjdfMzh2OFkxbEhQUGtRTkt4QWw5bTdvQXIwNmtibWpkRFhQWGlKLUlaZlZ2NXp1VWwxZ0twR2YzQWc?oc=5"
             },
             {
                 "title": "海事法规 - 上海海事局",
@@ -118,34 +118,40 @@
         ],
         "pol": [
             {
-                "title": "资本主义对决社会主义？马姆达尼政策恐逼走亚马逊(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-17",
-                "url": "https://www.secretchina.com/news/gb/2026/12/18/1108961.html"
+                "title": "美国一男子听信 Grok 赌博建议输光积蓄后自杀，遗属把 xAI 告上法庭",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-18",
+                "url": "https://www.ithome.com/1/043/929.htm"
             },
             {
-                "title": "写给曾经教会我民主的美国(组图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-17",
-                "url": "https://www.secretchina.com/news/gb/2026/12/18/1108959.html"
+                "title": "砸 1 亿美元求验证：Anthropic 动用数千个智能体挖出数百条生物学线索，开放目录 Claude Conjectures 让人类跑实验",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-18",
+                "url": "https://www.ithome.com/1/043/850.htm"
             },
             {
-                "title": "英特尔14A制程有望2028年量产 陈立武执行力助代工业务稳住阵脚",
+                "title": "曝谷歌曾试图以激进手段向儿童强推 Gemini，要求员工别做“乖孩子”“老好人”",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-18",
+                "url": "https://www.ithome.com/1/043/810.htm"
+            },
+            {
+                "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-17",
+                "url": "https://www.ithome.com/1/043/803.htm"
+            },
+            {
+                "title": "鲁特尼克听证会未现“确凿证据” 英伟达股价飙升带动美股反弹",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591274.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591288.htm"
             },
             {
-                "title": "迪拜空中出租车完成首飞 机场到码头45分钟车程缩短至10分钟",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591272.htm"
-            },
-            {
-                "title": "华盛顿致命空中相撞事故后 国会批准新的航空安全强制要求",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-17",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591262.htm"
+                "title": "2026年12月18日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNWdseEt6bll3VVBLZGlkMzBxbUVKdVhXZ01ielpTQzE4U3FqT3FYVmp1WEd4TDVpZTExU1Z2V3JiVFN5aTN0MC1oS21zbWFTWGVtaGpPaVBRaEVYUUhkZ19qMVlEOWE2NzJuWnBsMVZvR25Mbmc?oc=5"
             },
             {
                 "title": "2026年12月17日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -160,28 +166,22 @@
                 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnd1S21tQ3RlUEgyVDRrTDRGejVFMVFtdnRHNDFPQkJHRjR4RzhSdGE5ZVJjNG1LZG1FX3J3RVZvNFpud1lFQS1IZ1RWSUEtLTJ1c2VrdlUxRjJGZjRhSTBNUUlyUjdPaFNzWVk4YnNOeGN1VEs2NjVXNldpU01oSmE3OWo?oc=5"
             },
             {
-                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2024-05-16",
-                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
-            },
-            {
                 "title": "人民子弟兵持续奋战在抗震救灾一线 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-17",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBucm9Vd0tMU2hacFdsaU9kbkphTkI1VjRzTkk4cERxYTA3a0xuRC10Sy1YZVRUalMxc254MnRiMU1uSWtTWWRGYmpVeXhPUnUycVE?oc=5"
             },
             {
+                "title": "一年一度的军事体育运动会，见证着海军军医大学学员们的成长与进步 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95MFh6R3RINHZ2Zzl1enMzMkU3RmNsWHM4R05UcndSQ2stOEtRYXV3ekdRV1MyNUtWRmQ0MmlSeDUxRjd3azdGdXVaNHFMYm5aX2c?oc=5"
+            },
+            {
                 "title": "时评丨元首高频互访 中美重新定义大国相处之道 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-17",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VM0RTR1NHX25EeWZhbEJCZVE5Y1VRRWxiUENUZXAtQzRzekRiVEI3YTJuRmdmcjBzTE5QdHFQVVhZdHNEbmFfaXc4Y3M3OXVzQlE?oc=5"
-            },
-            {
-                "title": "共青团中央拨付130万元特殊团费支援抗震救灾 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-17",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DUy1rbUR1am95VnowYzQzUjdfMzh2OFkxbEhQUGtRTkt4QWw5bTdvQXIwNmtibWpkRFhQWGlKLUlaZlZ2NXp1VWwxZ0twR2YzQWc?oc=5"
             },
             {
                 "title": "海事法规 - 上海海事局",
@@ -192,5 +192,5 @@
         ],
         "local": []
     },
-    "last_updated": "2026-12-18T21:33:33.866614+00:00"
+    "last_updated": "2026-12-19T03:46:45.172203+00:00"
 }
