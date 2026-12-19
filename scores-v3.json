@@ -12,6 +12,12 @@
     "news_sources": {
         "econ": [
             {
+                "title": "富士康配合调查英伟达芯片遭窃并走私至香港和中国大陆案，涉案人员已遭开除",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-18",
+                "url": "https://www.voachinese.com/a/taiwan-s-foxconn-helping-with-a-probe-into-theft-of-computer-chips-sold-in-china-20261218/8237596.html"
+            },
+            {
                 "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-18",
@@ -34,12 +40,6 @@
                 "source": "NewsAPI / DW (English)",
                 "date": "2026-12-18",
                 "url": "https://www.dw.com/zh/%E9%B8%BF%E6%B5%B7%E6%97%97%E4%B8%8B%E5%B7%A5%E5%8E%82%E4%BC%A0%E8%8A%AF%E7%89%87%E5%A4%B1%E7%AA%83-%E8%BF%91%E7%99%BE%E9%A2%97%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%96%91%E6%B5%81%E5%90%91%E4%B8%AD%E5%9B%BD/a-80262741"
-            },
-            {
-                "title": "一加 Turbo 7 系列发布，全新散热系统领衔电竞旗舰配置，还有超大容量电池",
-                "source": "NewsAPI / Toodaylab.com",
-                "date": "2026-12-18",
-                "url": "https://www.toodaylab.com/84337"
             }
         ],
         "mil": [
@@ -86,10 +86,10 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNWdseEt6bll3VVBLZGlkMzBxbUVKdVhXZ01ielpTQzE4U3FqT3FYVmp1WEd4TDVpZTExU1Z2V3JiVFN5aTN0MC1oS21zbWFTWGVtaGpPaVBRaEVYUUhkZ19qMVlEOWE2NzJuWnBsMVZvR25Mbmc?oc=5"
             },
             {
-                "title": "中华人民共和国政府和新加坡共和国政府关于两国互免空运企业运输收入税收的换文 - 中华人民共和国-条约数据库",
+                "title": "中华人民共和国中央人民政府与苏维埃社会主义共和国联盟政府关于中华人民共和国公民在苏联高等学校学习之协定 - 中华人民共和国-条约数据库",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzbEFTQzh5ZlMzSjh3YkxmUXdPdF9HQUJ1eVhWN0RjeFQtRkxVdm1WcGhZM3lYX0NWZlhvVE5mNi00VUdsNl8waDZDZVdOeWVTR3J1cnFqQ0tqV3pMUGpjV2p1SUl5SmVia3htVEN3?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaLWtDRVhoclVOR2FiRHFMMWhMUmc4ekdFdlZEaVRRYVduQVE2ODEtNVhzNi1Bemx6UG9XNzNjSlBJOWRlajltYXlYbzJrQ2tyLUpxQlVLQWpsUC1MNVFxUU1Cb3FGemhSblR1Z1M5YjA4SUJVN2hF?oc=5"
             },
             {
                 "title": "人民子弟兵持续奋战在抗震救灾一线 - 军网",
@@ -104,10 +104,10 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95MFh6R3RINHZ2Zzl1enMzMkU3RmNsWHM4R05UcndSQ2stOEtRYXV3ekdRV1MyNUtWRmQ0MmlSeDUxRjd3azdGdXVaNHFMYm5aX2c?oc=5"
             },
             {
-                "title": "任务部队全力做好安置保障和灾后恢复工作 - 军网",
+                "title": "习言道｜G20峰会期间唯一一场双边晚宴意味深远 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-18",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pWXRna3RiVmw0WVZ4REpXTENpUTZwOVNabUVQVTRZbUF0Q3pRYzdYblhWRUN4ZXJxSExKTTNkNGdjVEZ0Sk1Wb2V1dC0wb3pWNFE?oc=5"
+                "date": "2026-12-19",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5V2ZNRUhQdmJFTjdleWZYV29nQ0hyZmtuRWJ3MU5vQVdQRm1mTEd4T2QwbGE3WEVlMkhLUkUyckl0ZV91czF2R2UwclpRZDRrNWc?oc=5"
             },
             {
                 "title": "海事法规 - 上海海事局",
@@ -118,34 +118,34 @@
         ],
         "pol": [
             {
+                "title": "美国国务院否认中方对川普台湾言论的描述 重申对台政策不变(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-18",
+                "url": "https://www.secretchina.com/news/gb/2026/12/19/1109021.html"
+            },
+            {
+                "title": "习近平的自信是否过了头(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-18",
+                "url": "https://www.secretchina.com/news/gb/2026/12/19/1109010.html"
+            },
+            {
+                "title": "Google发布Gemini Helium模型 瞄准高频编程任务并大幅降低成本",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-18",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591474.htm"
+            },
+            {
+                "title": "德勤数据泄露事件波及近39万名员工",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-18",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591464.htm"
+            },
+            {
                 "title": "美国官员对VOA表示：中方不准确引述特朗普总统有关台湾的言论",
                 "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-18",
                 "url": "https://www.voachinese.com/a/us-official-tells-voa-beijing-inaccurately-quoted-trump-on-taiwan-20261218/8237554.html"
-            },
-            {
-                "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-18",
-                "url": "https://www.ithome.com/1/044/340.htm"
-            },
-            {
-                "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-18",
-                "url": "https://www.ithome.com/1/044/330.htm"
-            },
-            {
-                "title": "“强烈的危机感” ：日本修订防务战略 大幅增加国防预算",
-                "source": "NewsAPI / DW (English)",
-                "date": "2026-12-18",
-                "url": "https://www.dw.com/zh/%E5%BC%BA%E7%83%88%E5%8D%B1%E6%9C%BA%E6%84%9F-%E6%97%A5%E6%9C%AC%E4%BF%AE%E8%AE%A2%E9%98%B2%E5%8A%A1%E6%88%98%E7%95%A5-%E5%A4%A7%E5%B9%85%E5%A2%9E%E5%8A%A0%E5%9B%BD%E9%98%B2%E9%A2%84%E7%AE%97/a-80262001"
-            },
-            {
-                "title": "沃尔沃宣布 14.28 亿元出售成都工厂给吉利并继续以代工方式在该厂生产，还将与吉利组建合资企业共同运营比利时根特工厂",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-18",
-                "url": "https://www.ithome.com/1/044/263.htm"
             },
             {
                 "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -160,10 +160,10 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNWdseEt6bll3VVBLZGlkMzBxbUVKdVhXZ01ielpTQzE4U3FqT3FYVmp1WEd4TDVpZTExU1Z2V3JiVFN5aTN0MC1oS21zbWFTWGVtaGpPaVBRaEVYUUhkZ19qMVlEOWE2NzJuWnBsMVZvR25Mbmc?oc=5"
             },
             {
-                "title": "中华人民共和国政府和新加坡共和国政府关于两国互免空运企业运输收入税收的换文 - 中华人民共和国-条约数据库",
+                "title": "中华人民共和国中央人民政府与苏维埃社会主义共和国联盟政府关于中华人民共和国公民在苏联高等学校学习之协定 - 中华人民共和国-条约数据库",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzbEFTQzh5ZlMzSjh3YkxmUXdPdF9HQUJ1eVhWN0RjeFQtRkxVdm1WcGhZM3lYX0NWZlhvVE5mNi00VUdsNl8waDZDZVdOeWVTR3J1cnFqQ0tqV3pMUGpjV2p1SUl5SmVia3htVEN3?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaLWtDRVhoclVOR2FiRHFMMWhMUmc4ekdFdlZEaVRRYVduQVE2ODEtNVhzNi1Bemx6UG9XNzNjSlBJOWRlajltYXlYbzJrQ2tyLUpxQlVLQWpsUC1MNVFxUU1Cb3FGemhSblR1Z1M5YjA4SUJVN2hF?oc=5"
             },
             {
                 "title": "人民子弟兵持续奋战在抗震救灾一线 - 军网",
@@ -178,10 +178,10 @@
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95MFh6R3RINHZ2Zzl1enMzMkU3RmNsWHM4R05UcndSQ2stOEtRYXV3ekdRV1MyNUtWRmQ0MmlSeDUxRjd3azdGdXVaNHFMYm5aX2c?oc=5"
             },
             {
-                "title": "任务部队全力做好安置保障和灾后恢复工作 - 军网",
+                "title": "习言道｜G20峰会期间唯一一场双边晚宴意味深远 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-18",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pWXRna3RiVmw0WVZ4REpXTENpUTZwOVNabUVQVTRZbUF0Q3pRYzdYblhWRUN4ZXJxSExKTTNkNGdjVEZ0Sk1Wb2V1dC0wb3pWNFE?oc=5"
+                "date": "2026-12-19",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5V2ZNRUhQdmJFTjdleWZYV29nQ0hyZmtuRWJ3MU5vQVdQRm1mTEd4T2QwbGE3WEVlMkhLUkUyckl0ZV91czF2R2UwclpRZDRrNWc?oc=5"
             },
             {
                 "title": "海事法规 - 上海海事局",
@@ -192,5 +192,5 @@
         ],
         "local": []
     },
-    "last_updated": "2026-12-19T16:29:07.361514+00:00"
+    "last_updated": "2026-12-19T20:51:11.313139+00:00"
 }
