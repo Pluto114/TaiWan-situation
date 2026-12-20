@@ -12,6 +12,18 @@
     "news_sources": {
         "econ": [
             {
+                "title": "中美贸易依然紧绷 亚洲邻国忧心忡忡",
+                "source": "NewsAPI / DW (English)",
+                "date": "2026-12-19",
+                "url": "https://www.dw.com/zh/%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BE%9D%E7%84%B6%E7%B4%A7%E7%BB%B7-%E4%BA%9A%E6%B4%B2%E9%82%BB%E5%9B%BD%E5%BF%A7%E5%BF%83%E5%BF%A1%E5%BF%A1/a-80266531"
+            },
+            {
+                "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-19",
+                "url": "https://www.ithome.com/1/044/610.htm"
+            },
+            {
                 "title": "特朗普称台湾芯片“中国制造” 台湾外交部：错误论述",
                 "source": "NewsAPI / DW (English)",
                 "date": "2026-12-19",
@@ -28,18 +40,6 @@
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-19",
                 "url": "https://www.cnbeta.com.tw/articles/tech/1591552.htm"
-            },
-            {
-                "title": "从气囊、踏板到辅助驾驶 中国汽车这十年究竟召回了什么？",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-19",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591550.htm"
-            },
-            {
-                "title": "OpenAI用AI为Kimi和DeepSeek提速 解码性能最高提升116%",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-19",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591536.htm"
             }
         ],
         "mil": [
@@ -74,10 +74,10 @@
                 "url": "https://www.ithome.com/1/044/361.htm"
             },
             {
-                "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问_中华人民共和国外交部 - 中华人民共和国外交部",
+                "title": "王毅发布中方支持世界人工智能合作组织发展务实举措 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-18",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MTmNXTU1NTmVjYWhHWmhkUk5xWWc4QmllU0xoSGlhLTJYb0xMcGhFZDJERm1qM0VqR2RYaERDZGRjdUtIWWNiaXJaQkJEMERjOFhKOWZrYmRpaXpoc2NGbzE4bF92TWNPM2ZoRDZwa1NadmRlaFE?oc=5"
+                "date": "2026-12-19",
+                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOEpEZFVxRUpsY19YVC1nWDRuaWh1RTk5cVpwNU9tbGJ4U19qUHV2VGV1Qlpzb1lEblRlblg5ZkJ6UXZCNFJ3ZmtOYVBtS2hOdGk0bE05X3FBTDU3eWtadHVja3dsX0NZallFZGRaV1NtMjdhSllPczJqMDhnMDlDWk1NVk1XbEp0NHZj?oc=5"
             },
             {
                 "title": "王毅宣布世界人工智能合作组织正式投入实体化运行 - 中华人民共和国外交部",
@@ -142,10 +142,10 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1591542.htm"
             },
             {
-                "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问_中华人民共和国外交部 - 中华人民共和国外交部",
+                "title": "王毅发布中方支持世界人工智能合作组织发展务实举措 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-18",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MTmNXTU1NTmVjYWhHWmhkUk5xWWc4QmllU0xoSGlhLTJYb0xMcGhFZDJERm1qM0VqR2RYaERDZGRjdUtIWWNiaXJaQkJEMERjOFhKOWZrYmRpaXpoc2NGbzE4bF92TWNPM2ZoRDZwa1NadmRlaFE?oc=5"
+                "date": "2026-12-19",
+                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOEpEZFVxRUpsY19YVC1nWDRuaWh1RTk5cVpwNU9tbGJ4U19qUHV2VGV1Qlpzb1lEblRlblg5ZkJ6UXZCNFJ3ZmtOYVBtS2hOdGk0bE05X3FBTDU3eWtadHVja3dsX0NZallFZGRaV1NtMjdhSllPczJqMDhnMDlDWk1NVk1XbEp0NHZj?oc=5"
             },
             {
                 "title": "王毅宣布世界人工智能合作组织正式投入实体化运行 - 中华人民共和国外交部",
@@ -180,5 +180,5 @@
         ],
         "local": []
     },
-    "last_updated": "2026-12-20T11:36:11.036904+00:00"
+    "last_updated": "2026-12-20T16:46:43.222280+00:00"
 }
