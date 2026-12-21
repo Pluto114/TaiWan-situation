@@ -12,37 +12,49 @@
     "news_sources": {
         "econ": [
             {
-                "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+                "title": "蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-20",
-                "url": "https://www.ithome.com/1/044/675.htm"
+                "url": "https://www.ithome.com/1/044/829.htm"
             },
             {
-                "title": "特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%",
+                "title": "消息称 LG 电子正为 Meta 开发 Instagram 视频编码转码 ASIC 芯片",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-20",
-                "url": "https://www.ithome.com/1/044/658.htm"
+                "url": "https://www.ithome.com/1/044/828.htm"
             },
             {
-                "title": "IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进 Win11 优化；27.88 万元起新蔚来 ET5T 发布...",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-19",
-                "url": "https://www.ithome.com/1/044/644.htm"
+                "title": "中央定调国补2027继续，但RGB和SQD还是会把你绕晕",
+                "source": "NewsAPI / Smzdm.com",
+                "date": "2026-12-20",
+                "url": "https://post.smzdm.com/p/arzl8ek7/"
             },
             {
-                "title": "中美贸易依然紧绷 亚洲邻国忧心忡忡",
-                "source": "NewsAPI / DW (English)",
-                "date": "2026-12-19",
-                "url": "https://www.dw.com/zh/%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BE%9D%E7%84%B6%E7%B4%A7%E7%BB%B7-%E4%BA%9A%E6%B4%B2%E9%82%BB%E5%9B%BD%E5%BF%A7%E5%BF%83%E5%BF%A1%E5%BF%A1/a-80266531"
+                "title": "虚假“海外直邮”被曝光 宣称“日韩直邮”实际从青岛打包发货 定制“海外物流轨迹”",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-20",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591666.htm"
             },
             {
-                "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-19",
-                "url": "https://www.ithome.com/1/044/610.htm"
+                "title": "特斯拉Cybertruck停产后二手均价涨21% 车主收到高价报价",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-20",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591638.htm"
             }
         ],
         "mil": [
+            {
+                "title": "订单转了四手，谁在分走网约车司机的钱？",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-20",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591678.htm"
+            },
+            {
+                "title": "私家屋顶设基站 每年酬金500美元 台湾政府警告国安风险",
+                "source": "NewsAPI / DW (English)",
+                "date": "2026-12-20",
+                "url": "https://www.dw.com/zh/%E7%A7%81%E5%AE%B6%E5%B1%8B%E9%A1%B6%E8%AE%BE%E5%9F%BA%E7%AB%99-%E6%AF%8F%E5%B9%B4%E9%85%AC%E9%87%91500%E7%BE%8E%E5%85%83-%E5%8F%B0%E6%B9%BE%E6%94%BF%E5%BA%9C%E8%AD%A6%E5%91%8A%E5%9B%BD%E5%AE%89%E9%A3%8E%E9%99%A9/a-80261470"
+            },
             {
                 "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
                 "source": "NewsAPI / Ithome.com",
@@ -62,28 +74,10 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1591544.htm"
             },
             {
-                "title": "从强势跋扈到低调亲切：黄仁勋风波如何改变了女儿黄敏珊",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-19",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591542.htm"
-            },
-            {
-                "title": "美官员私下推动AI接管部分空中交通管制工作",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-19",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591510.htm"
-            },
-            {
-                "title": "为我们共同的事业不懈努力 - 中华人民共和国外交部",
+                "title": "世界人工智能合作组织理事会全体会议在上海召开 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qcFN2TnpHVzZfaktfYWw2SnVZWENQVm9qM0tQLTRITFRxU0txM2MwYmxCOGtqM3FUdFprdlhaQjM5OHV0SndjUDdWRXJLVEJndkdkTUczaW1iOExYN1lybklkN2Zjb0wxbG1nZW53?oc=5"
-            },
-            {
-                "title": "王毅发布中方支持世界人工智能合作组织发展务实举措 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV3hMTjZDZnp4MVlrdHVpTDZSYjRONGlnUWNsUnhDdzgyNUNveVc3NkI4U25Jel9MajQ5VklDNmNQYk13LUtDN3NobEIxVkNqOUhMLTB3TWRjc2hQbXJJODV4aWpuMWVCQ1dWVnJxT2Q3Nmt5R25EMHdqVzgzTkQwQlZibDUwUQ?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LUGRrYUlCTUNNVjEwLWNvQU83NHlMMWY2aFBFWXhBMEd5SUZnTUU2aU1sTjVaMmlmeHp3X0RrdFlWNHdLZzFfa1o5ZDVhSmRjU28tLW0xcVdpNlgxMnJ5Vld2M3h3WXpCZjBOZHAtb1FEQQ?oc=5"
             },
             {
                 "title": "中华人民共和国和阿拉伯埃及共和国关于民事、商事和刑事司法协助的协定 - 中华人民共和国-条约数据库",
@@ -92,66 +86,66 @@
                 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCZ042b2pwWUU5ZEIzX3dBRF9YNndpLWVSLVM5WFRZRkRubGdHZlhqNE9oWGFjWjJkMWZpQUptd3pTVGUyNktENTBTZ0lNQ25NMEY0eFhmbUNYbkN0TmkwMjlMWF9FLW43U3UzTFZB?oc=5"
             },
             {
+                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2024-05-16",
+                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
+            },
+            {
                 "title": "应对“休息但没休好”情况，如何才能在休息时间真正为身心充电 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-19",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kMUtINkd2MF9MTVpvSkt2Ymdpc1pFNm9Yb3daVzFCWk1TTUpWbF8zdllZMGhQSHBTTDRVT3YwaWhkWVYyMGhIX21EeWNHbHpJNHc?oc=5"
             },
             {
+                "title": "“我终于见到您了”，航空工程师“追星”首届航展试飞员 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-21",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CaF9WbENsRi1BYnRmTFVtc296dTllaHVMRFJRaG40RHdsS1FGX0Y3OGhVeHpxbTFUQWxkU1JqelNHQ3JGb0MzamJoNFVSOXBHU1E?oc=5"
+            },
+            {
                 "title": "对中国经济发展的信心从何而来（经济形势理性看） - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-20",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0MnQ0Z3lUMlRucGZqbVNzM2xhejJ6VlVGQUhCVjRtQXdiRm56eUp5NlZjQUp4dUEtWWQ5Nmo0V3ZXRGxTSHlDSk85aG9ZekxsdWc?oc=5"
-            },
-            {
-                "title": "火箭军某旅组建专业蓝军分队助推战斗力升级 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81elhEMFktSXpWVHNOTE5ZQmYyamxNYjdLT2VhQmdxM1liZHlyM19UMk1rZEJ2TFhCdS1UWjlJTWszN3NqcExKbTlPU0pnbzdtZ1E?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
+                "title": "印度航空指控员工、经销商“组团”盗卖飞机零部件，损失约 2,500 万卢比",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-20",
-                "url": "https://www.ithome.com/1/044/673.htm"
+                "url": "https://www.ithome.com/1/044/833.htm"
             },
             {
-                "title": "苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头",
+                "title": "消息称 LG 电子正为 Meta 开发 Instagram 视频编码转码 ASIC 芯片",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-20",
-                "url": "https://www.ithome.com/1/044/666.htm"
+                "url": "https://www.ithome.com/1/044/828.htm"
             },
             {
-                "title": "意大利最大独立律所确认数据泄露，黑客声称窃取收购协议草案等机密文件",
-                "source": "NewsAPI / Ithome.com",
+                "title": "eToro称遭勒索软件组织声称窃取近48.6万条账户记录 对方索要45万美元",
+                "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-20",
-                "url": "https://www.ithome.com/1/044/654.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591684.htm"
             },
             {
-                "title": "22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示",
-                "source": "NewsAPI / Ithome.com",
+                "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+                "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-20",
-                "url": "https://www.ithome.com/1/044/652.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591680.htm"
             },
             {
-                "title": "IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进 Win11 优化；27.88 万元起新蔚来 ET5T 发布...",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-19",
-                "url": "https://www.ithome.com/1/044/644.htm"
+                "title": "订单转了四手，谁在分走网约车司机的钱？",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-20",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591678.htm"
             },
             {
-                "title": "为我们共同的事业不懈努力 - 中华人民共和国外交部",
+                "title": "世界人工智能合作组织理事会全体会议在上海召开 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qcFN2TnpHVzZfaktfYWw2SnVZWENQVm9qM0tQLTRITFRxU0txM2MwYmxCOGtqM3FUdFprdlhaQjM5OHV0SndjUDdWRXJLVEJndkdkTUczaW1iOExYN1lybklkN2Zjb0wxbG1nZW53?oc=5"
-            },
-            {
-                "title": "王毅发布中方支持世界人工智能合作组织发展务实举措 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV3hMTjZDZnp4MVlrdHVpTDZSYjRONGlnUWNsUnhDdzgyNUNveVc3NkI4U25Jel9MajQ5VklDNmNQYk13LUtDN3NobEIxVkNqOUhMLTB3TWRjc2hQbXJJODV4aWpuMWVCQ1dWVnJxT2Q3Nmt5R25EMHdqVzgzTkQwQlZibDUwUQ?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LUGRrYUlCTUNNVjEwLWNvQU83NHlMMWY2aFBFWXhBMEd5SUZnTUU2aU1sTjVaMmlmeHp3X0RrdFlWNHdLZzFfa1o5ZDVhSmRjU28tLW0xcVdpNlgxMnJ5Vld2M3h3WXpCZjBOZHAtb1FEQQ?oc=5"
             },
             {
                 "title": "中华人民共和国和阿拉伯埃及共和国关于民事、商事和刑事司法协助的协定 - 中华人民共和国-条约数据库",
@@ -160,25 +154,31 @@
                 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCZ042b2pwWUU5ZEIzX3dBRF9YNndpLWVSLVM5WFRZRkRubGdHZlhqNE9oWGFjWjJkMWZpQUptd3pTVGUyNktENTBTZ0lNQ25NMEY0eFhmbUNYbkN0TmkwMjlMWF9FLW43U3UzTFZB?oc=5"
             },
             {
+                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2024-05-16",
+                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
+            },
+            {
                 "title": "应对“休息但没休好”情况，如何才能在休息时间真正为身心充电 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-19",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kMUtINkd2MF9MTVpvSkt2Ymdpc1pFNm9Yb3daVzFCWk1TTUpWbF8zdllZMGhQSHBTTDRVT3YwaWhkWVYyMGhIX21EeWNHbHpJNHc?oc=5"
             },
             {
+                "title": "“我终于见到您了”，航空工程师“追星”首届航展试飞员 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-21",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CaF9WbENsRi1BYnRmTFVtc296dTllaHVMRFJRaG40RHdsS1FGX0Y3OGhVeHpxbTFUQWxkU1JqelNHQ3JGb0MzamJoNFVSOXBHU1E?oc=5"
+            },
+            {
                 "title": "对中国经济发展的信心从何而来（经济形势理性看） - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-20",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0MnQ0Z3lUMlRucGZqbVNzM2xhejJ6VlVGQUhCVjRtQXdiRm56eUp5NlZjQUp4dUEtWWQ5Nmo0V3ZXRGxTSHlDSk85aG9ZekxsdWc?oc=5"
-            },
-            {
-                "title": "火箭军某旅组建专业蓝军分队助推战斗力升级 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81elhEMFktSXpWVHNOTE5ZQmYyamxNYjdLT2VhQmdxM1liZHlyM19UMk1rZEJ2TFhCdS1UWjlJTWszN3NqcExKbTlPU0pnbzdtZ1E?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-21T03:52:23.974314+00:00"
+    "last_updated": "2026-12-21T14:09:37.669917+00:00"
 }
