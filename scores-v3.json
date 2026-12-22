@@ -12,37 +12,43 @@
     "news_sources": {
         "econ": [
             {
-                "title": "蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货",
+                "title": "IT早报 1221：特朗普说芯片不卖中国很荒唐；华为智选车总监辟谣尚界退出鸿蒙智行；充电宝新规过渡期合规仍可携带；比亚迪杨冬生预判 2028 年 L3 能上路...",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-20",
-                "url": "https://www.ithome.com/1/044/829.htm"
+                "url": "https://www.ithome.com/1/044/854.htm"
             },
             {
-                "title": "消息称 LG 电子正为 Meta 开发 Instagram 视频编码转码 ASIC 芯片",
+                "title": "每天缺水 5000 万升，印度塔那居民上街抗议亚马逊在家门口建大型数据中心",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-20",
-                "url": "https://www.ithome.com/1/044/828.htm"
+                "url": "https://www.ithome.com/1/044/847.htm"
             },
             {
-                "title": "中央定调国补2027继续，但RGB和SQD还是会把你绕晕",
-                "source": "NewsAPI / Smzdm.com",
-                "date": "2026-12-20",
-                "url": "https://post.smzdm.com/p/arzl8ek7/"
-            },
-            {
-                "title": "虚假“海外直邮”被曝光 宣称“日韩直邮”实际从青岛打包发货 定制“海外物流轨迹”",
+                "title": "美国参议院一致通过新一轮芯片出口管制法案",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-20",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591666.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1591710.htm"
             },
             {
-                "title": "特斯拉Cybertruck停产后二手均价涨21% 车主收到高价报价",
-                "source": "NewsAPI / Cnbeta.com.tw",
+                "title": "参议院通过新法案，限制向中国出口先进人工智能芯片",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-20",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591638.htm"
+                "url": "https://www.voachinese.com/a/senate-passes-bill-to-tighten-ai-chip-exports-to-china-20261220/8238124.html"
+            },
+            {
+                "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-20",
+                "url": "https://www.ithome.com/1/044/835.htm"
             }
         ],
         "mil": [
+            {
+                "title": "AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-20",
+                "url": "https://www.ithome.com/1/044/846.htm"
+            },
             {
                 "title": "订单转了四手，谁在分走网约车司机的钱？",
                 "source": "NewsAPI / Cnbeta.com.tw",
@@ -68,16 +74,10 @@
                 "url": "https://www.ithome.com/1/044/644.htm"
             },
             {
-                "title": "《自然》盘点AI五大发现：AI也会虚报战功 加串“乱码”答题更准",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-19",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591544.htm"
-            },
-            {
-                "title": "世界人工智能合作组织理事会全体会议在上海召开 - 中华人民共和国外交部",
+                "title": "2026年12月21日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LUGRrYUlCTUNNVjEwLWNvQU83NHlMMWY2aFBFWXhBMEd5SUZnTUU2aU1sTjVaMmlmeHp3X0RrdFlWNHdLZzFfa1o5ZDVhSmRjU28tLW0xcVdpNlgxMnJ5Vld2M3h3WXpCZjBOZHAtb1FEQQ?oc=5"
+                "date": "2026-12-21",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Hck5wLVpsVEdPWjhDUmVrcnZYSnhBckhfLXY5a2VDNDBoRFJNdXFobjJ4bWU2VTNhbFFBYmJMRlBjd0E2bFhQTlNvakJPRksxUlA2UTJDcFBGeC1HQ2dQV2pNb2tNSmYyOW9uQWxsQV9oWUczeXc?oc=5"
             },
             {
                 "title": "中华人民共和国和阿拉伯埃及共和国关于民事、商事和刑事司法协助的协定 - 中华人民共和国-条约数据库",
@@ -92,12 +92,6 @@
                 "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
-                "title": "应对“休息但没休好”情况，如何才能在休息时间真正为身心充电 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kMUtINkd2MF9MTVpvSkt2Ymdpc1pFNm9Yb3daVzFCWk1TTUpWbF8zdllZMGhQSHBTTDRVT3YwaWhkWVYyMGhIX21EeWNHbHpJNHc?oc=5"
-            },
-            {
                 "title": "“我终于见到您了”，航空工程师“追星”首届航展试飞员 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-21",
@@ -108,9 +102,27 @@
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-20",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0MnQ0Z3lUMlRucGZqbVNzM2xhejJ6VlVGQUhCVjRtQXdiRm56eUp5NlZjQUp4dUEtWWQ5Nmo0V3ZXRGxTSHlDSk85aG9ZekxsdWc?oc=5"
+            },
+            {
+                "title": "学习贯彻党的二十届五中全会精神｜丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-21",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yQWNHamhUMGhjcFh2U0F5UGVHa1E2aWZmaVZxdDBVZVlrc3RELW9Zb1dRSmxfR2dSYWlXNHY0TXdUWUlSakNxSDdSRGZ3VDJhekE?oc=5"
             }
         ],
         "pol": [
+            {
+                "title": "每天缺水 5000 万升，印度塔那居民上街抗议亚马逊在家门口建大型数据中心",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-20",
+                "url": "https://www.ithome.com/1/044/847.htm"
+            },
+            {
+                "title": "政治审查已经审到了灵感(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-20",
+                "url": "https://www.secretchina.com/news/gb/2026/12/21/1109116.html"
+            },
             {
                 "title": "印度航空指控员工、经销商“组团”盗卖飞机零部件，损失约 2,500 万卢比",
                 "source": "NewsAPI / Ithome.com",
@@ -130,22 +142,10 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1591684.htm"
             },
             {
-                "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-20",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591680.htm"
-            },
-            {
-                "title": "订单转了四手，谁在分走网约车司机的钱？",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-20",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1591678.htm"
-            },
-            {
-                "title": "世界人工智能合作组织理事会全体会议在上海召开 - 中华人民共和国外交部",
+                "title": "2026年12月21日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LUGRrYUlCTUNNVjEwLWNvQU83NHlMMWY2aFBFWXhBMEd5SUZnTUU2aU1sTjVaMmlmeHp3X0RrdFlWNHdLZzFfa1o5ZDVhSmRjU28tLW0xcVdpNlgxMnJ5Vld2M3h3WXpCZjBOZHAtb1FEQQ?oc=5"
+                "date": "2026-12-21",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Hck5wLVpsVEdPWjhDUmVrcnZYSnhBckhfLXY5a2VDNDBoRFJNdXFobjJ4bWU2VTNhbFFBYmJMRlBjd0E2bFhQTlNvakJPRksxUlA2UTJDcFBGeC1HQ2dQV2pNb2tNSmYyOW9uQWxsQV9oWUczeXc?oc=5"
             },
             {
                 "title": "中华人民共和国和阿拉伯埃及共和国关于民事、商事和刑事司法协助的协定 - 中华人民共和国-条约数据库",
@@ -160,12 +160,6 @@
                 "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
-                "title": "应对“休息但没休好”情况，如何才能在休息时间真正为身心充电 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-19",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kMUtINkd2MF9MTVpvSkt2Ymdpc1pFNm9Yb3daVzFCWk1TTUpWbF8zdllZMGhQSHBTTDRVT3YwaWhkWVYyMGhIX21EeWNHbHpJNHc?oc=5"
-            },
-            {
                 "title": "“我终于见到您了”，航空工程师“追星”首届航展试飞员 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-21",
@@ -176,9 +170,15 @@
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-20",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0MnQ0Z3lUMlRucGZqbVNzM2xhejJ6VlVGQUhCVjRtQXdiRm56eUp5NlZjQUp4dUEtWWQ5Nmo0V3ZXRGxTSHlDSk85aG9ZekxsdWc?oc=5"
+            },
+            {
+                "title": "学习贯彻党的二十届五中全会精神｜丰富形式、见行见效——天津、山西、海南、金融央企组织开展多种形式宣讲活动 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-21",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yQWNHamhUMGhjcFh2U0F5UGVHa1E2aWZmaVZxdDBVZVlrc3RELW9Zb1dRSmxfR2dSYWlXNHY0TXdUWUlSakNxSDdSRGZ3VDJhekE?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-21T14:09:37.669917+00:00"
+    "last_updated": "2026-12-22T00:00:26.775954+00:00"
 }
