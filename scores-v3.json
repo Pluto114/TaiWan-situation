@@ -12,37 +12,61 @@
     "news_sources": {
         "econ": [
             {
-                "title": "电脑还在涨 厂商仓库却越堆越满 三大PC品牌库存超6400亿",
-                "source": "NewsAPI / Cnbeta.com.tw",
+                "title": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-25",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592636.htm"
+                "url": "https://www.voachinese.com/a/trump-says-he-will-sign-si-chip-restrictions-as-china-threatens-retaliation-20261225/8240115.html"
             },
             {
-                "title": "教皇利奥十四世圣诞弥撒再谈AI风险：别让经济利益凌驾于人的尊严之上",
-                "source": "NewsAPI / Cnbeta.com.tw",
+                "title": "从助教到陪玩！揭中国“擦边经济”内幕(视频)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-25",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592632.htm"
+                "url": "https://www.secretchina.com/news/gb/2026/12/26/1109332.html"
             },
             {
-                "title": "欧洲车企越来越依赖中国零部件：进口电机数量增长至 24 倍，零跑欧宝合作车型计划 2028 年上市",
-                "source": "NewsAPI / Ithome.com",
+                "title": "美芯片“卡脖子” 中国拿什么反制(图)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-25",
-                "url": "https://www.ithome.com/1/047/725.htm"
+                "url": "https://www.secretchina.com/news/gb/2026/12/26/1109340.html"
             },
             {
-                "title": "特朗普改口称将签芯片法案 中国回应“必将坚决反制”",
-                "source": "NewsAPI / DW (English)",
+                "title": "洪都拉斯将派议员团访台，外交部证实完成对华经济协议评估",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-25",
-                "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%B9%E5%8F%A3%E7%A7%B0%E5%B0%86%E7%AD%BE%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E5%9B%9E%E5%BA%94%E5%BF%85%E5%B0%86%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6/a-80295500"
+                "url": "https://www.voachinese.com/a/honduras-s-foreign-ministry-confirms-completion-of-assessment-of-economic-agreement-reached-with-china-20251225/8240058.html"
             },
             {
-                "title": "美国加码对华汽车禁令，背后有何深层考量？",
-                "source": "NewsAPI / Huxiu.com",
+                "title": "收紧芯片出口同时，限购中国设备法案也在等待特朗普签署",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-25",
-                "url": "https://www.huxiu.com/article/4917036.html"
+                "url": "https://www.voachinese.com/a/little-noticed-chip-equip-act-sent-for-presidential-signature-to-ban-import-of-chinese-hardware-20261225/8240033.html"
             }
         ],
         "mil": [
+            {
+                "title": "美军网络战略重大调整 剑指中共扩大民企参与(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-25",
+                "url": "https://www.secretchina.com/news/gb/2026/12/25/1109336.html"
+            },
+            {
+                "title": "针对“台湾有事”？日本明年1月举行首次冲绳离岛居民实地撤离演练",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-25",
+                "url": "https://www.voachinese.com/a/japan-plans-first-major-okinawa-island-evacuation-drill-amid-taiwan-tensions-20261225/8239991.html"
+            },
+            {
+                "title": "AI安全机构年薪近69万美元仍难招人 大厂加码投入加剧人才争夺",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-25",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592644.htm"
+            },
+            {
+                "title": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-25",
+                "url": "https://www.ithome.com/1/047/735.htm"
+            },
             {
                 "title": "芬兰击落的不明飞行物“极有可能”是俄罗斯Kh-101巡航导弹",
                 "source": "NewsAPI / Cnbeta.com.tw",
@@ -50,63 +74,93 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1592626.htm"
             },
             {
-                "title": "美国加码对华汽车禁令，背后有何深层考量？",
-                "source": "NewsAPI / Huxiu.com",
-                "date": "2026-12-25",
-                "url": "https://www.huxiu.com/article/4917036.html"
+                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2024-05-16",
+                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
             },
             {
-                "title": "中国汽车产业迎来竞争规则重塑",
-                "source": "NewsAPI / Huxiu.com",
-                "date": "2026-12-25",
-                "url": "https://www.huxiu.com/article/4916998.html"
+                "title": "外交部政务服务平台 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2022-01-17",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBubHFHYXF4LW1GRlFfRy1RSXJManVRbW0tNS1aZzRFY1RtZHVGcWlrcmVTQndVNW5hVkN0bzh1eU85VmdVY05tcw?oc=5"
             },
             {
-                "title": "Astra越强，宇树科技估值越乐观",
-                "source": "NewsAPI / Huxiu.com",
+                "title": "澜湄合作“含新量”“含绿量”持续提升 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-25",
-                "url": "https://www.huxiu.com/article/4916965.html"
+                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWTFvdzNQRWRzazlLRFctSWlkN1BXZDhMU1hrb3NKa21BOExtWVRSX21QQjAwVjUtaUwxVUNMSE1aUnlpcloyTGtGdnN5R1AtSXhTVWdDdkhSdG5NVUxPekxCMFM5SnhqNnNyWF9HdXlVM3FlRjdkWXJHamZVSXowN1Jkdkl1RTdXQjY0?oc=5"
             },
             {
-                "title": "Transformer 核心贡献者 Lukasz Kaiser 离开 OpenAI，曾领导研发 o1",
-                "source": "NewsAPI / Ithome.com",
+                "title": "强军文化专刊·军史发现|解放军档案馆馆藏长征档案解读摘编 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-24",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11VGRuOHZyLVV0enAzRnEtcHZqMGppTjN2b1Vic2hodFBCX0Nwb3BFbUhxZUV6TzlqOGs1N2dDcHQ1RVAycHpZbGNVNE5pYUQ2a1E?oc=5"
+            },
+            {
+                "title": "从一组热词看我国经济发展动能 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-24",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Wk9yUFRVeFEyalJ5a0pkRE5ScVllRFc0Ukk4WmppNDJzOFhkelFzSV9lRU9xdXFoajZSUnRYRU5nNHlSR190Q1k5M3lMd0VMc1E?oc=5"
+            },
+            {
+                "title": "尽孝贵在知心 - 军网",
+                "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-25",
-                "url": "https://www.ithome.com/1/047/450.htm"
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PNTdOdzlMM2tjdFhuclNPUGIwakxqWW9tRGJyWnRHZHo5SG1tc00zR0I5TlJQLW55RzlnSWFYMGhsOHNtdXZUUDBTOWF5SnF1X2c?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "教皇利奥十四世圣诞弥撒再谈AI风险：别让经济利益凌驾于人的尊严之上",
-                "source": "NewsAPI / Cnbeta.com.tw",
+                "title": "特朗普表示将签署芯片出口管制法案，中国发出报复威胁",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-25",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592632.htm"
+                "url": "https://www.voachinese.com/a/trump-says-he-will-sign-si-chip-restrictions-as-china-threatens-retaliation-20261225/8240115.html"
             },
             {
-                "title": "亚马逊正洽谈接入Meta与OpenAI的AI智能代理",
-                "source": "NewsAPI / Cnbeta.com.tw",
+                "title": "洪都拉斯将派议员团访台，外交部证实完成对华经济协议评估",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-25",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592628.htm"
+                "url": "https://www.voachinese.com/a/honduras-s-foreign-ministry-confirms-completion-of-assessment-of-economic-agreement-reached-with-china-20251225/8240058.html"
             },
             {
-                "title": "科学家研发自供电纱布：无需电池也能促进伤口愈合，小鼠伤口再上皮化时间由 14 天缩短至 8 天",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-25",
-                "url": "https://www.ithome.com/1/047/728.htm"
-            },
-            {
-                "title": "BBA还没等来电车爆款",
+                "title": "终于把奔驰宝马们熬便宜了",
                 "source": "NewsAPI / Huxiu.com",
                 "date": "2026-12-25",
-                "url": "https://www.huxiu.com/article/4917060.html"
+                "url": "https://www.huxiu.com/article/4917128.html"
             },
             {
-                "title": "特朗普改口称将签芯片法案 中国回应“必将坚决反制”",
-                "source": "NewsAPI / DW (English)",
+                "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
+                "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-25",
-                "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%B9%E5%8F%A3%E7%A7%B0%E5%B0%86%E7%AD%BE%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E5%9B%9E%E5%BA%94%E5%BF%85%E5%B0%86%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6/a-80295500"
+                "url": "https://www.ithome.com/1/047/762.htm"
+            },
+            {
+                "title": "闪存先跌、内存仍紧：2027年存储芯片价格怎么走？",
+                "source": "NewsAPI / Huxiu.com",
+                "date": "2026-12-25",
+                "url": "https://www.huxiu.com/article/4917112.html"
+            },
+            {
+                "title": "强军文化专刊·军史发现|解放军档案馆馆藏长征档案解读摘编 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-24",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11VGRuOHZyLVV0enAzRnEtcHZqMGppTjN2b1Vic2hodFBCX0Nwb3BFbUhxZUV6TzlqOGs1N2dDcHQ1RVAycHpZbGNVNE5pYUQ2a1E?oc=5"
+            },
+            {
+                "title": "从一组热词看我国经济发展动能 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-24",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Wk9yUFRVeFEyalJ5a0pkRE5ScVllRFc0Ukk4WmppNDJzOFhkelFzSV9lRU9xdXFoajZSUnRYRU5nNHlSR190Q1k5M3lMd0VMc1E?oc=5"
+            },
+            {
+                "title": "尽孝贵在知心 - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-25",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PNTdOdzlMM2tjdFhuclNPUGIwakxqWW9tRGJyWnRHZHo5SG1tc00zR0I5TlJQLW55RzlnSWFYMGhsOHNtdXZUUDBTOWF5SnF1X2c?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-26T12:23:54.845161+00:00"
+    "last_updated": "2026-12-26T21:21:09.687522+00:00"
 }
