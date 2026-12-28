@@ -12,37 +12,49 @@
     "news_sources": {
         "econ": [
             {
-                "title": "361万亿遇上2027化债大限 中国经济会决堤吗？(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-26",
-                "url": "https://www.secretchina.com/news/gb/2026/12/27/1109312.html"
+                "title": "AI时代最残酷的淘汰，可能从你提出的问题开始",
+                "source": "NewsAPI / Huxiu.com",
+                "date": "2026-12-27",
+                "url": "https://www.huxiu.com/article/4917328.html"
             },
             {
-                "title": "年终报道：从管制芯片出口到限制超级智能技术获取，美国会如何重塑美中科技竞争格局？",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-26",
-                "url": "https://www.voachinese.com/a/year-ender-beyond-chip-export-controls-how-congress-seeks-to-reshape-us-china-si-competition-20261225/8240074.html"
-            },
-            {
-                "title": "借人气请教下美国全面禁芯片，以后我们会咋样？",
-                "source": "NewsAPI / Newsmth.net",
-                "date": "2026-12-26",
-                "url": "https://www.newsmth.net/nForum/article/FamilyLife/1767825746"
-            },
-            {
-                "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
+                "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-26",
-                "url": "https://www.ithome.com/1/047/982.htm"
+                "date": "2026-12-27",
+                "url": "https://www.ithome.com/1/048/036.htm"
             },
             {
-                "title": "威刚董事长：美国芯片管制或反噬自身 中国受影响有限",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-26",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592724.htm"
+                "title": "曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-27",
+                "url": "https://www.ithome.com/1/048/016.htm"
+            },
+            {
+                "title": "国补最后5天：OPPO哪台吃满500，哪台一分补不到",
+                "source": "NewsAPI / Smzdm.com",
+                "date": "2026-12-27",
+                "url": "https://post.smzdm.com/p/aommkmk7/"
+            },
+            {
+                "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-27",
+                "url": "https://www.ithome.com/1/048/007.htm"
             }
         ],
         "mil": [
+            {
+                "title": "AI时代最残酷的淘汰，可能从你提出的问题开始",
+                "source": "NewsAPI / Huxiu.com",
+                "date": "2026-12-27",
+                "url": "https://www.huxiu.com/article/4917328.html"
+            },
+            {
+                "title": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-26",
+                "url": "https://www.ithome.com/1/048/001.htm"
+            },
             {
                 "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
                 "source": "NewsAPI / Ithome.com",
@@ -62,28 +74,10 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1592688.htm"
             },
             {
-                "title": "英机构改进 AI 模型提升天气预报精细度，预报误差降低约 13%",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-26",
-                "url": "https://www.ithome.com/1/047/897.htm"
-            },
-            {
-                "title": "MUJI 上海全新世界旗舰店的围挡正式亮相，“待你双手成全”要告诉我们什么",
-                "source": "NewsAPI / Toodaylab.com",
-                "date": "2026-12-26",
-                "url": "https://www.toodaylab.com/84314"
-            },
-            {
                 "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2024-05-16",
                 "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
-            },
-            {
-                "title": "驻里昂总领事于江会见贝尔维尔市市长 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-27",
-                "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJIZTVIVlViRlpweGhENHZ6N1BKeF9JS0xoXy1lRHd6WkREUjc5NFpSTm12V0tQRlRYc3B3M2lEZ2hwdklRSGhKQ0VNajlBbnJ0cHNGQTVENUR4SmlsVU1RMUgtbTFIeTVBQnp1aFZjdlNVaHpKMmtUT1A5VG9mSi1qeFVGdWY0MTlySTdXTUo4R3FLd2NTNDZQOGxTOTJMbWlzNm5Ob29TUVE5dUVzQ09BdkMtRFdNSmc?oc=5"
             },
             {
                 "title": "相关新闻 - 中华人民共和国外交部",
@@ -92,16 +86,22 @@
                 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkV6aWNrbWlQSVk3UjlWYkxZd2xrbnFvdXlLbnUyNkk0YzZabnhJV2ZUTEZaejg2dUJnXzdtSmNoMkV4VlNrOXFHblhqRm5Td08zYWpSS3JMLUdhdExvdWZ1UUs1dzQ2R2J0ZUtIR2d3VjQtUTFyXzhzQmhNbmtVUmQ4NlVQT0VuOV9sZkxqVEtWZVY3eDFCaG40T282NWVrdEE?oc=5"
             },
             {
+                "title": "驻外报道 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-27",
+                "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZS1VVWtRMzZkekdiaWxhWVdHNHJjNzQ2dlFRei02bVN2a0dVdDVSLUxhcWp6NVlxenlBZzhNT3Frb2ltUXBYYUl5LVpOVEtmdXZyMFI5QjJRc2F1VlJ2ME5VdmVLaW9UVXRfSmc5dGhPRkNHQVdHdVQ2QU5mNUFXS2NXMGk4OFU1b0FXYkR3anhGN1JQdUVlem9iUQ?oc=5"
+            },
+            {
                 "title": "海军某支队组织舰艇编队开展多科目、高强度远海训练 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-26",
                 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtTzRRSHMxMjI4aG44eU1OR2U3MzF4Q3NuQzdhM1hYUVVFUFdMZ1BvUk1hQ0dJa2NpNE1xVXdwaDRQMGJnaC1DWGtkWDd0RWtpXzlXb3JtenJvZXRrSk90Wg?oc=5"
             },
             {
-                "title": "尽孝贵在知心 - 军网",
+                "title": "把加强党性修养作为终身课题 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-25",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PNTdOdzlMM2tjdFhuclNPUGIwakxqWW9tRGJyWnRHZHo5SG1tc00zR0I5TlJQLW55RzlnSWFYMGhsOHNtdXZUUDBTOWF5SnF1X2c?oc=5"
+                "date": "2026-12-27",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uNUFDSGNOTEVJMExPOE5nTTJwdkVyS1ptMmRkYmF6Mi05Mnd0TnZHZ3haLWFjNG1MSHhKZTNSTnB2dFI3Y1pyZEJncDdzM3R2X2c?oc=5"
             },
             {
                 "title": "强军论坛丨呵护官兵参与监督的心气 - 军网",
@@ -111,6 +111,24 @@
             }
         ],
         "pol": [
+            {
+                "title": "AI时代最残酷的淘汰，可能从你提出的问题开始",
+                "source": "NewsAPI / Huxiu.com",
+                "date": "2026-12-27",
+                "url": "https://www.huxiu.com/article/4917328.html"
+            },
+            {
+                "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-27",
+                "url": "https://www.ithome.com/1/048/036.htm"
+            },
+            {
+                "title": "国补最后5天：OPPO哪台吃满500，哪台一分补不到",
+                "source": "NewsAPI / Smzdm.com",
+                "date": "2026-12-27",
+                "url": "https://post.smzdm.com/p/aommkmk7/"
+            },
             {
                 "title": "旨在终结中共运动 致习近平公开信热潮势不可挡(图)",
                 "source": "NewsAPI / Secretchina.com",
@@ -124,34 +142,10 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1592704.htm"
             },
             {
-                "title": "大众汽车在华角色反转：曾输出技术，如今向中国取经",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-26",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592702.htm"
-            },
-            {
-                "title": "韩国海关疑遭AI黑客入侵 86万旅客信息或外泄",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-26",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592700.htm"
-            },
-            {
-                "title": "OpenAI要办学校了 年薪270万招六边形校长",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-26",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592694.htm"
-            },
-            {
                 "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2024-05-16",
                 "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
-            },
-            {
-                "title": "驻里昂总领事于江会见贝尔维尔市市长 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-27",
-                "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzJIZTVIVlViRlpweGhENHZ6N1BKeF9JS0xoXy1lRHd6WkREUjc5NFpSTm12V0tQRlRYc3B3M2lEZ2hwdklRSGhKQ0VNajlBbnJ0cHNGQTVENUR4SmlsVU1RMUgtbTFIeTVBQnp1aFZjdlNVaHpKMmtUT1A5VG9mSi1qeFVGdWY0MTlySTdXTUo4R3FLd2NTNDZQOGxTOTJMbWlzNm5Ob29TUVE5dUVzQ09BdkMtRFdNSmc?oc=5"
             },
             {
                 "title": "相关新闻 - 中华人民共和国外交部",
@@ -160,16 +154,22 @@
                 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkV6aWNrbWlQSVk3UjlWYkxZd2xrbnFvdXlLbnUyNkk0YzZabnhJV2ZUTEZaejg2dUJnXzdtSmNoMkV4VlNrOXFHblhqRm5Td08zYWpSS3JMLUdhdExvdWZ1UUs1dzQ2R2J0ZUtIR2d3VjQtUTFyXzhzQmhNbmtVUmQ4NlVQT0VuOV9sZkxqVEtWZVY3eDFCaG40T282NWVrdEE?oc=5"
             },
             {
+                "title": "驻外报道 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-27",
+                "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZS1VVWtRMzZkekdiaWxhWVdHNHJjNzQ2dlFRei02bVN2a0dVdDVSLUxhcWp6NVlxenlBZzhNT3Frb2ltUXBYYUl5LVpOVEtmdXZyMFI5QjJRc2F1VlJ2ME5VdmVLaW9UVXRfSmc5dGhPRkNHQVdHdVQ2QU5mNUFXS2NXMGk4OFU1b0FXYkR3anhGN1JQdUVlem9iUQ?oc=5"
+            },
+            {
                 "title": "海军某支队组织舰艇编队开展多科目、高强度远海训练 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-26",
                 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtTzRRSHMxMjI4aG44eU1OR2U3MzF4Q3NuQzdhM1hYUVVFUFdMZ1BvUk1hQ0dJa2NpNE1xVXdwaDRQMGJnaC1DWGtkWDd0RWtpXzlXb3JtenJvZXRrSk90Wg?oc=5"
             },
             {
-                "title": "尽孝贵在知心 - 军网",
+                "title": "把加强党性修养作为终身课题 - 军网",
                 "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-25",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PNTdOdzlMM2tjdFhuclNPUGIwakxqWW9tRGJyWnRHZHo5SG1tc00zR0I5TlJQLW55RzlnSWFYMGhsOHNtdXZUUDBTOWF5SnF1X2c?oc=5"
+                "date": "2026-12-27",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uNUFDSGNOTEVJMExPOE5nTTJwdkVyS1ptMmRkYmF6Mi05Mnd0TnZHZ3haLWFjNG1MSHhKZTNSTnB2dFI3Y1pyZEJncDdzM3R2X2c?oc=5"
             },
             {
                 "title": "强军论坛丨呵护官兵参与监督的心气 - 军网",
@@ -180,5 +180,5 @@
         ],
         "local": []
     },
-    "last_updated": "2026-12-27T21:51:49.136211+00:00"
+    "last_updated": "2026-12-28T04:40:12.163915+00:00"
 }
