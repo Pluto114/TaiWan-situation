@@ -12,66 +12,66 @@
     "news_sources": {
         "econ": [
             {
-                "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
-                "source": "NewsAPI / Ithome.com",
+                "title": "VOA今日焦点 (2026年12月28日) 特朗普总统：对古巴打击行动“全面成功”",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-28",
-                "url": "https://www.ithome.com/1/048/782.htm"
+                "url": "https://www.voachinese.com/a/8235157.html"
             },
             {
-                "title": "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
-                "source": "NewsAPI / Ithome.com",
+                "title": "中国光伏设备助力古巴能源转型 北京被指借古巴监听美国",
+                "source": "NewsAPI / Voachinese.com",
                 "date": "2026-12-28",
-                "url": "https://www.ithome.com/1/048/778.htm"
+                "url": "https://www.voachinese.com/a/reviewing-china-cuba-relationship-20261228/8240883.html"
             },
             {
-                "title": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品",
-                "source": "NewsAPI / Ithome.com",
+                "title": "德国联邦机构：德国稀土供应仍高度依赖中国",
+                "source": "NewsAPI / DW (English)",
                 "date": "2026-12-28",
-                "url": "https://www.ithome.com/1/048/777.htm"
+                "url": "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E6%9C%BA%E6%9E%84%E5%BE%B7%E5%9B%BD%E7%A8%80%E5%9C%9F%E4%BE%9B%E5%BA%94%E4%BB%8D%E9%AB%98%E5%BA%A6%E4%BE%9D%E8%B5%96%E4%B8%AD%E5%9B%BD/a-80308565"
             },
             {
-                "title": "RTX 3070 Ti具体分货情况 三大厂商各分到4万颗芯片",
+                "title": "德语媒体：光靠关税挡不住中国竞争",
+                "source": "NewsAPI / DW (English)",
+                "date": "2026-12-28",
+                "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%85%89%E9%9D%A0%E5%85%B3%E7%A8%8E%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%AD%E5%9B%BD%E7%AB%9E%E4%BA%89/a-80308050"
+            },
+            {
+                "title": "长鑫存储被移出美国防部“中国军事企业”清单",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-28",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592958.htm"
-            },
-            {
-                "title": "全新丰田卡罗拉成关键一战 日系供应商不敌中国方案或遭淘汰局",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-28",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592950.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592962.htm"
             }
         ],
         "mil": [
+            {
+                "title": "中国光伏设备助力古巴能源转型 北京被指借古巴监听美国",
+                "source": "NewsAPI / Voachinese.com",
+                "date": "2026-12-28",
+                "url": "https://www.voachinese.com/a/reviewing-china-cuba-relationship-20261228/8240883.html"
+            },
+            {
+                "title": "美国袭击古巴后关闭其领空 暂停商业航班通行",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592964.htm"
+            },
+            {
+                "title": "长鑫存储被移出美国防部“中国军事企业”清单",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592962.htm"
+            },
+            {
+                "title": "美国发动袭击后 FAA禁止美国商业航班进入古巴空域",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592960.htm"
+            },
             {
                 "title": "AI发展潜力有多大？对人类威胁有多大？会失控么？(视频)",
                 "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-28",
                 "url": "https://www.secretchina.com/news/gb/2026/12/28/1109445.html"
-            },
-            {
-                "title": "拓竹回应员工涉大疆竞业纠纷：涉大疆竞业案员工将起诉 公司提供法律援助并承担费用",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-28",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592942.htm"
-            },
-            {
-                "title": "买最便宜的特斯拉跑滴滴，每月还得交2000块",
-                "source": "NewsAPI / Huxiu.com",
-                "date": "2026-12-28",
-                "url": "https://www.huxiu.com/article/4917702.html"
-            },
-            {
-                "title": "“duanju”在海外越火，赚钱的难度就越大",
-                "source": "NewsAPI / Huxiu.com",
-                "date": "2026-12-28",
-                "url": "https://www.huxiu.com/article/4917692.html"
-            },
-            {
-                "title": "日流水涨到 1100 元的上海网约车司机：“不奢求能一直维持下去”",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-28",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592928.htm"
             },
             {
                 "title": "2026年12月28日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -86,10 +86,10 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvNkl4Yk9hWE9TMDgzYXNkMHhKU3JsVTktaG9aMlhSb1d5anQwQzhvT2h3T19VY09wQWo4RGVLRWJtY1ZwY1hBOUxUaG9MYkROano3T1NkS3pKaW03WkdSbk0wQ2VNZDY5SHJjQi1GWnl0OXliOEE?oc=5"
             },
             {
-                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "title": "2026年12月29日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2024-05-16",
-                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
+                "date": "2026-12-29",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YeUhrZDN0WVotUkRYOWl6VzNQeWl4dTRVZzBwQjBwWWdPMG83NGdDOERncUpmZDNDbHRJSEZIalEtaG91YVNvSk44eWNCbDFuOGMzeTZJalNqaDl1ajE1M29uM0VKZVkzdWxwbS1aZlFiaTdFanc?oc=5"
             },
             {
                 "title": "再见战友海军老班长的三把刀- 八一视频 - 八一视频",
@@ -112,6 +112,18 @@
         ],
         "pol": [
             {
+                "title": "曹长青：美国该不该轰炸古巴？(图)",
+                "source": "NewsAPI / Secretchina.com",
+                "date": "2026-12-28",
+                "url": "https://www.secretchina.com/news/gb/2026/12/29/1109455.html"
+            },
+            {
+                "title": "2026年互联网最危险人物：奥特曼达里奥上榜，还有“你”",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592970.htm"
+            },
+            {
                 "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-28",
@@ -130,18 +142,6 @@
                 "url": "https://www.cnbeta.com.tw/articles/tech/1592952.htm"
             },
             {
-                "title": "买最便宜的特斯拉跑滴滴，每月还得交2000块",
-                "source": "NewsAPI / Huxiu.com",
-                "date": "2026-12-28",
-                "url": "https://www.huxiu.com/article/4917702.html"
-            },
-            {
-                "title": "“duanju”在海外越火，赚钱的难度就越大",
-                "source": "NewsAPI / Huxiu.com",
-                "date": "2026-12-28",
-                "url": "https://www.huxiu.com/article/4917692.html"
-            },
-            {
                 "title": "2026年12月28日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-28",
@@ -154,10 +154,10 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvNkl4Yk9hWE9TMDgzYXNkMHhKU3JsVTktaG9aMlhSb1d5anQwQzhvT2h3T19VY09wQWo4RGVLRWJtY1ZwY1hBOUxUaG9MYkROano3T1NkS3pKaW03WkdSbk0wQ2VNZDY5SHJjQi1GWnl0OXliOEE?oc=5"
             },
             {
-                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "title": "2026年12月29日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2024-05-16",
-                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
+                "date": "2026-12-29",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YeUhrZDN0WVotUkRYOWl6VzNQeWl4dTRVZzBwQjBwWWdPMG83NGdDOERncUpmZDNDbHRJSEZIalEtaG91YVNvSk44eWNCbDFuOGMzeTZJalNqaDl1ajE1M29uM0VKZVkzdWxwbS1aZlFiaTdFanc?oc=5"
             },
             {
                 "title": "再见战友海军老班长的三把刀- 八一视频 - 八一视频",
@@ -180,5 +180,5 @@
         ],
         "local": []
     },
-    "last_updated": "2026-12-29T14:29:52.983941+00:00"
+    "last_updated": "2026-12-29T23:02:29.258934+00:00"
 }
