@@ -12,72 +12,66 @@
     "news_sources": {
         "econ": [
             {
-                "title": "一位因抑郁离职的基层银行理财经理的来信",
-                "source": "NewsAPI / Huxiu.com",
+                "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
+                "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-28",
-                "url": "https://www.huxiu.com/article/4917473.html"
+                "url": "https://www.ithome.com/1/048/782.htm"
             },
             {
-                "title": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+                "title": "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-27",
-                "url": "https://www.ithome.com/1/048/280.htm"
+                "date": "2026-12-28",
+                "url": "https://www.ithome.com/1/048/778.htm"
             },
             {
-                "title": "IT早报 1228：华为何刚透露鸿蒙 HarmonyOS 出海已在布局；比亚迪发布天神之眼 C 城市领航（视觉版）；华为鸿蒙 PC 开放侧载...",
+                "title": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品",
                 "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-27",
-                "url": "https://www.ithome.com/1/048/275.htm"
+                "date": "2026-12-28",
+                "url": "https://www.ithome.com/1/048/777.htm"
             },
             {
-                "title": "巴西人会买第二辆中国车吗？",
-                "source": "NewsAPI / Huxiu.com",
-                "date": "2026-12-27",
-                "url": "https://www.huxiu.com/article/4917472.html"
+                "title": "RTX 3070 Ti具体分货情况 三大厂商各分到4万颗芯片",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592958.htm"
             },
             {
-                "title": "一盒益生菌，两把尺：量爆款的，量不出菌株",
-                "source": "NewsAPI / Huxiu.com",
-                "date": "2026-12-27",
-                "url": "https://www.huxiu.com/article/4917466.html"
+                "title": "全新丰田卡罗拉成关键一战 日系供应商不敌中国方案或遭淘汰局",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592950.htm"
             }
         ],
         "mil": [
             {
-                "title": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
-                "source": "NewsAPI / Ithome.com",
+                "title": "AI发展潜力有多大？对人类威胁有多大？会失控么？(视频)",
+                "source": "NewsAPI / Secretchina.com",
                 "date": "2026-12-28",
-                "url": "https://www.ithome.com/1/048/292.htm"
+                "url": "https://www.secretchina.com/news/gb/2026/12/28/1109445.html"
             },
             {
-                "title": "一位因抑郁离职的基层银行理财经理的来信",
+                "title": "拓竹回应员工涉大疆竞业纠纷：涉大疆竞业案员工将起诉 公司提供法律援助并承担费用",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592942.htm"
+            },
+            {
+                "title": "买最便宜的特斯拉跑滴滴，每月还得交2000块",
                 "source": "NewsAPI / Huxiu.com",
                 "date": "2026-12-28",
-                "url": "https://www.huxiu.com/article/4917473.html"
+                "url": "https://www.huxiu.com/article/4917702.html"
             },
             {
-                "title": "为什么习近平越来越需要老人(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-27",
-                "url": "https://www.secretchina.com/news/gb/2026/12/28/1109415.html"
-            },
-            {
-                "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-27",
-                "url": "https://www.ithome.com/1/048/271.htm"
-            },
-            {
-                "title": "​黄仁勋：NVIDIA将成为“前沿AI模型公司”",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-27",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1592814.htm"
-            },
-            {
-                "title": "外交部发言人就美国对古巴发动打击答记者问_中华人民共和国外交部 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
+                "title": "“duanju”在海外越火，赚钱的难度就越大",
+                "source": "NewsAPI / Huxiu.com",
                 "date": "2026-12-28",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvNkl4Yk9hWE9TMDgzYXNkMHhKU3JsVTktaG9aMlhSb1d5anQwQzhvT2h3T19VY09wQWo4RGVLRWJtY1ZwY1hBOUxUaG9MYkROano3T1NkS3pKaW03WkdSbk0wQ2VNZDY5SHJjQi1GWnl0OXliOEE?oc=5"
+                "url": "https://www.huxiu.com/article/4917692.html"
+            },
+            {
+                "title": "日流水涨到 1100 元的上海网约车司机：“不奢求能一直维持下去”",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592928.htm"
             },
             {
                 "title": "2026年12月28日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -86,10 +80,22 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhV2RZWUVHb3R1WWtDV0lUYWJKcFRkSXlhbmNEb1g2WWtaUU96YjNGV2tlZV9sc3NGaWFZT2xvSXBGTWdCNFd6cDR6UkFzMWxWcGhSR0R3dHAxREJsWndZUWVveS1uNnUtTk96WXdybmZTQl9qQmc?oc=5"
             },
             {
-                "title": "毛宁：遏制打压阻挡不了中国发展 - 中华人民共和国外交部",
+                "title": "外交部发言人就美国对古巴发动打击答记者问_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-28",
-                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTFrVlNBa0FYNWlNazBnS3k5a0k2M0hvLWxCbjdNZFRTa040X2JZaEwwbGR1QVl2bHNHbjl5MDhYMzMwSTNOUVdVSlByYTQ4OHJwOWwzSVFXeGdiWTlaeDVVdlVDMm1DOExOWTU0RFNTSDQyaHlpNUFkaFVHNmNxMkYzeHA4OTVxU0VUeUJ1cm0?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvNkl4Yk9hWE9TMDgzYXNkMHhKU3JsVTktaG9aMlhSb1d5anQwQzhvT2h3T19VY09wQWo4RGVLRWJtY1ZwY1hBOUxUaG9MYkROano3T1NkS3pKaW03WkdSbk0wQ2VNZDY5SHJjQi1GWnl0OXliOEE?oc=5"
+            },
+            {
+                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2024-05-16",
+                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
+            },
+            {
+                "title": "再见战友海军老班长的三把刀- 八一视频 - 八一视频",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-28",
+                "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HeHhTTzIxaWdWNUhPRmc3WHVvMkI3U0tSWnRCazRvY2d2dWpIX0dxZWU0ZHNNdGYtWGRHazdEUi1GMnN1anZFNVlDSzlJaFQy?oc=5"
             },
             {
                 "title": "军营观察丨这个连队有对“双子星” - 军网",
@@ -102,50 +108,38 @@
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-28",
                 "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1R3VTVWFTclVxTnVLODVKOTdCV2k5eWxnVUhNelNoc2t0R040eDFPZFJpM3Y3T0x5OVhCVjRkbnl1S1A0ZTRuQS1R?oc=5"
-            },
-            {
-                "title": "把加强党性修养作为终身课题 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-27",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uNUFDSGNOTEVJMExPOE5nTTJwdkVyS1ptMmRkYmF6Mi05Mnd0TnZHZ3haLWFjNG1MSHhKZTNSTnB2dFI3Y1pyZEJncDdzM3R2X2c?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "首个年销量破 100 万新势力：零跑汽车官宣提前达成百万年销目标，单价 10 万以上产品占比超 7 成",
+                "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-28",
-                "url": "https://www.ithome.com/1/048/298.htm"
+                "url": "https://www.ithome.com/1/048/782.htm"
             },
             {
-                "title": "一位因抑郁离职的基层银行理财经理的来信",
+                "title": "Aptera 三轮太阳能电动车实测：树荫下发电功率直接腰斩",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-28",
+                "url": "https://www.ithome.com/1/048/774.htm"
+            },
+            {
+                "title": "前白宫AI主管炮轰Anthropic：最危险的AI公司 建议政府出手监管",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-28",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1592952.htm"
+            },
+            {
+                "title": "买最便宜的特斯拉跑滴滴，每月还得交2000块",
                 "source": "NewsAPI / Huxiu.com",
                 "date": "2026-12-28",
-                "url": "https://www.huxiu.com/article/4917473.html"
+                "url": "https://www.huxiu.com/article/4917702.html"
             },
             {
-                "title": "为什么习近平越来越需要老人(图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-27",
-                "url": "https://www.secretchina.com/news/gb/2026/12/28/1109415.html"
-            },
-            {
-                "title": "阅看有严重政治问题的书籍大揭秘 自由的窄廊会飞翔(组图)",
-                "source": "NewsAPI / Secretchina.com",
-                "date": "2026-12-27",
-                "url": "https://www.secretchina.com/news/gb/2026/12/28/1109414.html"
-            },
-            {
-                "title": "IT早报 1228：华为何刚透露鸿蒙 HarmonyOS 出海已在布局；比亚迪发布天神之眼 C 城市领航（视觉版）；华为鸿蒙 PC 开放侧载...",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-27",
-                "url": "https://www.ithome.com/1/048/275.htm"
-            },
-            {
-                "title": "外交部发言人就美国对古巴发动打击答记者问_中华人民共和国外交部 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
+                "title": "“duanju”在海外越火，赚钱的难度就越大",
+                "source": "NewsAPI / Huxiu.com",
                 "date": "2026-12-28",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvNkl4Yk9hWE9TMDgzYXNkMHhKU3JsVTktaG9aMlhSb1d5anQwQzhvT2h3T19VY09wQWo4RGVLRWJtY1ZwY1hBOUxUaG9MYkROano3T1NkS3pKaW03WkdSbk0wQ2VNZDY5SHJjQi1GWnl0OXliOEE?oc=5"
+                "url": "https://www.huxiu.com/article/4917692.html"
             },
             {
                 "title": "2026年12月28日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -154,10 +148,22 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhV2RZWUVHb3R1WWtDV0lUYWJKcFRkSXlhbmNEb1g2WWtaUU96YjNGV2tlZV9sc3NGaWFZT2xvSXBGTWdCNFd6cDR6UkFzMWxWcGhSR0R3dHAxREJsWndZUWVveS1uNnUtTk96WXdybmZTQl9qQmc?oc=5"
             },
             {
-                "title": "毛宁：遏制打压阻挡不了中国发展 - 中华人民共和国外交部",
+                "title": "外交部发言人就美国对古巴发动打击答记者问_中华人民共和国外交部 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
                 "date": "2026-12-28",
-                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTFrVlNBa0FYNWlNazBnS3k5a0k2M0hvLWxCbjdNZFRTa040X2JZaEwwbGR1QVl2bHNHbjl5MDhYMzMwSTNOUVdVSlByYTQ4OHJwOWwzSVFXeGdiWTlaeDVVdlVDMm1DOExOWTU0RFNTSDQyaHlpNUFkaFVHNmNxMkYzeHA4OTVxU0VUeUJ1cm0?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvNkl4Yk9hWE9TMDgzYXNkMHhKU3JsVTktaG9aMlhSb1d5anQwQzhvT2h3T19VY09wQWo4RGVLRWJtY1ZwY1hBOUxUaG9MYkROano3T1NkS3pKaW03WkdSbk0wQ2VNZDY5SHJjQi1GWnl0OXliOEE?oc=5"
+            },
+            {
+                "title": "金砖国家领导人第十四次会晤北京宣言 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2024-05-16",
+                "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VODBpZ0EzbjAxenJYSFdNTTFuVi1tQlJGVkZ4NGNablYyU09Zd0pJMVlDZXFUWnZVNjRLdnU1MmxxZlk?oc=5"
+            },
+            {
+                "title": "再见战友海军老班长的三把刀- 八一视频 - 八一视频",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-28",
+                "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HeHhTTzIxaWdWNUhPRmc3WHVvMkI3U0tSWnRCazRvY2d2dWpIX0dxZWU0ZHNNdGYtWGRHazdEUi1GMnN1anZFNVlDSzlJaFQy?oc=5"
             },
             {
                 "title": "军营观察丨这个连队有对“双子星” - 军网",
@@ -170,15 +176,9 @@
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-28",
                 "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1R3VTVWFTclVxTnVLODVKOTdCV2k5eWxnVUhNelNoc2t0R040eDFPZFJpM3Y3T0x5OVhCVjRkbnl1S1A0ZTRuQS1R?oc=5"
-            },
-            {
-                "title": "把加强党性修养作为终身课题 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-27",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uNUFDSGNOTEVJMExPOE5nTTJwdkVyS1ptMmRkYmF6Mi05Mnd0TnZHZ3haLWFjNG1MSHhKZTNSTnB2dFI3Y1pyZEJncDdzM3R2X2c?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-29T01:28:07.158835+00:00"
+    "last_updated": "2026-12-29T14:29:52.983941+00:00"
 }
