@@ -12,78 +12,72 @@
     "news_sources": {
         "econ": [
             {
-                "title": "联邦法官认为特朗普媒体“实时获取总统推文”服务很可能违宪",
+                "title": "微软AI负责人苏莱曼发布2027年预测：智能爆发、自我维持型AI智能体与劳动税改革",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-30",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1593220.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1593356.htm"
             },
             {
-                "title": "美军打击古巴 墨西哥湾能源航运通道安全引发关注",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-30",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1593216.htm"
-            },
-            {
-                "title": "Meta首席AI官汪滔遭曝私下录音：称人类“愚蠢” AI将更擅长创业",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-30",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1593214.htm"
-            },
-            {
-                "title": "东京秋叶原店家称2026年CPU销量约七成为AMD锐龙",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-30",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1593210.htm"
-            },
-            {
-                "title": "总台发布 2026 年度国内、国际十大科技新闻：我国可回收火箭历史性突破、邓煜王虹获菲尔兹奖等入选",
+                "title": "苹果转向自研基带 + 安卓市场疲软，分析师预测高通 2026 年手机芯片业务双重承压",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-30",
-                "url": "https://www.ithome.com/1/049/657.htm"
+                "url": "https://www.ithome.com/1/050/030.htm"
+            },
+            {
+                "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-30",
+                "url": "https://www.ithome.com/1/050/027.htm"
+            },
+            {
+                "title": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-30",
+                "url": "https://www.ithome.com/1/050/025.htm"
+            },
+            {
+                "title": "四季度晶圆代工增量近九成归台积电所有 2026年营收预计达1760亿美元",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-30",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1593350.htm"
             }
         ],
         "mil": [
             {
+                "title": "投降还是重生，2027 年具身行业要回答的 7 个问题",
+                "source": "NewsAPI / Geekpark.net",
+                "date": "2026-12-30",
+                "url": "http://www.geekpark.net/news/376172"
+            },
+            {
+                "title": "中国国台办指责台湾迎合美国芯片出口管制法案“背弃自身利益”",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-30",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1593326.htm"
+            },
+            {
+                "title": "4000点狂飙、9000点见顶、5000点收官：韩国股市走过历史性的一年",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-30",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1593322.htm"
+            },
+            {
+                "title": "马斯克为何限制乌克兰星链？美媒：俄罗斯威胁打击SpaceX卫星",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-30",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1593256.htm"
+            },
+            {
                 "title": "美军打击古巴 墨西哥湾能源航运通道安全引发关注",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-30",
                 "url": "https://www.cnbeta.com.tw/articles/tech/1593216.htm"
             },
             {
-                "title": "Meta首席AI官汪滔遭曝私下录音：称人类“愚蠢” AI将更擅长创业",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-30",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1593214.htm"
-            },
-            {
-                "title": "Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」",
-                "source": "NewsAPI / Geekpark.net",
-                "date": "2026-12-30",
-                "url": "http://www.geekpark.net/news/376122"
-            },
-            {
-                "title": "五角大楼最新《中国军力报告》：中国对台施压升级，美国不寻求对抗但须维护印太和平",
-                "source": "NewsAPI / Voachinese.com",
-                "date": "2026-12-30",
-                "url": "https://www.voachinese.com/a/dow-released-2026-china-military-power-report-20261229/8241550.html"
-            },
-            {
-                "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
-                "source": "NewsAPI / Ithome.com",
-                "date": "2026-12-29",
-                "url": "https://www.ithome.com/1/049/448.htm"
-            },
-            {
-                "title": "2026年12月29日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
+                "title": "国家主席习近平发表二〇二七年新年贺词 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-29",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YeUhrZDN0WVotUkRYOWl6VzNQeWl4dTRVZzBwQjBwWWdPMG83NGdDOERncUpmZDNDbHRJSEZIalEtaG91YVNvSk44eWNCbDFuOGMzeTZJalNqaDl1ajE1M29uM0VKZVkzdWxwbS1aZlFiaTdFanc?oc=5"
-            },
-            {
-                "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-29",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fcW5zdDY3Mlp0M2FkX2lVbTZwRzczdWRtQ2M5RkZLcU9rbno3QUF3eFp0NXVILTBxeHFWWms1dTRBajNReDdLQkhhNzFvdExETGpaV25pdmY0TFlvR09nODBYNkYyTWE2d3d0VnV3?oc=5"
+                "date": "2026-12-31",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xUnFnZDRXWFc2eWhtanBmcFFhb3NneHJhYUl0cjJ2dmZDcnBNZTFGTWpuUlhEdEE5LXhXSEQ0R2p6WFNNX09TZkJSV0lBYjFrVjNXa3FwVHVpR2hrSHlhd0hUSHVBTjZMRVVV?oc=5"
             },
             {
                 "title": "2026年12月30日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -92,66 +86,66 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5UnV0bDU1WU5nSGdJeXhKeVo2SGlsYUVHeFJUYUdUTk5FOHdfX2JSNDEtcGFlclhyWkttSmFkQzMyOTdSUVVDNl9lNXFTVHhsVmptOHRfYjdJZEMwT2l4b0MxWmRMZlpwa1pIS2lwNmpLTjJOOWc?oc=5"
             },
             {
+                "title": "外交部2026年第四季度政府网站自查情况_中华人民共和国外交部 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-30",
+                "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbktXVVRseFMzM2hRM1daRlRmR2hrdi1QMm1BMTRlVDRnNGJEb3NQOEtCNGFhS1hmR3JUYms3cUJJZ1lVYndKeDd4SGNuSl8wRjdPaG0zVVkzcXlKZ2FmeTFaVU5TMzVYR3pGb3pXQl9rdTNubElEZ1RQd3EzSWhYZ3VWcURiUTFWbV9IVVd4T3F1NE1KMmowM3QtVWM4ZjZ2VDVWVA?oc=5"
+            },
+            {
                 "title": "战火硝烟度新年：回顾3场不同历史时期的新年作战 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-31",
                 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hb2NBeG5zZkNoUjRIOVRlOVI5cjI3ZEpqNEUxbXNlN013YWc0Ynl0Y21abzJaMDFGR0hZanN5S0NfVkhkcmxEaEx2LU55OXZPWlh3cTV4S29NR1d6X2FiWQ?oc=5"
             },
             {
+                "title": "中华人民共和国主席令 （第九十二号） - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-31",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00bTgtSTBUODRxTFlSbWp5dEVkSEw5a3JyczJyRU04M1ozZzZScEl6RlFvMDR4ZF9Md0N2djV1blF5ZkFVNGNaUTJ2VTJNeENDY1E?oc=5"
+            },
+            {
                 "title": "挖掘鲜活细节，还原“引松工程”中可歌可泣的英雄壮举 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-30",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rVzNHSEE2MmJRcjlqNjhTRFF4eG5YYi13dEszWFFVUllUSTFxZkZRZXRCdmgxX0tuTXNYVWg1MWlMNm5aRElKRTMtMTMtT0xtQ0E?oc=5"
-            },
-            {
-                "title": "《南海安全形势报告（2025—2026）》系列报告在京发布 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-29",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MNDMySHRvWldobEFsdEZicnNQN0hBSld0WUYxZVdHZWZybFUxWDBIY1dLOEp2d0NaMlVTMzlkZ1NiRVF5X19tNG5BR1V1RXVyX1E?oc=5"
             }
         ],
         "pol": [
             {
-                "title": "联邦法官认为特朗普媒体“实时获取总统推文”服务很可能违宪",
+                "title": "微软AI负责人苏莱曼发布2027年预测：智能爆发、自我维持型AI智能体与劳动税改革",
                 "source": "NewsAPI / Cnbeta.com.tw",
                 "date": "2026-12-30",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1593220.htm"
+                "url": "https://www.cnbeta.com.tw/articles/tech/1593356.htm"
             },
             {
-                "title": "美军打击古巴 墨西哥湾能源航运通道安全引发关注",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-30",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1593216.htm"
-            },
-            {
-                "title": "Meta首席AI官汪滔遭曝私下录音：称人类“愚蠢” AI将更擅长创业",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-30",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1593214.htm"
-            },
-            {
-                "title": "科技巨头高薪招募“社区关系经理” 力图缓解数据中心周边居民不满",
-                "source": "NewsAPI / Cnbeta.com.tw",
-                "date": "2026-12-30",
-                "url": "https://www.cnbeta.com.tw/articles/tech/1593212.htm"
-            },
-            {
-                "title": "总台发布 2026 年度国内、国际十大科技新闻：我国可回收火箭历史性突破、邓煜王虹获菲尔兹奖等入选",
+                "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
                 "source": "NewsAPI / Ithome.com",
                 "date": "2026-12-30",
-                "url": "https://www.ithome.com/1/049/657.htm"
+                "url": "https://www.ithome.com/1/050/027.htm"
             },
             {
-                "title": "2026年12月29日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
-                "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-29",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YeUhrZDN0WVotUkRYOWl6VzNQeWl4dTRVZzBwQjBwWWdPMG83NGdDOERncUpmZDNDbHRJSEZIalEtaG91YVNvSk44eWNCbDFuOGMzeTZJalNqaDl1ajE1M29uM0VKZVkzdWxwbS1aZlFiaTdFanc?oc=5"
+                "title": "凌晨两点刷脸撸铁，治好了当代人的年卡PTSD",
+                "source": "NewsAPI / Huxiu.com",
+                "date": "2026-12-30",
+                "url": "https://www.huxiu.com/article/4918560.html"
             },
             {
-                "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 - 中华人民共和国外交部",
+                "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+                "source": "NewsAPI / Ithome.com",
+                "date": "2026-12-30",
+                "url": "https://www.ithome.com/1/050/017.htm"
+            },
+            {
+                "title": "特斯拉2026年交付预计约180万辆 欧洲反弹中美销量或下滑",
+                "source": "NewsAPI / Cnbeta.com.tw",
+                "date": "2026-12-30",
+                "url": "https://www.cnbeta.com.tw/articles/tech/1593352.htm"
+            },
+            {
+                "title": "国家主席习近平发表二〇二七年新年贺词 - 中华人民共和国外交部",
                 "source": "官方信源 / 外交部/国防部",
-                "date": "2026-12-29",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fcW5zdDY3Mlp0M2FkX2lVbTZwRzczdWRtQ2M5RkZLcU9rbno3QUF3eFp0NXVILTBxeHFWWms1dTRBajNReDdLQkhhNzFvdExETGpaV25pdmY0TFlvR09nODBYNkYyTWE2d3d0VnV3?oc=5"
+                "date": "2026-12-31",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xUnFnZDRXWFc2eWhtanBmcFFhb3NneHJhYUl0cjJ2dmZDcnBNZTFGTWpuUlhEdEE5LXhXSEQ0R2p6WFNNX09TZkJSV0lBYjFrVjNXa3FwVHVpR2hrSHlhd0hUSHVBTjZMRVVV?oc=5"
             },
             {
                 "title": "2026年12月30日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 - 中华人民共和国外交部",
@@ -160,25 +154,31 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5UnV0bDU1WU5nSGdJeXhKeVo2SGlsYUVHeFJUYUdUTk5FOHdfX2JSNDEtcGFlclhyWkttSmFkQzMyOTdSUVVDNl9lNXFTVHhsVmptOHRfYjdJZEMwT2l4b0MxWmRMZlpwa1pIS2lwNmpLTjJOOWc?oc=5"
             },
             {
+                "title": "外交部2026年第四季度政府网站自查情况_中华人民共和国外交部 - 中华人民共和国外交部",
+                "source": "官方信源 / 外交部/国防部",
+                "date": "2026-12-30",
+                "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbktXVVRseFMzM2hRM1daRlRmR2hrdi1QMm1BMTRlVDRnNGJEb3NQOEtCNGFhS1hmR3JUYms3cUJJZ1lVYndKeDd4SGNuSl8wRjdPaG0zVVkzcXlKZ2FmeTFaVU5TMzVYR3pGb3pXQl9rdTNubElEZ1RQd3EzSWhYZ3VWcURiUTFWbV9IVVd4T3F1NE1KMmowM3QtVWM4ZjZ2VDVWVA?oc=5"
+            },
+            {
                 "title": "战火硝烟度新年：回顾3场不同历史时期的新年作战 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-31",
                 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hb2NBeG5zZkNoUjRIOVRlOVI5cjI3ZEpqNEUxbXNlN013YWc0Ynl0Y21abzJaMDFGR0hZanN5S0NfVkhkcmxEaEx2LU55OXZPWlh3cTV4S29NR1d6X2FiWQ?oc=5"
             },
             {
+                "title": "中华人民共和国主席令 （第九十二号） - 军网",
+                "source": "官方信源 / 解放军报/军网",
+                "date": "2026-12-31",
+                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00bTgtSTBUODRxTFlSbWp5dEVkSEw5a3JyczJyRU04M1ozZzZScEl6RlFvMDR4ZF9Md0N2djV1blF5ZkFVNGNaUTJ2VTJNeENDY1E?oc=5"
+            },
+            {
                 "title": "挖掘鲜活细节，还原“引松工程”中可歌可泣的英雄壮举 - 军网",
                 "source": "官方信源 / 解放军报/军网",
                 "date": "2026-12-30",
                 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rVzNHSEE2MmJRcjlqNjhTRFF4eG5YYi13dEszWFFVUllUSTFxZkZRZXRCdmgxX0tuTXNYVWg1MWlMNm5aRElKRTMtMTMtT0xtQ0E?oc=5"
-            },
-            {
-                "title": "《南海安全形势报告（2025—2026）》系列报告在京发布 - 军网",
-                "source": "官方信源 / 解放军报/军网",
-                "date": "2026-12-29",
-                "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MNDMySHRvWldobEFsdEZicnNQN0hBSld0WUYxZVdHZWZybFUxWDBIY1dLOEp2d0NaMlVTMzlkZ1NiRVF5X19tNG5BR1V1RXVyX1E?oc=5"
             }
         ],
         "local": []
     },
-    "last_updated": "2026-12-31T04:55:34.657674+00:00"
+    "last_updated": "2026-12-31T13:51:49.847504+00:00"
 }
